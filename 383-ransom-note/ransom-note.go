@@ -1,0 +1,33 @@
+package ransomnote
+
+const numLetters = 'z' - 'a' + 1
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/ransom-note/
+//
+// Given two strings ransomNote and magazine, return true if ransomNote can be constructed by using the letters from magazine and false otherwise.
+//
+// Each letter in magazine can only be used once in ransomNote.
+//
+// Constraints:
+//
+// - 1 <= ransomNote.length, magazine.length <= 10^5
+// - ransomNote and magazine consist of lowercase English letters.
+func canConstruct(ransomNote, magazine string) bool {
+	// Approach:
+	letters := [numLetters]int{}
+	for _, r := range magazine {
+		letters[r-'a']++
+	}
+
+	for _, r := range ransomNote {
+		if letters[r-'a'] == 0 {
+			return false
+		}
+
+		letters[r-'a']--
+	}
+
+	return true
+}

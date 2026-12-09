@@ -1,0 +1,42 @@
+package heightchecker
+
+const maxHeight = 100
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/height-checker/
+//
+// A school is trying to take an annual photo of all the students. The students are asked to stand in a single file line in non-decreasing order by height. Let this ordering be represented by the integer array expected where expected[i] is the expected height of the i^th student in line.
+//
+// You are given an integer array heights representing the current order that the students are standing in. Each heights[i] is the height of the i^th student in line (0-indexed).
+//
+// Return the number of indices where heights[i] != expected[i].
+//
+// Constraints:
+//
+// - 1 <= heights.length <= 100
+// - 1 <= heights[i] <= 100
+func heightChecker(heights []int) int {
+	// Approach:
+	// Count the heights of all the students
+	heightCount := [maxHeight + 1]int{}
+	for _, height := range heights {
+		heightCount[height]++
+	}
+
+	// For each height, compare with the current order
+	res := 0
+	i := 0
+	for height, count := range heightCount {
+		for count > 0 {
+			if height != heights[i] {
+				res++
+			}
+
+			count--
+			i++
+		}
+	}
+
+	return res
+}

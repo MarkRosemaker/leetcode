@@ -1,0 +1,29 @@
+package reverseinteger
+
+import "math"
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/reverse-integer/
+//
+// Given a signed 32-bit integer x, return x with its digits reversed. If reversing x causes the value to go outside the signed 32-bit integer range [-2^31, 2^31 - 1], then return 0.
+//
+// Assume the environment does not allow you to store 64-bit integers (signed or unsigned).
+//
+// Constraints:
+//
+// - -2^31 <= x <= 2^31 - 1
+func reverse(x int) int {
+	// Approach:
+	res := 0
+	for 0 != x {
+		res = res*10 + x%10
+		x /= 10
+	}
+
+	if res < math.MinInt32 || res > math.MaxInt32 {
+		return 0
+	}
+
+	return res
+}

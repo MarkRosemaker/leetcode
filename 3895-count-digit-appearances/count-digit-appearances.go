@@ -1,0 +1,32 @@
+package countdigitappearances
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/count-digit-appearances/
+//
+// You are given an integer array nums and an integer digit.
+//
+// Return the total number of times digit appears in the decimal representation of all elements in nums.
+//
+// Constraints:
+//
+// - 1 <= nums.length <= 1000
+// - 1 <= nums[i] <= 10^6
+// - 0 <= digit <= 9
+func countDigitOccurrences(nums []int, digit int) int {
+	// Approach:
+	count := 0
+
+	for _, num := range nums {
+		for num > 0 {
+			rightDigit := num % 10
+			if rightDigit == digit {
+				count++
+			}
+
+			num /= 10
+		}
+	}
+
+	return count
+}

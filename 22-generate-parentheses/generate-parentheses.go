@@ -1,0 +1,44 @@
+package generateparentheses
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/generate-parentheses/
+//
+// Given n pairs of parentheses, write a function to generate all combinations of well-formed parentheses.
+//
+// Constraints:
+//
+// - 1 <= n <= 8
+func generateParenthesis(n int) []string {
+	// Approach:
+	var (
+		res       []string
+		len       = n * 2
+		combo     = make([]byte, len)
+		backtrack func(pos, open, remaining int)
+	)
+
+	backtrack = func(pos, open, remaining int) {
+		// we are done, append the current combination
+		if pos == len {
+			res = append(res, string(combo))
+			return
+		}
+
+		// scenario: we open another bracket
+		if remaining > 0 {
+			combo[pos] = '('
+			backtrack(pos+1, open+1, remaining-1)
+		}
+
+		// scenario: we close a bracket
+		if open > 0 {
+			combo[pos] = ')'
+			backtrack(pos+1, open-1, remaining)
+		}
+	}
+
+	backtrack(0, 0, n)
+
+	return res
+}

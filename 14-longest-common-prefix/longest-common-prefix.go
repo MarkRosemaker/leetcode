@@ -1,0 +1,36 @@
+package longestcommonprefix
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/longest-common-prefix/
+//
+// Write a function to find the longest common prefix string amongst an array of strings.
+//
+// If there is no common prefix, return an empty string "".
+//
+// Constraints:
+//
+// - 1 <= strs.length <= 200
+// - 0 <= strs[i].length <= 200
+// - strs[i] consists of only lowercase English letters if it is non-empty.
+func longestCommonPrefix(strs []string) string {
+	// Approach:
+	prefix := []byte(strs[0])
+	maxLen := len(prefix)
+
+	for _, s := range strs[1:] {
+		if len(s) < maxLen {
+			maxLen = len(s)
+		}
+
+		for i, b := range []byte(s)[:maxLen] {
+			if b != prefix[i] {
+				prefix = prefix[:i]
+				maxLen = i
+				break
+			}
+		}
+	}
+
+	return string(prefix[:maxLen])
+}

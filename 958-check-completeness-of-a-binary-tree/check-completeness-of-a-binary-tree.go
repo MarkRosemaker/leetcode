@@ -1,0 +1,65 @@
+package checkcompletenessofabinarytree
+
+import (
+	"iter"
+	"math"
+	"slices"
+
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+type TreeNode = binarytree.Node[int]
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/check-completeness-of-a-binary-tree/
+//
+// Given the root of a binary tree, determine if it is a complete binary tree.
+//
+// In a complete binary tree (http://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees), every level, except possibly the last, is completely filled, and all nodes in the last level are as far left as possible. It can have between 1 and 2^h nodes inclusive at the last level h.
+//
+// Constraints:
+//
+// - The number of nodes in the tree is in the range [1, 100].
+// - 1 <= Node.val <= 1000
+func isCompleteTree(root *TreeNode) bool {
+	// Approach:
+	level := 1
+	curLevel := []*TreeNode{root}
+	for {
+		nextLevel := make([]*TreeNode, int(math.Pow(2, float64(level))))
+
+		reachedEnd := false
+		i := 0
+		for n := range children(curLevel) {
+			if n == nil {
+				reachedEnd = true
+			} else if reachedEnd {
+				return false
+			} else {
+				nextLevel[i] = n
+				i++
+			}
+		}
+
+		if reachedEnd {
+			// Make sure that there is not yet another level
+			return !slices.ContainsFunc(nextLevel[:i], func(n *TreeNode) bool {
+				return n.Left != nil || n.Right != nil
+			})
+		}
+
+		curLevel = nextLevel[:i]
+		level++
+	}
+}
+
+func children(nodes []*TreeNode) iter.Seq[*TreeNode] {
+	return func(yield func(*TreeNode) bool) {
+		for _, n := range nodes {
+			if !yield(n.Left) || !yield(n.Right) {
+				return
+			}
+		}
+	}
+}

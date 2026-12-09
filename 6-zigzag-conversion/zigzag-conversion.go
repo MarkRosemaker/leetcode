@@ -1,0 +1,94 @@
+package zigzagconversion
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/zigzag-conversion/
+//
+// The string "PAYPALISHIRING" is written in a zigzag pattern on a given number of rows like this: (you may want to display this pattern in a fixed font for better legibility)
+//
+//	P   A   H   N
+//	A P L S I
+//	Y   I   R
+//
+// And then read line by line: "PAHNAPLSIIGYIR"
+//
+// Write the code that will take a string and make this conversion given a number of rows:
+//
+//	string convert(string s, int numRows);
+//
+// Constraints:
+//
+// - 1 <= s.length <= 1000
+// - s consists of English letters (lower-case and upper-case), ',' and '.'.
+// - 1 <= numRows <= 1000
+func convert(s string, numRows int) string {
+	// Approach:
+	if numRows == 1 {
+		return s
+	}
+
+	sLen := len(s)
+	res := make([]byte, sLen)
+	writeIndex := 0
+
+	maxHop := (numRows - 1) * 2
+	for row := range numRows {
+		vertical := true
+		for j := row; j < sLen; {
+			res[writeIndex] = s[j]
+			writeIndex++
+
+			if vertical {
+				if (row != 0) && (row != numRows-1) {
+					// if row has diagonals (i.e. not first / last), increment to diagonal
+					j += maxHop - 2*row
+					vertical = false
+				} else {
+					// increment to next vertical
+					j += maxHop
+				}
+			} else { // is diagnoal
+				// increment to next vertical
+				j += 2 * row
+				vertical = true
+			}
+		}
+	}
+
+	return string(res)
+}
+
+func convert2(s string, numRows int) string {
+	if numRows == 1 {
+		return s // can't go up and down
+	}
+
+	matrix := make([][]byte, numRows)
+
+	down := true
+	row := 0
+	for _, b := range []byte(s) {
+		matrix[row] = append(matrix[row], b)
+
+		// decide if we switch direction
+		if row == numRows-1 {
+			down = false
+		} else if row == 0 {
+			down = true
+		}
+
+		if down {
+			row++ // go down
+		} else {
+			// go up (and to the right but that doesn't matter for the result)
+			row--
+		}
+	}
+
+	res := []byte{}
+	for _, row := range matrix {
+		res = append(res, row...)
+	}
+
+	return string(res)
+}
