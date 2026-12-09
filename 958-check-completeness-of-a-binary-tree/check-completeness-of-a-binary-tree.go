@@ -1,3 +1,4 @@
+// Package checkcompletenessofabinarytree solves Check Completeness of a Binary Tree.
 package checkcompletenessofabinarytree
 
 import (
@@ -8,6 +9,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -21,7 +23,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [1, 100].
-// - 1 <= Node.val <= 1000
+// - 1 <= Node.val <= 1000.
 func isCompleteTree(root *TreeNode) bool {
 	// Approach:
 	level := 1
@@ -32,11 +34,12 @@ func isCompleteTree(root *TreeNode) bool {
 		reachedEnd := false
 		i := 0
 		for n := range children(curLevel) {
-			if n == nil {
+			switch {
+			case n == nil:
 				reachedEnd = true
-			} else if reachedEnd {
+			case reachedEnd:
 				return false
-			} else {
+			default:
 				nextLevel[i] = n
 				i++
 			}

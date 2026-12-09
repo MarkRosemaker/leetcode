@@ -1,3 +1,4 @@
+// Package checkifwordisvalidaftersubstitutions solves Check If Word Is Valid After Substitutions.
 package checkifwordisvalidaftersubstitutions
 
 // TODO: summarize the problem in one line.
@@ -15,7 +16,7 @@ package checkifwordisvalidaftersubstitutions
 // Constraints:
 //
 // - 1 <= s.length <= 2 * 10^4
-// - s consists of letters 'a', 'b', and 'c'
+// - s consists of letters 'a', 'b', and 'c'.
 func isValid(s string) bool {
 	// Approach:
 	var parsed []byte

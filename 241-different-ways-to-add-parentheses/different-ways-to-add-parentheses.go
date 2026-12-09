@@ -1,3 +1,4 @@
+// Package differentwaystoaddparentheses solves Different Ways to Add Parentheses.
 package differentwaystoaddparentheses
 
 // TODO: summarize the problem in one line.

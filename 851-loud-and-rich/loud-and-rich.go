@@ -1,3 +1,4 @@
+// Package loudandrich solves Loud and Rich.
 package loudandrich
 
 // TODO: summarize the problem in one line.

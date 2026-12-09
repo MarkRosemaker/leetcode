@@ -1,3 +1,4 @@
+// Package serializeanddeserializebinarytree solves Serialize and Deserialize Binary Tree.
 package serializeanddeserializebinarytree
 
 import (
@@ -7,6 +8,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 const (
@@ -17,7 +19,7 @@ const (
 	notANumber  = string(preLeft) + string(sepBranches) + string(postRight)
 )
 
-// Serialize and deserialize a binary tree.
+// Codec serializes a binary tree to a string and deserializes it back.
 //
 // https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
 //
@@ -30,12 +32,13 @@ const (
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [0, 10^4].
-// - -1000 <= Node.val <= 1000
+// - -1000 <= Node.val <= 1000.
 type Codec struct {
 	// Approach: Serialize by preorder traversal, append values and structure markers. Deserialize by reconstructing tree from encoded string.
 	data []byte
 }
 
+// Constructor returns a new Codec.
 func Constructor() Codec { return Codec{} }
 
 // Serializes a tree to a single string.
@@ -96,8 +99,7 @@ func (c *Codec) deserializeFrom(i int) (*TreeNode, int) {
 
 	n.Left, i = c.deserializeFrom(i + 1)
 
-	switch c.data[i-1] {
-	case sepBranches:
+	if c.data[i-1] == sepBranches {
 		n.Right, i = c.deserializeFrom(i)
 	}
 

@@ -1,10 +1,11 @@
+// Package twolettercardgame solves Two-Letter Card Game.
 package twolettercardgame
 
 import (
 	"container/heap"
 )
 
-// Number of possible letters ('a' to 'j')
+// Number of possible letters ('a' to 'j').
 const numLetters int = 'j' - 'a' + 1
 
 // TODO: summarize the problem in one line.
@@ -113,13 +114,13 @@ func score(cards []string, x byte) int {
 	return result
 }
 
-// basePairs computes the max number of pairs you can make from total cards, with no more than maxCount of any one type
+// basePairs computes the max number of pairs you can make from total cards, with no more than maxCount of any one type.
 func basePairs(total, maxCount int) int {
 	half := total / 2
 	return min(half, total-maxCount)
 }
 
-// delta computes the gain from adding one more pair, given total cards, max of any type, and pairs already made
+// delta computes the gain from adding one more pair, given total cards, max of any type, and pairs already made.
 func delta(total, maxCount, pairs int) int {
 	if minPairs := max(2*maxCount-total, 0); pairs < minPairs {
 		return 1
@@ -209,11 +210,19 @@ func score2(cards []string, x byte) int {
 // A MaxHeap is a max-heap of ints.
 type MaxHeap []int
 
-func (h MaxHeap) Len() int           { return len(h) }
-func (h MaxHeap) Less(i, j int) bool { return h[i] > h[j] }
-func (h MaxHeap) Swap(i, j int)      { h[i], h[j] = h[j], h[i] }
-func (h *MaxHeap) Push(x any)        { *h = append(*h, x.(int)) }
+// Len implements heap.Interface.
+func (h MaxHeap) Len() int { return len(h) }
 
+// Less implements heap.Interface.
+func (h MaxHeap) Less(i, j int) bool { return h[i] > h[j] }
+
+// Swap implements heap.Interface.
+func (h MaxHeap) Swap(i, j int) { h[i], h[j] = h[j], h[i] }
+
+// Push implements heap.Interface.
+func (h *MaxHeap) Push(x any) { *h = append(*h, x.(int)) }
+
+// Pop implements heap.Interface.
 func (h *MaxHeap) Pop() any {
 	old := *h
 	n := len(old)
@@ -223,6 +232,7 @@ func (h *MaxHeap) Pop() any {
 	return x
 }
 
+// PushIntIfPositive pushes x if it is positive.
 func (h *MaxHeap) PushIntIfPositive(x int) {
 	if x > 0 {
 		heap.Push(h, x)

@@ -1,3 +1,4 @@
+// Package twosum solves Two Sum.
 package twosum
 
 // Find two distinct indices in nums such that their sum is target.

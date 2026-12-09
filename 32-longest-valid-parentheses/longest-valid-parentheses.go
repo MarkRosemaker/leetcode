@@ -1,3 +1,4 @@
+// Package longestvalidparentheses solves Longest Valid Parentheses.
 package longestvalidparentheses
 
 // TODO: summarize the problem in one line.

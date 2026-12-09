@@ -1,3 +1,4 @@
+// Package minimumsizesubarraysum solves Minimum Size Subarray Sum.
 package minimumsizesubarraysum
 
 import "math"

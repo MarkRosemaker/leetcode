@@ -1,3 +1,4 @@
+// Package simplifypath solves Simplify Path.
 package simplifypath
 
 import (

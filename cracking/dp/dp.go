@@ -1,3 +1,4 @@
+// Package dp holds dynamic programming: Fibonacci numbers and paths through a grid.
 package dp
 
 func fib(n int) int {
@@ -26,8 +27,10 @@ func fibHelper(n int, memo []int) int {
 	return memo[n]
 }
 
+// countPaths counts the paths from (row, col) to the grid's bottom right corner,
+// moving right or down through open squares, remembering the counts in paths.
 func countPaths(grid [][]bool, row, col int, paths [][]int) int {
-	if !grid[row][col] {
+	if row >= len(grid) || col >= len(grid[row]) || !grid[row][col] {
 		return 0 // is not a valid square
 	}
 

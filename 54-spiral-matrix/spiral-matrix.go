@@ -1,3 +1,4 @@
+// Package spiralmatrix solves Spiral Matrix.
 package spiralmatrix
 
 // Return all elements of the matrix in spiral order.
@@ -11,7 +12,7 @@ package spiralmatrix
 // - m == matrix.length
 // - n == matrix[i].length
 // - 1 <= m, n <= 10
-// - -100 <= matrix[i][j] <= 100
+// - -100 <= matrix[i][j] <= 100.
 func spiralOrder(matrix [][]int) []int {
 	// Approach: Traverse the matrix in spiral order by adjusting boundaries and copying elements.
 	m := len(matrix)

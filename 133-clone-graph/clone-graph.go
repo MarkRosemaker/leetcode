@@ -1,5 +1,7 @@
+// Package clonegraph solves Clone Graph.
 package clonegraph
 
+// Node is a node of a graph, as LeetCode defines it.
 type Node struct {
 	Val       int
 	Neighbors []*Node

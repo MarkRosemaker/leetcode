@@ -1,3 +1,4 @@
+// Package p3sum solves 3Sum.
 package p3sum
 
 import "slices"
@@ -13,7 +14,7 @@ import "slices"
 // Constraints:
 //
 // - 3 <= nums.length <= 3000
-// - -10^5 <= nums[i] <= 10^5
+// - -10^5 <= nums[i] <= 10^5.
 func threeSum(nums []int) [][]int {
 	// Approach: Sort array. Use two pointers to find triplets. Skip duplicates.
 	// sort the numbers in order to be able to use two pointers
@@ -30,11 +31,12 @@ func threeSum(nums []int) [][]int {
 
 		for l < r {
 			sum := n + nums[l] + nums[r]
-			if sum < 0 {
+			switch {
+			case sum < 0:
 				l++ // move the left pointer to increase the sum
-			} else if sum > 0 {
+			case sum > 0:
 				r-- // move the right pointer to decrease the sum
-			} else {
+			default:
 				// found a solution, add it to the result
 				res = append(res, []int{n, nums[l], nums[r]})
 

@@ -1,3 +1,4 @@
+// Package longestcommonsubsequence solves Longest Common Subsequence.
 package longestcommonsubsequence
 
 // Return the length of the longest common subsequence of two strings.

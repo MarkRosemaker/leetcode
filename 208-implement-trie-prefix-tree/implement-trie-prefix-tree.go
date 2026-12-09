@@ -1,8 +1,9 @@
+// Package implementtrieprefixtree solves Implement Trie (Prefix Tree).
 package implementtrieprefixtree
 
 const numChars = 'z' - 'a' + 1
 
-// Implement a Trie (Prefix Tree) with insert, search, and startsWith methods.
+// Trie is a prefix tree with insert, search, and startsWith methods.
 //
 // https://leetcode.com/problems/implement-trie-prefix-tree/
 //
@@ -26,6 +27,7 @@ type Trie struct {
 	nodes [numChars]*Trie
 }
 
+// Constructor returns a new Trie.
 func Constructor() Trie { return Trie{nodes: [numChars]*Trie{}} }
 
 // Insert inserts the string word into the trie.

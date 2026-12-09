@@ -1,3 +1,4 @@
+// Package findvalidpairofadjacentdigitsinstring solves Find Valid Pair of Adjacent Digits in String.
 package findvalidpairofadjacentdigitsinstring
 
 // TODO: summarize the problem in one line.

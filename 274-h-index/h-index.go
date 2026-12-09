@@ -1,3 +1,4 @@
+// Package hindex solves H-Index.
 package hindex
 
 import (
@@ -16,7 +17,7 @@ import (
 //
 // - n == citations.length
 // - 1 <= n <= 5000
-// - 0 <= citations[i] <= 1000
+// - 0 <= citations[i] <= 1000.
 func hIndex(citations []int) int {
 	// Approach:
 	n := len(citations)

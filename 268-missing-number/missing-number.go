@@ -1,3 +1,4 @@
+// Package missingnumber solves Missing Number.
 package missingnumber
 
 // Return the only number in the range [0, n] that is missing from the array nums.

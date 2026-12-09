@@ -1,3 +1,4 @@
+// Package theskylineproblem solves The Skyline Problem.
 package theskylineproblem
 
 import (
@@ -101,6 +102,7 @@ func getSkyline(bs [][]int) [][]int {
 	return res
 }
 
+// Point is the left or right edge of a building, where the skyline may change.
 type Point struct {
 	idx        int
 	buildingID int
@@ -109,26 +111,33 @@ type Point struct {
 	x          int
 }
 
+// Heights is a max-heap of the edges of the standing buildings, by height.
 type Heights []*Point
 
+// Y is the height of the tallest standing building.
 func (h Heights) Y() int { return h[0].y }
 
+// Len implements heap.Interface.
 func (h Heights) Len() int { return len(h) }
 
+// Less implements heap.Interface.
 func (h Heights) Less(i, j int) bool { return h[i].y > h[j].y }
 
+// Swap implements heap.Interface.
 func (h Heights) Swap(i, j int) {
 	h[i].idx = j
 	h[j].idx = i
 	h[i], h[j] = h[j], h[i]
 }
 
+// Push implements heap.Interface.
 func (h *Heights) Push(x any) {
 	p := x.(*Point)
 	p.idx = len(*h)
 	*h = append(*h, p)
 }
 
+// Pop implements heap.Interface.
 func (h *Heights) Pop() any {
 	v := (*h)[len(*h)-1]
 	*h = (*h)[:len(*h)-1]

@@ -1,3 +1,4 @@
+// Package kthlargestelementinanarray solves Kth Largest Element in an Array.
 package kthlargestelementinanarray
 
 import "math"
@@ -15,7 +16,7 @@ import "math"
 // Constraints:
 //
 // - 1 <= k <= nums.length <= 10^5
-// - -10^4 <= nums[i] <= 10^4
+// - -10^4 <= nums[i] <= 10^4.
 func findKthLargest(nums []int, k int) int {
 	// Approach:
 	//  O(n) with n == nums.length; 16ms, 12.86MB

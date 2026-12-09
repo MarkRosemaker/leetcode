@@ -1,3 +1,4 @@
+// Package maximizesubarraysumafterremovingalloccurrencesofoneelement solves Maximize Subarray Sum After Removing All Occurrences of One Element.
 package maximizesubarraysumafterremovingalloccurrencesofoneelement
 
 import (
@@ -27,7 +28,7 @@ const (
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - -10^6 <= nums[i] <= 10^6
+// - -10^6 <= nums[i] <= 10^6.
 func maxSubarraySum(nums []int) int64 {
 	// Approach:
 	var (

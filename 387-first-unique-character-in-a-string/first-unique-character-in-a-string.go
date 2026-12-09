@@ -1,3 +1,4 @@
+// Package firstuniquecharacterinastring solves First Unique Character in a String.
 package firstuniquecharacterinastring
 
 const numLetters = 'z' - 'a' + 1

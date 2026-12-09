@@ -1,3 +1,4 @@
+// Package longestcommonprefix solves Longest Common Prefix.
 package longestcommonprefix
 
 // TODO: summarize the problem in one line.

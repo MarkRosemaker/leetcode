@@ -21,7 +21,7 @@ func TestHasCycle(t *testing.T) {
 		{[]int{}, -1},
 	} {
 		nodes := make([]*ListNode, len(tc.nodeVals))
-		for i := 0; i < len(tc.nodeVals); i++ {
+		for i := range tc.nodeVals {
 			nodes[i] = &ListNode{Val: tc.nodeVals[i]}
 
 			if i > 0 {

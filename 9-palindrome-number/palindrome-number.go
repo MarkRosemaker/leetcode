@@ -1,3 +1,4 @@
+// Package palindromenumber solves Palindrome Number.
 package palindromenumber
 
 // TODO: summarize the problem in one line.

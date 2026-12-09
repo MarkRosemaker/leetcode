@@ -1,3 +1,4 @@
+// Package palindromicsubstrings solves Palindromic Substrings.
 package palindromicsubstrings
 
 // Return the number of palindromic substrings in a string.

@@ -1,3 +1,4 @@
+// Package maximumvalueofkcoinsfrompiles solves Maximum Value of K Coins From Piles.
 package maximumvalueofkcoinsfrompiles
 
 // TODO: summarize the problem in one line.
@@ -15,7 +16,7 @@ package maximumvalueofkcoinsfrompiles
 // - n == piles.length
 // - 1 <= n <= 1000
 // - 1 <= piles[i][j] <= 10^5
-// - 1 <= k <= sum(piles[i].length) <= 2000
+// - 1 <= k <= sum(piles[i].length) <= 2000.
 func maxValueOfCoins(piles [][]int, k int) int {
 	// Approach:
 	// record the sums of taking a certain number of coins from each pile

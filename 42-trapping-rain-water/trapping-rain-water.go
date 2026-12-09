@@ -1,3 +1,4 @@
+// Package trappingrainwater solves Trapping Rain Water.
 package trappingrainwater
 
 // TODO: summarize the problem in one line.
@@ -10,7 +11,7 @@ package trappingrainwater
 //
 // - n == height.length
 // - 1 <= n <= 2 * 10^4
-// - 0 <= height[i] <= 10^5
+// - 0 <= height[i] <= 10^5.
 func trap(height []int) int {
 	// Approach:
 	l, r := 0, len(height)-1

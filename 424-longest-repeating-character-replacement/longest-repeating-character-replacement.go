@@ -1,3 +1,4 @@
+// Package longestrepeatingcharacterreplacement solves Longest Repeating Character Replacement.
 package longestrepeatingcharacterreplacement
 
 // Return the length of the longest substring containing the same letter after performing at most k character replacements.
@@ -12,7 +13,7 @@ package longestrepeatingcharacterreplacement
 //
 // - 1 <= s.length <= 10^5
 // - s consists of only uppercase English letters.
-// - 0 <= k <= s.length
+// - 0 <= k <= s.length.
 func characterReplacement(s string, k int) int {
 	// Approach: Use a sliding window to maintain the longest substring with the same letter after performing at most k replacements.
 	// count the occurance of each uppercase letter

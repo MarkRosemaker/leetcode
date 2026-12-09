@@ -1,3 +1,4 @@
+// Package thekstrongestvaluesinanarray solves The k Strongest Values in an Array.
 package thekstrongestvaluesinanarray
 
 import (
@@ -24,7 +25,7 @@ import (
 //
 // - 1 <= arr.length <= 10^5
 // - -10^5 <= arr[i] <= 10^5
-// - 1 <= k <= arr.length
+// - 1 <= k <= arr.length.
 func getStrongest(arr []int, k int) []int {
 	// Approach:
 	// Sort the array to easily find the median and compare strengths

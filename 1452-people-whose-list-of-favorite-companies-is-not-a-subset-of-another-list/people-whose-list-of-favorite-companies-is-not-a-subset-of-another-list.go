@@ -1,3 +1,4 @@
+// Package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist solves People Whose List of Favorite Companies Is Not a Subset of Another List.
 package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist
 
 import (
@@ -59,6 +60,7 @@ SETS:
 	return res
 }
 
+// Set is a person's favorite companies, with the person's index.
 type Set struct {
 	pos int
 	m   map[string]struct{}

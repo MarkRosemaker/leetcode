@@ -1,8 +1,9 @@
+// Package designtaskmanager solves Design Task Manager.
 package designtaskmanager
 
 import "container/heap"
 
-// TODO: summarize the problem in one line.
+// TaskManager TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/design-task-manager/
 //
@@ -33,6 +34,7 @@ type TaskManager struct {
 	queue Tasks
 }
 
+// Task is a user's task, with its priority and its index in the heap.
 type Task struct {
 	ID       int
 	User     int
@@ -43,6 +45,7 @@ type Task struct {
 // Tasks implements heap.Interface and holds tasks.
 type Tasks []*Task
 
+// Less implements heap.Interface.
 func (pq Tasks) Less(i, j int) bool {
 	if pq[i].Priority == pq[j].Priority {
 		return pq[i].ID > pq[j].ID
@@ -52,20 +55,24 @@ func (pq Tasks) Less(i, j int) bool {
 	return pq[i].Priority > pq[j].Priority
 }
 
+// Len implements heap.Interface.
 func (pq Tasks) Len() int { return len(pq) }
 
+// Swap implements heap.Interface.
 func (pq Tasks) Swap(i, j int) {
 	pq[i], pq[j] = pq[j], pq[i]
 	pq[i].idx = i
 	pq[j].idx = j
 }
 
+// Push implements heap.Interface.
 func (pq *Tasks) Push(x any) {
 	task := x.(*Task)
 	task.idx = len(*pq)
 	*pq = append(*pq, task)
 }
 
+// Pop implements heap.Interface.
 func (pq *Tasks) Pop() any {
 	old := *pq
 	n := len(old)

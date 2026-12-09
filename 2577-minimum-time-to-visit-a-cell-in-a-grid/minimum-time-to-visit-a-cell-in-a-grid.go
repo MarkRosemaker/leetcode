@@ -1,10 +1,11 @@
+// Package minimumtimetovisitacellinagrid solves Minimum Time to Visit a Cell In a Grid.
 package minimumtimetovisitacellinagrid
 
 import (
 	"container/heap"
 )
 
-// Directions for moving up, down, left, right
+// Directions for moving up, down, left, right.
 var directions = [][2]int{{0, -1}, {0, 1}, {-1, 0}, {1, 0}}
 
 // TODO: summarize the problem in one line.
@@ -24,7 +25,7 @@ var directions = [][2]int{{0, -1}, {0, 1}, {-1, 0}, {1, 0}}
 // - 2 <= m, n <= 1000
 // - 4 <= m * n <= 10^5
 // - 0 <= grid[i][j] <= 10^5
-// - grid[0][0] == 0
+// - grid[0][0] == 0.
 func minimumTime(grid [][]int) int {
 	// Approach:
 	// Early exit: if both adjacent cells from (0,0) are blocked at time 1, impossible
@@ -87,34 +88,37 @@ func minimumTime(grid [][]int) int {
 	}
 }
 
-// Cell represents a cell in the grid with its time, position, and heap index
+// Cell represents a cell in the grid with its time, position, and heap index.
 type Cell struct {
 	time        int
 	coordinates int
 	index       int
 }
 
-// MinHeap implements a min-heap for Cell based on time
+// MinHeap implements a min-heap for Cell based on time.
 type MinHeap []*Cell
 
-func (h MinHeap) Len() int           { return len(h) }
+// Len implements heap.Interface.
+func (h MinHeap) Len() int { return len(h) }
+
+// Less implements heap.Interface.
 func (h MinHeap) Less(i, j int) bool { return h[i].time < h[j].time }
 
-// Swap swaps two nodes in the heap and updates their indices
+// Swap swaps two nodes in the heap and updates their indices.
 func (h MinHeap) Swap(i, j int) {
 	h[i], h[j] = h[j], h[i]
 	h[i].index = i
 	h[j].index = j
 }
 
-// Push adds a new node to the heap
+// Push adds a new node to the heap.
 func (h *MinHeap) Push(x any) {
 	item := x.(*Cell)
 	item.index = len(*h)
 	*h = append(*h, item)
 }
 
-// Pop removes and returns the node with the smallest time from the heap
+// Pop removes and returns the node with the smallest time from the heap.
 func (h *MinHeap) Pop() any {
 	old := *h
 	n := len(old)

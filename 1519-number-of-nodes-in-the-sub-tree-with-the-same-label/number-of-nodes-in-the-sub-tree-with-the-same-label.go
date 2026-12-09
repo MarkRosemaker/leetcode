@@ -1,3 +1,4 @@
+// Package numberofnodesinthesubtreewiththesamelabel solves Number of Nodes in the Sub-Tree With the Same Label.
 package numberofnodesinthesubtreewiththesamelabel
 
 const numLetters = 'z' - 'a' + 1

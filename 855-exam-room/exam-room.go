@@ -1,10 +1,11 @@
+// Package examroom solves Exam Room.
 package examroom
 
 import (
 	"slices"
 )
 
-// TODO: summarize the problem in one line.
+// ExamRoom TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/exam-room/
 //
@@ -31,8 +32,10 @@ type ExamRoom struct {
 	numSeats int
 }
 
+// Constructor returns a new ExamRoom.
 func Constructor(n int) ExamRoom { return ExamRoom{numSeats: n} }
 
+// Seat implements the problem's seat.
 func (e *ExamRoom) Seat() int {
 	// If no one is in the room, then the student sits at seat number `0`.
 	if len(e.occupied) == 0 {
@@ -62,7 +65,6 @@ func (e *ExamRoom) Seat() int {
 	dist := seat - e.occupied[len(e.occupied)-1]
 	if maxDist < dist {
 		res = seat
-		maxDist = dist
 		idx = len(e.occupied)
 	}
 
@@ -71,6 +73,7 @@ func (e *ExamRoom) Seat() int {
 	return res
 }
 
+// Leave implements the problem's leave.
 func (e *ExamRoom) Leave(p int) {
 	l, r := 0, len(e.occupied)-1
 	for l < r {

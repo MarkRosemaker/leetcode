@@ -1,3 +1,4 @@
+// Package uniquepaths solves Unique Paths.
 package uniquepaths
 
 import "math/big"
@@ -14,7 +15,7 @@ import "math/big"
 //
 // Constraints:
 //
-// - 1 <= m, n <= 100
+// - 1 <= m, n <= 100.
 func uniquePaths(m, n int) int {
 	// Approach: Use combinatorial approach to calculate the number of unique paths.
 	return int((&big.Int{}).Binomial(int64(m+n-2), int64(m-1)).Uint64())

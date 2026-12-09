@@ -1,3 +1,4 @@
+// Package countsubmatriceswithallones solves Count Submatrices With All Ones.
 package countsubmatriceswithallones
 
 // TODO: summarize the problem in one line.

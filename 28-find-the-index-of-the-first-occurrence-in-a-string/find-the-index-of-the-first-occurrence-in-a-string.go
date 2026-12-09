@@ -1,3 +1,4 @@
+// Package findtheindexofthefirstoccurrenceinastring solves Find the Index of the First Occurrence in a String.
 package findtheindexofthefirstoccurrenceinastring
 
 // TODO: summarize the problem in one line.

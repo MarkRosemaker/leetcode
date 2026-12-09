@@ -1,3 +1,4 @@
+// Package reverseinteger solves Reverse Integer.
 package reverseinteger
 
 import "math"
@@ -12,11 +13,11 @@ import "math"
 //
 // Constraints:
 //
-// - -2^31 <= x <= 2^31 - 1
+// - -2^31 <= x <= 2^31 - 1.
 func reverse(x int) int {
 	// Approach:
 	res := 0
-	for 0 != x {
+	for x != 0 {
 		res = res*10 + x%10
 		x /= 10
 	}

@@ -1,9 +1,10 @@
+// Package sudokusolver solves Sudoku Solver.
 package sudokusolver
 
 const (
-	// The length of each side of the Sudoku board (9x9 grid)
+	// The length of each side of the Sudoku board (9x9 grid).
 	sudokuLen = 9
-	// ASCII value for the character '1', used as the base for digit calculations
+	// ASCII value for the character '1', used as the base for digit calculations.
 	start = '1'
 )
 

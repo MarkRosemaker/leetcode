@@ -1,3 +1,4 @@
+// Package recursion holds two recursions: counting files and Fibonacci numbers.
 package recursion
 
 import (
@@ -7,7 +8,7 @@ import (
 
 // NOTE: Anything recursive can be implemented iteratively (i.e. without recursion).
 
-// countTxt counts the number of .txt files in the directory and all subdirectories
+// countTxt counts the number of .txt files in the directory and all subdirectories.
 func countTxt(dir string) int {
 	files, _ := os.ReadDir(dir)
 
@@ -23,13 +24,14 @@ func countTxt(dir string) int {
 	return count
 }
 
-// inefficient implementation of the fibonacci sequnce
+// fib is an inefficient implementation of the Fibonacci sequence.
 func fib(n int) int {
-	if n <= 0 {
+	switch {
+	case n <= 0:
 		return 0
-	} else if n == 1 {
+	case n == 1:
 		return 1
-	} else {
+	default:
 		return fib(n-1) + fib(n-2)
 	}
 }

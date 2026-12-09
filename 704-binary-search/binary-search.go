@@ -1,3 +1,4 @@
+// Package binarysearch solves Binary Search.
 package binarysearch
 
 // TODO: summarize the problem in one line.

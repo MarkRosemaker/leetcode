@@ -107,9 +107,9 @@
 | [200](https://leetcode.com/problems/number-of-islands/) | [Number of Islands](200-number-of-islands) | Medium | Return the number of islands in a 2D binary grid where '1' represents land and '0' represents water. |
 | [206](https://leetcode.com/problems/reverse-linked-list/) | [Reverse Linked List](206-reverse-linked-list) | Easy | Reverse a singly linked list and return the reversed list. |
 | [207](https://leetcode.com/problems/course-schedule/) | [Course Schedule](207-course-schedule) | Medium | Return true if you can finish all courses given the prerequisites, otherwise return false. |
-| [208](https://leetcode.com/problems/implement-trie-prefix-tree/) | [Implement Trie (Prefix Tree)](208-implement-trie-prefix-tree) | Medium | Implement a Trie (Prefix Tree) with insert, search, and startsWith methods. |
+| [208](https://leetcode.com/problems/implement-trie-prefix-tree/) | [Implement Trie (Prefix Tree)](208-implement-trie-prefix-tree) | Medium | Trie is a prefix tree with insert, search, and startsWith methods. |
 | [209](https://leetcode.com/problems/minimum-size-subarray-sum/) | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum) | Medium |  |
-| [211](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | [Design Add and Search Words Data Structure](211-design-add-and-search-words-data-structure) | Medium | Design a data structure supporting add and search operations with '.' wildcard. |
+| [211](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | [Design Add and Search Words Data Structure](211-design-add-and-search-words-data-structure) | Medium | WordDictionary adds words and searches them, with '.' as a wildcard. |
 | [212](https://leetcode.com/problems/word-search-ii/) | [Word Search II](212-word-search-ii) | Hard | Return all words from the list that can be constructed from letters of sequentially adjacent cells on the board. |
 | [213](https://leetcode.com/problems/house-robber-ii/) | [House Robber II](213-house-robber-ii) | Medium | Return the maximum amount of money you can rob tonight without alerting the police, given the houses are arranged in a circle. |
 | [215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array) | Medium |  |
@@ -131,8 +131,8 @@
 | [274](https://leetcode.com/problems/h-index/) | [H-Index](274-h-index) | Medium |  |
 | [287](https://leetcode.com/problems/find-the-duplicate-number/) | [Find the Duplicate Number](287-find-the-duplicate-number) | Medium |  |
 | [289](https://leetcode.com/problems/game-of-life/) | [Game of Life](289-game-of-life) | Medium |  |
-| [295](https://leetcode.com/problems/find-median-from-data-stream/) | [Find Median from Data Stream](295-find-median-from-data-stream) | Hard | Find the median from a data stream. |
-| [297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Serialize and Deserialize Binary Tree](297-serialize-and-deserialize-binary-tree) | Hard | Serialize and deserialize a binary tree. |
+| [295](https://leetcode.com/problems/find-median-from-data-stream/) | [Find Median from Data Stream](295-find-median-from-data-stream) | Hard | MedianFinder finds the median of a data stream. |
+| [297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Serialize and Deserialize Binary Tree](297-serialize-and-deserialize-binary-tree) | Hard | Codec serializes a binary tree to a string and deserializes it back. |
 | [300](https://leetcode.com/problems/longest-increasing-subsequence/) | [Longest Increasing Subsequence](300-longest-increasing-subsequence) | Medium | Find the length of the longest strictly increasing subsequence. |
 | [322](https://leetcode.com/problems/coin-change/) | [Coin Change](322-coin-change) | Medium | Return the fewest number of coins needed to make up the given amount. |
 | [324](https://leetcode.com/problems/wiggle-sort-ii/) | [Wiggle Sort II](324-wiggle-sort-ii) | Medium |  |
@@ -257,9 +257,9 @@
 
 | Topic | Summary |
 | --- | --- |
-| [cracking/dp](cracking/dp) |  |
-| [cracking/graph](cracking/graph) |  |
-| [cracking/problems/coin-change](cracking/problems/coin-change) |  |
-| [cracking/recursion](cracking/recursion) |  |
-| [cracking/sort](cracking/sort) |  |
-| [cracking/tree](cracking/tree) |  |
+| [cracking/dp](cracking/dp) | Package dp holds dynamic programming: Fibonacci numbers and paths through a grid. |
+| [cracking/graph](cracking/graph) | Package graph holds a directed graph and two searches for a path through it. |
+| [cracking/problems/coin-change](cracking/problems/coin-change) | Package coinchange counts the ways to make change. |
+| [cracking/recursion](cracking/recursion) | Package recursion holds two recursions: counting files and Fibonacci numbers. |
+| [cracking/sort](cracking/sort) | Package sort holds three sorts: bubble sort, merge sort and quicksort. |
+| [cracking/tree](cracking/tree) | Package tree holds a binary search tree and its three traversals. |

@@ -1,3 +1,4 @@
+// Package rotatefunction solves Rotate Function.
 package rotatefunction
 
 // TODO: summarize the problem in one line.
@@ -18,7 +19,7 @@ package rotatefunction
 //
 // - n == nums.length
 // - 1 <= n <= 10^5
-// - -100 <= nums[i] <= 100
+// - -100 <= nums[i] <= 100.
 func maxRotateFunction(nums []int) int {
 	// Approach:
 	sum := 0

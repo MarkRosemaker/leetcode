@@ -1,3 +1,4 @@
+// Package topkfrequentelements solves Top K Frequent Elements.
 package topkfrequentelements
 
 import (
@@ -68,19 +69,23 @@ type Item struct {
 // A PriorityQueue implements heap.Interface and holds Items.
 type PriorityQueue []*Item
 
+// Len implements heap.Interface.
 func (pq PriorityQueue) Len() int { return len(pq) }
 
+// Less implements heap.Interface.
 func (pq PriorityQueue) Less(i, j int) bool {
 	// We want Pop to give us the lowest priority so we use less than here.
 	return pq[i].count < pq[j].count
 }
 
+// Swap implements heap.Interface.
 func (pq PriorityQueue) Swap(i, j int) {
 	pq[i], pq[j] = pq[j], pq[i]
 	pq[i].index = i
 	pq[j].index = j
 }
 
+// Push implements heap.Interface.
 func (pq *PriorityQueue) Push(x any) {
 	n := len(*pq)
 	item := x.(*Item)
@@ -88,6 +93,7 @@ func (pq *PriorityQueue) Push(x any) {
 	*pq = append(*pq, item)
 }
 
+// Pop implements heap.Interface.
 func (pq *PriorityQueue) Pop() any {
 	old := *pq
 	n := len(old)

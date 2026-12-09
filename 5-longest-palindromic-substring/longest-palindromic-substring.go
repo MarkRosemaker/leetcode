@@ -1,3 +1,4 @@
+// Package longestpalindromicsubstring solves Longest Palindromic Substring.
 package longestpalindromicsubstring
 
 // Find the longest palindromic substring in s.

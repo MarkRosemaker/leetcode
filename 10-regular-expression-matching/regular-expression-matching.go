@@ -1,3 +1,4 @@
+// Package regularexpressionmatching solves Regular Expression Matching.
 package regularexpressionmatching
 
 // TODO: summarize the problem in one line.

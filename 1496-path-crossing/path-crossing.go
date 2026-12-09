@@ -1,5 +1,7 @@
+// Package pathcrossing solves Path Crossing.
 package pathcrossing
 
+// Point is a point on the path, as x and y.
 type Point [2]int
 
 var visitedMark = struct{}{}

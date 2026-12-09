@@ -1,3 +1,4 @@
+// Package longestconsecutivesequence solves Longest Consecutive Sequence.
 package longestconsecutivesequence
 
 // Return the length of the longest consecutive elements sequence in an unsorted array.
@@ -11,7 +12,7 @@ package longestconsecutivesequence
 // Constraints:
 //
 // - 0 <= nums.length <= 10^5
-// - -10^9 <= nums[i] <= 10^9
+// - -10^9 <= nums[i] <= 10^9.
 func longestConsecutive(nums []int) int {
 	// Approach: Use a hash map to track streak counts and iterate to find the longest sequence.
 	// O(n) - check which numbers exist and their initial streak count

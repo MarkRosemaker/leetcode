@@ -7,6 +7,13 @@ The solution is `<slug>.go` and its test `<slug>_test.go`; a few folders keep
 the file names they were written with, and a folder may hold the images the
 problem's text shows.
 
+The code is laid out as `leet new` writes it, which passes the golangci-lint
+configuration devtool generates: a package comment naming the problem, a doc
+comment that opens with a one-line summary, links the problem, holds its text
+and ends with a period, and a comment on every exported name. A design
+problem's doc comment is on its type, so its summary starts with the type's
+name.
+
 A solution is solved once nothing in it panics with `"not solved"`, the
 marker `leet new` writes into a stub. `leet readme` reads the folders and
 writes `README/tail.md`: the solved problems with their title and difficulty

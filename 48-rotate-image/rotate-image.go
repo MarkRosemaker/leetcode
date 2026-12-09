@@ -1,3 +1,4 @@
+// Package rotateimage solves Rotate Image.
 package rotateimage
 
 // Rotate an n x n 2D matrix by 90 degrees clockwise in-place.
@@ -12,7 +13,7 @@ package rotateimage
 //
 // - n == matrix.length == matrix[i].length
 // - 1 <= n <= 20
-// - -1000 <= matrix[i][j] <= 1000
+// - -1000 <= matrix[i][j] <= 1000.
 func rotate(matrix [][]int) {
 	// Approach: Rotate layers of the matrix starting from the outermost layer.
 	n := len(matrix)

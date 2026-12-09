@@ -1,3 +1,4 @@
+// Package complementofbase10integer solves Complement of Base 10 Integer.
 package complementofbase10integer
 
 // TODO: summarize the problem in one line.
@@ -14,7 +15,7 @@ package complementofbase10integer
 //
 // - 0 <= n < 10^9
 //
-// Note: This question is the same as 476: https://leetcode.com/problems/number-complement/
+// Note: This question is the same as 476: https://leetcode.com/problems/number-complement/.
 func bitwiseComplement(n int) int {
 	// Approach:
 	// Special case: the complement of 0 is 1.

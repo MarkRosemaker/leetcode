@@ -1,3 +1,4 @@
+// Package majorityelement solves Majority Element.
 package majorityelement
 
 // TODO: summarize the problem in one line.

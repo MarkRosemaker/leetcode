@@ -1,3 +1,4 @@
+// Package nthtribonaccinumber solves N-th Tribonacci Number.
 package nthtribonaccinumber
 
 var cache = []int{0, 1, 1}

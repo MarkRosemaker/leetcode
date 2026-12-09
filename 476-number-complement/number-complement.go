@@ -1,3 +1,4 @@
+// Package numbercomplement solves Number Complement.
 package numbercomplement
 
 // TODO: summarize the problem in one line.
@@ -14,7 +15,7 @@ package numbercomplement
 //
 // - 1 <= num < 2^31
 //
-// Note: This question is the same as 1009: https://leetcode.com/problems/complement-of-base-10-integer/
+// Note: This question is the same as 1009: https://leetcode.com/problems/complement-of-base-10-integer/.
 func findComplement(num int) int {
 	// Approach:
 	// Special case: the complement of 0 is 1.

@@ -1,3 +1,4 @@
+// Package factorialtrailingzeroes solves Factorial Trailing Zeroes.
 package factorialtrailingzeroes
 
 // TODO: summarize the problem in one line.

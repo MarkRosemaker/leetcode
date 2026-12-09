@@ -1,3 +1,4 @@
+// Package sort holds three sorts: bubble sort, merge sort and quicksort.
 package sort
 
 func bubble(arr []int) {

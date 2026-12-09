@@ -1,3 +1,4 @@
+// Package maximumsubarray solves Maximum Subarray.
 package maximumsubarray
 
 import (
@@ -46,7 +47,7 @@ func maxSubArray2(nums []int) int {
 
 // Time: O(logn) * O(n) = O(nlogn)
 // (Multiplied by O(n) because of maxCrossingSubarray(...))
-// Space: O(logn)
+// Space: O(logn).
 func divideAndConquer(nums []int, left, right int) int {
 	if left == right {
 		return nums[left]
@@ -66,7 +67,7 @@ func divideAndConquer(nums []int, left, right int) int {
 	)
 }
 
-// Time: O(2n/2) = O(n)
+// Time: O(2n/2) = O(n).
 func maxCrossingSubarray(nums []int, left, mid, right int) int {
 	// Time: O(n/2)
 	leftSum, sum := math.MinInt, 0

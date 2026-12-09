@@ -1,9 +1,12 @@
+// Package graph holds a directed graph and two searches for a path through it.
 package graph
 
+// Graph is a directed graph whose nodes are looked up by id.
 type Graph[T any] struct {
 	nodeLookup map[int]*Node[T]
 }
 
+// NewGraph returns an empty graph.
 func NewGraph[T any]() *Graph[T] {
 	return &Graph[T]{
 		nodeLookup: map[int]*Node[T]{},
@@ -14,18 +17,24 @@ func (g *Graph[T]) getNode(id int) *Node[T] {
 	return g.nodeLookup[id]
 }
 
+func (g *Graph[T]) addNode(id int) {
+	g.nodeLookup[id] = &Node[T]{id: id}
+}
+
 func (g *Graph[T]) addEdge(source, destination int) {
 	s := g.getNode(source)
 	d := g.getNode(destination)
 	s.adjacents.add(d)
 }
 
+// Nodes is a list of nodes.
 type Nodes[T any] []*Node[T]
 
 func (n *Nodes[T]) add(node *Node[T]) {
 	*n = append(*n, node)
 }
 
+// Node is a node of a graph, with the nodes its edges lead to.
 type Node[T any] struct {
 	id        int
 	adjacents Nodes[T]

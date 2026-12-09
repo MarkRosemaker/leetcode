@@ -1,3 +1,4 @@
+// Package numberof1bits solves Number of 1 Bits.
 package numberof1bits
 
 const bits = 32

@@ -1,7 +1,8 @@
+// Package sequentialdigits solves Sequential Digits.
 package sequentialdigits
 
 import (
-	"math"
+	"strconv"
 )
 
 const (
@@ -18,7 +19,7 @@ const (
 //
 // Constraints:
 //
-// - 10 <= low <= high <= 10^9
+// - 10 <= low <= high <= 10^9.
 func sequentialDigits(low, high int) []int {
 	// Approach:
 	if high > maxHigh {
@@ -26,15 +27,12 @@ func sequentialDigits(low, high int) []int {
 	}
 
 	// create an array with all the numbers
-	numDigits := int(math.Log10(float64(low))) + 1
-	digits := make([]int, numDigits)
-
-	i := numDigits - 1
-	for low > 0 {
-		digits[i] = low % 10
-		low /= 10
-		i--
+	var digits []int
+	for _, c := range strconv.Itoa(low) {
+		digits = append(digits, int(c-'0'))
 	}
+
+	numDigits := len(digits)
 
 	// create a function that makes the digits sequential
 	nextSequential := func() {

@@ -1,3 +1,4 @@
+// Package minimumoperationstotransformarrayintoalternatingprime solves Minimum Operations to Transform Array into Alternating Prime.
 package minimumoperationstotransformarrayintoalternatingprime
 
 import (
@@ -5,12 +6,12 @@ import (
 	"sort"
 )
 
-// Global slice holding all primes up to maxLimit
+// Global slice holding all primes up to maxLimit.
 var primes []int
 
 const maxLimit = 1.2e5
 
-// init runs automatically before main, builds the prime slice using a sieve
+// init runs automatically before main, builds the prime slice using a sieve.
 func init() {
 	// Sieve of Eratosthenes
 	isComposite := make([]bool, maxLimit+1)
@@ -53,17 +54,18 @@ func init() {
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - 1 <= nums[i] <= 10^5
+// - 1 <= nums[i] <= 10^5.
 func minOperations(nums []int) int {
 	// Approach:
 	ops := 0
 	for i, num := range nums {
-		if i%2 == 0 {
+		switch {
+		case i%2 == 0:
 			// should be prime
 			ops += nextPrime(num) - num
-		} else if num == 2 {
+		case num == 2:
 			ops += 2
-		} else if isPrime(num) {
+		case isPrime(num):
 			ops++
 		}
 	}

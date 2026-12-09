@@ -1,3 +1,4 @@
+// Package longestincreasingsubsequence solves Longest Increasing Subsequence.
 package longestincreasingsubsequence
 
 // Find the length of the longest strictly increasing subsequence.

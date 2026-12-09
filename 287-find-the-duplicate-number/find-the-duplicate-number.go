@@ -1,3 +1,4 @@
+// Package findtheduplicatenumber solves Find the Duplicate Number.
 package findtheduplicatenumber
 
 // TODO: summarize the problem in one line.

@@ -1,3 +1,4 @@
+// Package dominoandtrominotiling solves Domino and Tromino Tiling.
 package dominoandtrominotiling
 
 const divisor = 1e9 + 7
@@ -18,7 +19,7 @@ var cache = []int{1, 1, 2}
 //
 // Constraints:
 //
-// - 1 <= n <= 1000
+// - 1 <= n <= 1000.
 func numTilings(n int) int {
 	// Approach:
 	if n < len(cache) {
@@ -31,7 +32,7 @@ func numTilings(n int) int {
 	return res
 }
 
-// Solution 2: O(1) space, O(n) complexity
+// Solution 2: O(1) space, O(n) complexity.
 func numTilings2(n int) int {
 	if n == 1 {
 		return 1

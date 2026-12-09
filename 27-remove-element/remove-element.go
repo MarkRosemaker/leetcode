@@ -1,3 +1,4 @@
+// Package removeelement solves Remove Element.
 package removeelement
 
 // TODO: summarize the problem in one line.
@@ -34,7 +35,7 @@ package removeelement
 //
 // - 0 <= nums.length <= 100
 // - 0 <= nums[i] <= 50
-// - 0 <= val <= 100
+// - 0 <= val <= 100.
 func removeElement(nums []int, val int) int {
 	// Approach:
 	writeIdx := 0

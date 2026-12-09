@@ -1,3 +1,4 @@
+// Package twistedmirrorpathcount solves Twisted Mirror Path Count.
 package twistedmirrorpathcount
 
 const (
@@ -5,6 +6,7 @@ const (
 	numDirections = 2
 )
 
+// Position is a cell, as its row and column.
 type Position [numDirections]int
 
 // TODO: summarize the problem in one line.
@@ -35,7 +37,7 @@ type Position [numDirections]int
 // - n == grid[i].length
 // - 2 <= m, n <= 500
 // - grid[i][j] is either 0 or 1.
-// - grid[0][0] == grid[m - 1][n - 1] == 0
+// - grid[0][0] == grid[m - 1][n - 1] == 0.
 func uniquePaths(grid [][]int) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

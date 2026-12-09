@@ -1,3 +1,4 @@
+// Package zigzagconversion solves Zigzag Conversion.
 package zigzagconversion
 
 // TODO: summarize the problem in one line.
@@ -20,7 +21,7 @@ package zigzagconversion
 //
 // - 1 <= s.length <= 1000
 // - s consists of English letters (lower-case and upper-case), ',' and '.'.
-// - 1 <= numRows <= 1000
+// - 1 <= numRows <= 1000.
 func convert(s string, numRows int) string {
 	// Approach:
 	if numRows == 1 {
@@ -71,9 +72,10 @@ func convert2(s string, numRows int) string {
 		matrix[row] = append(matrix[row], b)
 
 		// decide if we switch direction
-		if row == numRows-1 {
+		switch row {
+		case numRows - 1:
 			down = false
-		} else if row == 0 {
+		case 0:
 			down = true
 		}
 

@@ -1,3 +1,4 @@
+// Package wordsearchii solves Word Search II.
 package wordsearchii
 
 // Return all words from the list that can be constructed from letters of sequentially adjacent cells on the board.

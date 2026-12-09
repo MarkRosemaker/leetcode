@@ -1,3 +1,4 @@
+// Package arrayofdoubledpairs solves Array of Doubled Pairs.
 package arrayofdoubledpairs
 
 import (
@@ -14,7 +15,7 @@ import (
 //
 // - 2 <= arr.length <= 3 * 10^4
 // - arr.length is even.
-// - -10^5 <= arr[i] <= 10^5
+// - -10^5 <= arr[i] <= 10^5.
 func canReorderDoubled(arr []int) bool {
 	// Approach:
 	// Count the frequency of each number in the array.

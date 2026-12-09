@@ -1,3 +1,4 @@
+// Package findthemostcommonresponse solves Find the Most Common Response.
 package findthemostcommonresponse
 
 // TODO: summarize the problem in one line.
@@ -13,7 +14,7 @@ package findthemostcommonresponse
 // - 1 <= responses.length <= 1000
 // - 1 <= responses[i].length <= 1000
 // - 1 <= responses[i][j].length <= 10
-// - responses[i][j] consists of only lowercase English letters
+// - responses[i][j] consists of only lowercase English letters.
 func findCommonResponse(responses [][]string) string {
 	// Approach:
 	freq := make(map[string]int)

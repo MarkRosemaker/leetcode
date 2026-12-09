@@ -1,3 +1,4 @@
+// Package numberofislands solves Number of Islands.
 package numberofislands
 
 // Return the number of islands in a 2D binary grid where '1' represents land and '0' represents water.

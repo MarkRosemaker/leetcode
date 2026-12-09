@@ -1,3 +1,4 @@
+// Package addingtwonegabinarynumbers solves Adding Two Negabinary Numbers.
 package addingtwonegabinarynumbers
 
 import (
@@ -18,7 +19,7 @@ import (
 //
 // - 1 <= arr1.length, arr2.length <= 1000
 // - arr1[i] and arr2[i] are 0 or 1
-// - arr1 and arr2 have no leading zeros
+// - arr1 and arr2 have no leading zeros.
 func addNegabinary(arr1, arr2 []int) []int {
 	// Approach:
 	if len(arr1) < len(arr2) {

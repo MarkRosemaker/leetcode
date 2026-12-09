@@ -1,3 +1,4 @@
+// Package checkifnanditsdoubleexist solves Check If N and Its Double Exist.
 package checkifnanditsdoubleexist
 
 type set map[int]struct{}
@@ -20,7 +21,7 @@ func (s set) has(num int) bool {
 // Constraints:
 //
 // - 2 <= arr.length <= 500
-// - -10^3 <= arr[i] <= 10^3
+// - -10^3 <= arr[i] <= 10^3.
 func checkIfExist(arr []int) bool {
 	// Approach:
 	m := make(set, len(arr))

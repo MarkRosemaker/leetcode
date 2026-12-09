@@ -1,3 +1,4 @@
+// Package wigglesortii solves Wiggle Sort II.
 package wigglesortii
 
 const (

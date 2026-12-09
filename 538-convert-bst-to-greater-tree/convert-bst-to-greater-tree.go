@@ -1,7 +1,9 @@
+// Package convertbsttogreatertree solves Convert BST to Greater Tree.
 package convertbsttogreatertree
 
 import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -23,7 +25,7 @@ type TreeNode = binarytree.Node[int]
 // - All the values in the tree are unique.
 // - root is guaranteed to be a valid binary search tree.
 //
-// Note: This question is the same as 1038: https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/
+// Note: This question is the same as 1038: https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/.
 func convertBST(root *TreeNode) *TreeNode {
 	// Approach:
 	sum := 0

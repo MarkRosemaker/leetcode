@@ -1,3 +1,4 @@
+// Package countandsay solves Count and Say.
 package countandsay
 
 import (
@@ -27,7 +28,7 @@ func countAndSay(n int) string {
 	return toString(countAndSayEncoded(n))
 }
 
-// Digit represents a group in the count-and-say sequence: [count, digit value]
+// Digit represents a group in the count-and-say sequence: [count, digit value].
 type Digit [2]int
 
 const count, value = 0, 1

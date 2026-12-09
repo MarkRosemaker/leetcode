@@ -1,3 +1,4 @@
+// Package findfirstandlastpositionofelementinsortedarray solves Find First and Last Position of Element in Sorted Array.
 package findfirstandlastpositionofelementinsortedarray
 
 // TODO: summarize the problem in one line.
@@ -15,7 +16,7 @@ package findfirstandlastpositionofelementinsortedarray
 // - 0 <= nums.length <= 10^5
 // - -10^9 <= nums[i] <= 10^9
 // - nums is a non-decreasing array.
-// - -10^9 <= target <= 10^9
+// - -10^9 <= target <= 10^9.
 func searchRange(nums []int, target int) []int {
 	// Approach:
 	// Check if the array is empty

@@ -1,3 +1,4 @@
+// Package mergesortedarray solves Merge Sorted Array.
 package mergesortedarray
 
 // TODO: summarize the problem in one line.

@@ -1,7 +1,6 @@
 package serializeanddeserializebinarytree
 
 import (
-	"math"
 	"testing"
 
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
@@ -9,8 +8,6 @@ import (
 
 func TestSerializeAndDeserializeBinaryTree(t *testing.T) {
 	t.Parallel()
-
-	const null = math.MaxInt
 
 	for _, tc := range []string{
 		"[1,2,3,null,null,4,5]",

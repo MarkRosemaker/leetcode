@@ -1,3 +1,4 @@
+// Package permutations solves Permutations.
 package permutations
 
 import (

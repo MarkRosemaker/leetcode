@@ -1,3 +1,4 @@
+// Package countsubmatriceswithequalfrequencyofxandy solves Count Submatrices With Equal Frequency of X and Y.
 package countsubmatriceswithequalfrequencyofxandy
 
 // TODO: summarize the problem in one line.

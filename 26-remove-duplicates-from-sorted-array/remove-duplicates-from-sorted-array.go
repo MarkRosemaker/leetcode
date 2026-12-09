@@ -1,3 +1,4 @@
+// Package removeduplicatesfromsortedarray solves Remove Duplicates from Sorted Array.
 package removeduplicatesfromsortedarray
 
 import "slices"

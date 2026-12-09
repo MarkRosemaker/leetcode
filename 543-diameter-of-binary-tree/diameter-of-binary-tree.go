@@ -1,7 +1,9 @@
+// Package diameterofbinarytree solves Diameter of Binary Tree.
 package diameterofbinarytree
 
 import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -17,7 +19,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [1, 10^4].
-// - -100 <= Node.val <= 100
+// - -100 <= Node.val <= 100.
 func diameterOfBinaryTree(root *TreeNode) int {
 	// Approach:
 	d, _ := getDiameterAndHeight(root)

@@ -1,3 +1,4 @@
+// Package minimumwindowsubstring solves Minimum Window Substring.
 package minimumwindowsubstring
 
 import "math"

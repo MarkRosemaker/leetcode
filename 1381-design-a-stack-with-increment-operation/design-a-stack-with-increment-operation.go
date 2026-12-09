@@ -1,6 +1,7 @@
+// Package designastackwithincrementoperation solves Design a Stack With Increment Operation.
 package designastackwithincrementoperation
 
-// TODO: summarize the problem in one line.
+// CustomStack TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/design-a-stack-with-increment-operation/
 //

@@ -1,3 +1,4 @@
+// Package reschedulemeetingsformaximumfreetimei solves Reschedule Meetings for Maximum Free Time I.
 package reschedulemeetingsformaximumfreetimei
 
 // TODO: summarize the problem in one line.

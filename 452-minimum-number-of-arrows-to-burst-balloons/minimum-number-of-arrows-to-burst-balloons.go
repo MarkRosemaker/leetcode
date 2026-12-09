@@ -1,3 +1,4 @@
+// Package minimumnumberofarrowstoburstballoons solves Minimum Number of Arrows to Burst Balloons.
 package minimumnumberofarrowstoburstballoons
 
 import (
@@ -18,7 +19,7 @@ import (
 //
 // - 1 <= points.length <= 10^5
 // - points[i].length == 2
-// - -2^31 <= x_start < x_end <= 2^31 - 1
+// - -2^31 <= x_start < x_end <= 2^31 - 1.
 func findMinArrowShots(points [][]int) int {
 	// Approach:
 	// sort the balloons by end point

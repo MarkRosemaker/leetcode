@@ -8,7 +8,7 @@
 		"data-structures",
 		"leetcode-solutions"
 	],
-	"coverage": 97.4,
+	"coverage": 99.8,
 	"devtoolVersion": "v0.0.0-20261209153501-5c897e32995b",
 	"kind": "library",
 	"tools": {

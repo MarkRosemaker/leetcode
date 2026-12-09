@@ -1,3 +1,4 @@
+// Package minimumtimedifference solves Minimum Time Difference.
 package minimumtimedifference
 
 import (

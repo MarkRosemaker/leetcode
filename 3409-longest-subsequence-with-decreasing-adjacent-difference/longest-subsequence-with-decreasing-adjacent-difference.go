@@ -1,3 +1,4 @@
+// Package longestsubsequencewithdecreasingadjacentdifference solves Longest Subsequence With Decreasing Adjacent Difference.
 package longestsubsequencewithdecreasingadjacentdifference
 
 const maxNum = 300 // equal to maximum possible difference +1
@@ -15,7 +16,7 @@ const maxNum = 300 // equal to maximum possible difference +1
 // Constraints:
 //
 // - 2 <= nums.length <= 10^4
-// - 1 <= nums[i] <= 300
+// - 1 <= nums[i] <= 300.
 func longestSubsequence(nums []int) int {
 	// Approach:
 	// 2D DP array dp[num][diff]:

@@ -1,3 +1,4 @@
+// Package binarytreezigzaglevelordertraversal solves Binary Tree Zigzag Level Order Traversal.
 package binarytreezigzaglevelordertraversal
 
 import (
@@ -6,6 +7,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -17,7 +19,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [0, 2000].
-// - -100 <= Node.val <= 100
+// - -100 <= Node.val <= 100.
 func zigzagLevelOrder(root *TreeNode) [][]int {
 	// Approach:
 	res := [][]int{}

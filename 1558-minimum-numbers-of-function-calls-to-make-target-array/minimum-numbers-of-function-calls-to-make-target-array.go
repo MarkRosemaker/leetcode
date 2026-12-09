@@ -1,3 +1,4 @@
+// Package minimumnumbersoffunctioncallstomaketargetarray solves Minimum Numbers of Function Calls to Make Target Array.
 package minimumnumbersoffunctioncallstomaketargetarray
 
 import "math/bits"
@@ -19,7 +20,7 @@ import "math/bits"
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - 0 <= nums[i] <= 10^9
+// - 0 <= nums[i] <= 10^9.
 func minOperations(nums []int) int {
 	// Approach:
 	numOpsIncrement, numOpsDoubling := 0, 0

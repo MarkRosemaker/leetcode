@@ -1,3 +1,4 @@
+// Package rotatearray solves Rotate Array.
 package rotatearray
 
 import "slices"

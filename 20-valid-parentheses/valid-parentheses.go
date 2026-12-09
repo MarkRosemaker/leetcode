@@ -1,3 +1,4 @@
+// Package validparentheses solves Valid Parentheses.
 package validparentheses
 
 // Determine if s containing '()', '[]', '{}' is valid.

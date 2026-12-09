@@ -1,3 +1,4 @@
+// Package goalparserinterpretation solves Goal Parser Interpretation.
 package goalparserinterpretation
 
 // TODO: summarize the problem in one line.

@@ -1,7 +1,9 @@
+// Package invertbinarytree solves Invert Binary Tree.
 package invertbinarytree
 
 import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // Return the root of the inverted binary tree.
@@ -13,7 +15,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [0, 100].
-// - -100 <= Node.val <= 100
+// - -100 <= Node.val <= 100.
 func invertTree(root *TreeNode) *TreeNode {
 	// Approach: Recursively swap the left and right children of each node.
 	if root == nil {

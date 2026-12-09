@@ -1,3 +1,4 @@
+// Package courseschedule solves Course Schedule.
 package courseschedule
 
 // Return true if you can finish all courses given the prerequisites, otherwise return false.

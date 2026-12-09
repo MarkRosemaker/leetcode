@@ -1,12 +1,14 @@
+// Package maximumsumofsubsequencewithnonadjacentelements solves Maximum Sum of Subsequence With Non-adjacent Elements.
 package maximumsumofsubsequencewithnonadjacentelements
 
 const divisor int = 1e9 + 7
 
+// SegmentTree holds the best sums of non-adjacent elements, for ranges of the array.
 type SegmentTree struct {
 	tree []*Node
 }
 
-// Node represents a node in a segment tree
+// Node represents a node in a segment tree.
 type Node struct {
 	start, end int // The range [start, end] that this node covers in the array
 	// Maximum sum of subsequence where neither the left nor the right boundary is included
@@ -19,6 +21,7 @@ type Node struct {
 	s11 int
 }
 
+// NewSegmentTree returns a segment tree over n elements.
 func NewSegmentTree(n int) *SegmentTree {
 	// Allocate memory for up to 4*n nodes
 	tree := &SegmentTree{tree: make([]*Node, n*4)}
@@ -42,7 +45,7 @@ func (st *SegmentTree) build(node, start, end int) {
 	st.build(2*node+1, mid+1, end)
 }
 
-// Function to "merge" two child nodes into the parent node
+// Function to "merge" two child nodes into the parent node.
 func (st *SegmentTree) pushup(node int) {
 	// Get the left and right child nodes
 	left := st.tree[2*node]
@@ -55,7 +58,7 @@ func (st *SegmentTree) pushup(node int) {
 	st.tree[node].s11 = max(left.s10+right.s11, left.s11+right.s01)
 }
 
-// Function to modify a specific element in the array and update the segment tree
+// Function to modify a specific element in the array and update the segment tree.
 func (st *SegmentTree) modify(node, pos, x int) {
 	if st.tree[node].start == st.tree[node].end {
 		// Base case: If the range represents a single element, update its value
@@ -97,7 +100,7 @@ func (st *SegmentTree) modify(node, pos, x int) {
 // - 1 <= queries.length <= 5 * 10^4
 // - queries[i] == [pos_i, x_i]
 // - 0 <= pos_i <= nums.length - 1
-// - -10^5 <= x_i <= 10^5
+// - -10^5 <= x_i <= 10^5.
 func maximumSumSubsequence(nums []int, queries [][]int) int {
 	// Approach:
 	tree := NewSegmentTree(len(nums))

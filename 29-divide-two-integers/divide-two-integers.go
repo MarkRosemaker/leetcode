@@ -1,3 +1,4 @@
+// Package dividetwointegers solves Divide Two Integers.
 package dividetwointegers
 
 import "math"
@@ -17,7 +18,7 @@ import "math"
 // Constraints:
 //
 // - -2^31 <= dividend, divisor <= 2^31 - 1
-// - divisor != 0
+// - divisor != 0.
 func divide(dividend, divisor int) int {
 	// Approach:
 	// Handle the specific overflow edge case for the result.

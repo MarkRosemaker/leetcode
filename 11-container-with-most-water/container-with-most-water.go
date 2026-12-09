@@ -1,3 +1,4 @@
+// Package containerwithmostwater solves Container With Most Water.
 package containerwithmostwater
 
 // Find two lines in height that form a container with the most water.
@@ -16,7 +17,7 @@ package containerwithmostwater
 //
 // - n == height.length
 // - 2 <= n <= 10^5
-// - 0 <= height[i] <= 10^4
+// - 0 <= height[i] <= 10^4.
 func maxArea(height []int) int {
 	// Approach: Two-pointer approach. Move pointers inward, calculate area, and keep the larger height.
 	area := 0

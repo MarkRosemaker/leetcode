@@ -1,9 +1,11 @@
+// Package maximumdifferencebetweennodeandancestor solves Maximum Difference Between Node and Ancestor.
 package maximumdifferencebetweennodeandancestor
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -17,7 +19,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [2, 5000].
-// - 0 <= Node.val <= 10^5
+// - 0 <= Node.val <= 10^5.
 func maxAncestorDiff(root *TreeNode) int {
 	// Approach:
 	var dfs func(n *TreeNode, minA, maxA int) int

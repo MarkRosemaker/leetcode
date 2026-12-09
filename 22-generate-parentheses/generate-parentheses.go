@@ -1,3 +1,4 @@
+// Package generateparentheses solves Generate Parentheses.
 package generateparentheses
 
 // TODO: summarize the problem in one line.
@@ -8,7 +9,7 @@ package generateparentheses
 //
 // Constraints:
 //
-// - 1 <= n <= 8
+// - 1 <= n <= 8.
 func generateParenthesis(n int) []string {
 	// Approach:
 	var (

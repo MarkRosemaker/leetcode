@@ -1,3 +1,4 @@
+// Package getequalsubstringswithinbudget solves Get Equal Substrings Within Budget.
 package getequalsubstringswithinbudget
 
 // TODO: summarize the problem in one line.

@@ -1,3 +1,4 @@
+// Package maximumproductsubarray solves Maximum Product Subarray.
 package maximumproductsubarray
 
 // Find a subarray that has the largest product and return the product.

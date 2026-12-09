@@ -1,9 +1,11 @@
+// Package lowestcommonancestorofdeepestleaves solves Lowest Common Ancestor of Deepest Leaves.
 package lowestcommonancestorofdeepestleaves
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -24,7 +26,7 @@ type TreeNode = binarytree.Node[int]
 // - 0 <= Node.val <= 1000
 // - The values of the nodes in the tree are unique.
 //
-// Note: This question is the same as 865: https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/
+// Note: This question is the same as 865: https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/.
 func lcaDeepestLeaves(n *TreeNode) *TreeNode {
 	// Approach:
 	res, _ := findLCAWithDepth(n)

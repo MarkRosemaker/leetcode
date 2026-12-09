@@ -1,8 +1,9 @@
+// Package maximumnonnegativeproductinamatrix solves Maximum Non Negative Product in a Matrix.
 package maximumnonnegativeproductinamatrix
 
 const divisor = 1_000_000_007
 
-// pair represents the maximum and minimum product up to a certain cell
+// pair represents the maximum and minimum product up to a certain cell.
 type pair [2]int
 
 const maxProduct, minProduct = 0, 1
@@ -24,7 +25,7 @@ const maxProduct, minProduct = 0, 1
 // - m == grid.length
 // - n == grid[i].length
 // - 1 <= m, n <= 15
-// - -4 <= grid[i][j] <= 4
+// - -4 <= grid[i][j] <= 4.
 func maxProductPath(grid [][]int) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

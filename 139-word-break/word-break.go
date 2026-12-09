@@ -1,8 +1,9 @@
+// Package wordbreak solves Word Break.
 package wordbreak
 
 import "sort"
 
-// per the constrains, each word is not very long
+// per the constrains, each word is not very long.
 const maxWordLen = 20
 
 // Return true if the string can be segmented into a space-separated sequence of one or more dictionary words.

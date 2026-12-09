@@ -1,3 +1,4 @@
+// Package reversebits solves Reverse Bits.
 package reversebits
 
 const bits = 32

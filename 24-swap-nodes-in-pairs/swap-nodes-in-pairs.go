@@ -1,7 +1,9 @@
+// Package swapnodesinpairs solves Swap Nodes in Pairs.
 package swapnodesinpairs
 
 import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -13,7 +15,7 @@ type ListNode = linkedlist.Node[int]
 // Constraints:
 //
 // - The number of nodes in the list is in the range [0, 100].
-// - 0 <= Node.val <= 100
+// - 0 <= Node.val <= 100.
 func swapPairs(head *ListNode) *ListNode {
 	// Approach:
 	dummy := &ListNode{Next: head}

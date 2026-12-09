@@ -1,3 +1,4 @@
+// Package findallduplicatesinanarray solves Find All Duplicates in an Array.
 package findallduplicatesinanarray
 
 // TODO: summarize the problem in one line.

@@ -1,9 +1,11 @@
+// Package constructbinarytreefrompreorderandinordertraversal solves Construct Binary Tree from Preorder and Inorder Traversal.
 package constructbinarytreefrompreorderandinordertraversal
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // Construct a binary tree from its preorder and inorder traversal arrays.

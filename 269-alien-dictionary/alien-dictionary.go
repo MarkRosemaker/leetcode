@@ -1,3 +1,4 @@
+// Package aliendictionary solves Alien Dictionary.
 package aliendictionary
 
 const (

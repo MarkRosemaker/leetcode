@@ -1,9 +1,11 @@
+// Package lowestcommonancestorofabinarysearchtree solves Lowest Common Ancestor of a Binary Search Tree.
 package lowestcommonancestorofabinarysearchtree
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // Return the lowest common ancestor (LCA) node of two given nodes in a binary search tree (BST).

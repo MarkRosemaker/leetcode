@@ -1,3 +1,4 @@
+// Package minimumoperationstoequalizebinarystring solves Minimum Operations to Equalize Binary String.
 package minimumoperationstoequalizebinarystring
 
 import (
@@ -6,6 +7,7 @@ import (
 
 const zeros, steps = 0, 1
 
+// State is the zeros left and the steps taken to leave them.
 type State [2]int
 
 // TODO: summarize the problem in one line.
@@ -22,7 +24,7 @@ type State [2]int
 //
 // - 1 <= s.length <= 10^5
 // - s[i] is either '0' or '1'.
-// - 1 <= k <= s.length
+// - 1 <= k <= s.length.
 func minOperations(s string, k int) int {
 	// Approach:
 	n := len(s)

@@ -1,3 +1,4 @@
+// Package houserobber solves House Robber.
 package houserobber
 
 // Return the maximum amount of money you can rob tonight without alerting the police.
@@ -11,7 +12,7 @@ package houserobber
 // Constraints:
 //
 // - 1 <= nums.length <= 100
-// - 0 <= nums[i] <= 400
+// - 0 <= nums[i] <= 400.
 func rob(nums []int) int {
 	// Approach: Keep track of the maximum for same parity, different parity.
 	// "sameParity" can be thought of as "last time we robbed a house of the same parity"

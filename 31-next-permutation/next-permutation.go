@@ -1,3 +1,4 @@
+// Package nextpermutation solves Next Permutation.
 package nextpermutation
 
 import (
@@ -28,7 +29,7 @@ import (
 // Constraints:
 //
 // - 1 <= nums.length <= 100
-// - 0 <= nums[i] <= 100
+// - 0 <= nums[i] <= 100.
 func nextPermutation(nums []int) {
 	// Approach:
 	// Traverse from the end to find the first pair where nums[i-1] < nums[i]

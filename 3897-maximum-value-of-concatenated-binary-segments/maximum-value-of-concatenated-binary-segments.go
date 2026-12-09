@@ -1,3 +1,4 @@
+// Package maximumvalueofconcatenatedbinarysegments solves Maximum Value of Concatenated Binary Segments.
 package maximumvalueofconcatenatedbinarysegments
 
 import (

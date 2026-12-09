@@ -1,3 +1,4 @@
+// Package setmatrixzeroes solves Set Matrix Zeroes.
 package setmatrixzeroes
 
 import "slices"

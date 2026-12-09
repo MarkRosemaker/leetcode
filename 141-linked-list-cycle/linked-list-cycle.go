@@ -1,7 +1,9 @@
+// Package linkedlistcycle solves Linked List Cycle.
 package linkedlistcycle
 
 import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // Determine if a linked list has a cycle.

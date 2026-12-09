@@ -1,3 +1,4 @@
+// Package besttimetobuyandsellstock solves Best Time to Buy and Sell Stock.
 package besttimetobuyandsellstock
 
 // Return the maximum profit by choosing a single day to buy and a different day to sell stock.
@@ -13,7 +14,7 @@ package besttimetobuyandsellstock
 // Constraints:
 //
 // - 1 <= prices.length <= 10^5
-// - 0 <= prices[i] <= 10^4
+// - 0 <= prices[i] <= 10^4.
 func maxProfit(prices []int) int {
 	// Approach: Track the minimum price to buy and calculate the profit for each day, update max profit.
 	res := 0

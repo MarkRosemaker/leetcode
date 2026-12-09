@@ -1,3 +1,4 @@
+// Package waterbottles solves Water Bottles.
 package waterbottles
 
 // TODO: summarize the problem in one line.
@@ -13,7 +14,7 @@ package waterbottles
 // Constraints:
 //
 // - 1 <= numBottles <= 100
-// - 2 <= numExchange <= 100
+// - 2 <= numExchange <= 100.
 func numWaterBottles(numBottles, numExchange int) int {
 	// Approach:
 	// We first drink all water bottles
