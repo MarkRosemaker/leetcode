@@ -1,0 +1,19 @@
+{
+	"description": "My LeetCode solutions in Go, each with LeetCode's problem text and table tests, scaffolded and published with leet.",
+	"topics": [
+		"leetcode",
+		"go",
+		"golang",
+		"algorithms",
+		"data-structures",
+		"leetcode-solutions"
+	],
+	"coverage": 0,
+	"devtoolVersion": "v0.0.0-20261208181651-5c3523451ad3",
+	"kind": "library",
+	"tools": {
+		"golangci-lint": "v2.15.0",
+		"govulncheck": "v1.10.0",
+		"pkgsite": "v0.7.0"
+	}
+}
