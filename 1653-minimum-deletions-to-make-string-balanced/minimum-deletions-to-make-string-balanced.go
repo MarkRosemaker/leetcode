@@ -1,0 +1,35 @@
+package minimumdeletionstomakestringbalanced
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/
+//
+// You are given a string s consisting only of characters 'a' and 'b'.
+//
+// You can delete any number of characters in s to make s balanced. s is balanced if there is no pair of indices (i,j) such that i < j and s[i] = 'b' and s[j]= 'a'.
+//
+// Return the minimum number of deletions needed to make s balanced.
+//
+// Constraints:
+//
+// - 1 <= s.length <= 10^5
+// - s[i] is 'a' or 'b'.
+func minimumDeletions(s string) int {
+	// Approach:
+	// Keep track of the best result and how many b's we encounter
+	var res, countB int
+	for _, r := range s {
+		if r == 'b' {
+			countB++
+			continue
+		}
+
+		// For each 'a', choose to delete this 'a' (res+1) or all previous 'b's (countB)
+		res++
+		if res > countB {
+			res = countB
+		}
+	}
+
+	return res
+}

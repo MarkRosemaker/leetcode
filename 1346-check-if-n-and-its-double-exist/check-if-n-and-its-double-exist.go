@@ -1,0 +1,36 @@
+package checkifnanditsdoubleexist
+
+type set map[int]struct{}
+
+func (s set) has(num int) bool {
+	_, ok := s[num]
+	return ok
+}
+
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/check-if-n-and-its-double-exist/
+//
+// Given an array arr of integers, check if there exist two indices i and j such that :
+//
+// - i != j
+// - 0 <= i, j < arr.length
+// - arr[i] == 2 * arr[j]
+//
+// Constraints:
+//
+// - 2 <= arr.length <= 500
+// - -10^3 <= arr[i] <= 10^3
+func checkIfExist(arr []int) bool {
+	// Approach:
+	m := make(set, len(arr))
+	for _, num := range arr {
+		if m.has(num*2) || (num%2 == 0 && m.has(num/2)) {
+			return true
+		}
+
+		m[num] = struct{}{}
+	}
+
+	return false
+}
