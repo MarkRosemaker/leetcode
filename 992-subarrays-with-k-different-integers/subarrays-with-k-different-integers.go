@@ -1,3 +1,4 @@
+// Package subarrayswithkdifferentintegers solves Subarrays with K Different Integers.
 package subarrayswithkdifferentintegers
 
 // TODO: summarize the problem in one line.
@@ -15,7 +16,7 @@ package subarrayswithkdifferentintegers
 // Constraints:
 //
 // - 1 <= nums.length <= 2 * 10^4
-// - 1 <= nums[i], k <= nums.length
+// - 1 <= nums[i], k <= nums.length.
 func subarraysWithKDistinct(nums []int, k int) int {
 	// Approach:
 	return countAtMostKDistinct(nums, k) - countAtMostKDistinct(nums, k-1)

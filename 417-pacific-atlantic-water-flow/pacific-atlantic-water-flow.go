@@ -1,3 +1,4 @@
+// Package pacificatlanticwaterflow solves Pacific Atlantic Water Flow.
 package pacificatlanticwaterflow
 
 // Return a list of grid coordinates where rain water can flow to both the Pacific and Atlantic oceans.
@@ -17,7 +18,7 @@ package pacificatlanticwaterflow
 // - m == heights.length
 // - n == heights[r].length
 // - 1 <= m, n <= 200
-// - 0 <= heights[r][c] <= 10^5
+// - 0 <= heights[r][c] <= 10^5.
 func pacificAtlantic(heights [][]int) [][]int {
 	// Approach: Use DFS to mark cells that can flow to each ocean starting from the borders, then find cells that can flow to both oceans.
 	m := len(heights)

@@ -1,3 +1,4 @@
+// Package maximumprofitofoperatingacentennialwheel solves Maximum Profit of Operating a Centennial Wheel.
 package maximumprofitofoperatingacentennialwheel
 
 const customersPerGondola = 4
@@ -19,7 +20,7 @@ const customersPerGondola = 4
 // - n == customers.length
 // - 1 <= n <= 10^5
 // - 0 <= customers[i] <= 50
-// - 1 <= boardingCost, runningCost <= 100
+// - 1 <= boardingCost, runningCost <= 100.
 func minOperationsMaxProfit(customers []int, boardingCost, runningCost int) int {
 	// Approach:
 	// Keep track of the maximum profit and the minimum number of rotations needed to achieve that profit.

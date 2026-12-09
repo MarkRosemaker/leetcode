@@ -1,3 +1,4 @@
+// Package integertoroman solves Integer to Roman.
 package integertoroman
 
 // TODO: summarize the problem in one line.
@@ -26,7 +27,7 @@ package integertoroman
 //
 // Constraints:
 //
-// - 1 <= num <= 3999
+// - 1 <= num <= 3999.
 func intToRoman(num int) string {
 	// Approach:
 	res := []byte{}

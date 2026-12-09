@@ -1,3 +1,4 @@
+// Package ipo solves IPO.
 package ipo
 
 import (
@@ -5,6 +6,7 @@ import (
 	"slices"
 )
 
+// Project is a project's profit and the capital it needs.
 type Project struct {
 	Profit  int
 	Capital int
@@ -13,16 +15,23 @@ type Project struct {
 // An IntMaxHeap is a max-heap of integers.
 type IntMaxHeap []int
 
-func (h IntMaxHeap) Len() int           { return len(h) }
-func (h IntMaxHeap) Less(i, j int) bool { return h[i] > h[j] }
-func (h IntMaxHeap) Swap(i, j int)      { h[i], h[j] = h[j], h[i] }
+// Len implements heap.Interface.
+func (h IntMaxHeap) Len() int { return len(h) }
 
+// Less implements heap.Interface.
+func (h IntMaxHeap) Less(i, j int) bool { return h[i] > h[j] }
+
+// Swap implements heap.Interface.
+func (h IntMaxHeap) Swap(i, j int) { h[i], h[j] = h[j], h[i] }
+
+// Push implements heap.Interface.
 func (h *IntMaxHeap) Push(x any) {
 	// Push and Pop use pointer receivers because they modify the slice's length,
 	// not just its contents.
 	*h = append(*h, x.(int))
 }
 
+// Pop implements heap.Interface.
 func (h *IntMaxHeap) Pop() any {
 	old := *h
 	n := len(old)
@@ -54,7 +63,7 @@ func (h *IntMaxHeap) Pop() any {
 // - n == capital.length
 // - 1 <= n <= 10^5
 // - 0 <= profits[i] <= 10^4
-// - 0 <= capital[i] <= 10^9
+// - 0 <= capital[i] <= 10^9.
 func findMaximizedCapital(k, w int, profits, capital []int) int {
 	// Approach:
 	n := len(profits)

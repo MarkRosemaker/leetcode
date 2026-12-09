@@ -1,3 +1,4 @@
+// Package binarytreepaths solves Binary Tree Paths.
 package binarytreepaths
 
 import (
@@ -6,6 +7,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.
@@ -21,7 +23,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [1, 100].
-// - -100 <= Node.val <= 100
+// - -100 <= Node.val <= 100.
 func binaryTreePaths(root *TreeNode) []string {
 	// Approach:
 	paths := []string{}

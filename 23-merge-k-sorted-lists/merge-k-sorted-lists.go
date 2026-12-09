@@ -1,3 +1,4 @@
+// Package mergeksortedlists solves Merge k Sorted Lists.
 package mergeksortedlists
 
 import (
@@ -6,6 +7,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
 )
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // Merge k sorted linked lists into one sorted linked list.
@@ -73,19 +75,23 @@ type Item struct {
 // A Heap implements heap.Interface and holds Items.
 type Heap []*Item
 
+// Len implements heap.Interface.
 func (h Heap) Len() int { return len(h) }
 
+// Less implements heap.Interface.
 func (h Heap) Less(i, j int) bool {
 	// We want Pop to give us the lowest value.
 	return h[i].node.Val < h[j].node.Val
 }
 
+// Swap implements heap.Interface.
 func (h Heap) Swap(i, j int) {
 	h[i], h[j] = h[j], h[i]
 	h[i].index = i
 	h[j].index = j
 }
 
+// Push implements heap.Interface.
 func (h *Heap) Push(x any) {
 	n := len(*h)
 	it := x.(*Item)
@@ -93,6 +99,7 @@ func (h *Heap) Push(x any) {
 	*h = append(*h, it)
 }
 
+// Pop implements heap.Interface.
 func (h *Heap) Pop() any {
 	old := *h
 	n := len(old)

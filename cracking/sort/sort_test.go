@@ -1,8 +1,8 @@
 package sort
 
 import (
-	"fmt"
 	"slices"
+	"strconv"
 	"testing"
 )
 
@@ -25,7 +25,7 @@ func TestSort(t *testing.T) {
 	} {
 		t.Run(algo.name, func(t *testing.T) {
 			for i, tc := range testCases {
-				t.Run(fmt.Sprintf("%d", i), func(t *testing.T) {
+				t.Run(strconv.Itoa(i), func(t *testing.T) {
 					arr := slices.Clone(tc)
 					algo.fn(arr)
 
@@ -34,7 +34,7 @@ func TestSort(t *testing.T) {
 					}
 				})
 
-				t.Run(fmt.Sprintf("%d-reverse", i), func(t *testing.T) {
+				t.Run(strconv.Itoa(i)+"-reverse", func(t *testing.T) {
 					arr := slices.Clone(tc)
 					slices.Reverse(arr)
 

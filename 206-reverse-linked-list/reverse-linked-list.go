@@ -1,9 +1,11 @@
+// Package reverselinkedlist solves Reverse Linked List.
 package reverselinkedlist
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
 )
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // Reverse a singly linked list and return the reversed list.

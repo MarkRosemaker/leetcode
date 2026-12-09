@@ -1,3 +1,4 @@
+// Package brickwall solves Brick Wall.
 package brickwall
 
 // TODO: summarize the problem in one line.
@@ -17,7 +18,7 @@ package brickwall
 // - 1 <= wall[i].length <= 10^4
 // - 1 <= sum(wall[i].length) <= 2 * 10^4
 // - sum(wall[i]) is the same for each row i.
-// - 1 <= wall[i][j] <= 2^31 - 1
+// - 1 <= wall[i][j] <= 2^31 - 1.
 func leastBricks(wall [][]int) int {
 	// Approach:
 	// Count the gaps for each row

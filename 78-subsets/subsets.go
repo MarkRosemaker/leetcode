@@ -1,3 +1,4 @@
+// Package subsets solves Subsets.
 package subsets
 
 import "slices"

@@ -1,3 +1,4 @@
+// Package exclusivetimeoffunctions solves Exclusive Time of Functions.
 package exclusivetimeoffunctions
 
 import (

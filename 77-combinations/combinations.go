@@ -1,3 +1,4 @@
+// Package combinations solves Combinations.
 package combinations
 
 import (
@@ -16,7 +17,7 @@ import (
 // Constraints:
 //
 // - 1 <= n <= 20
-// - 1 <= k <= n
+// - 1 <= k <= n.
 func combine(n, k int) [][]int {
 	// Approach:
 	// initialize array of combinations with length of binomial of n and k

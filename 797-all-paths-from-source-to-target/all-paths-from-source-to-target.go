@@ -1,3 +1,4 @@
+// Package allpathsfromsourcetotarget solves All Paths From Source to Target.
 package allpathsfromsourcetotarget
 
 import "slices"

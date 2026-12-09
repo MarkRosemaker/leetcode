@@ -1,3 +1,4 @@
+// Package validsudoku solves Valid Sudoku.
 package validsudoku
 
 // TODO: summarize the problem in one line.

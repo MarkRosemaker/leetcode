@@ -1,3 +1,4 @@
+// Package sumoftwointegers solves Sum of Two Integers.
 package sumoftwointegers
 
 // Return the sum of two integers without using the operators + and -.
@@ -8,7 +9,7 @@ package sumoftwointegers
 //
 // Constraints:
 //
-// - -1000 <= a, b <= 1000
+// - -1000 <= a, b <= 1000.
 func getSum(a, b int) int {
 	// Approach: Use bitwise XOR to add without carrying and bitwise AND followed by left shift to handle the carry.
 	for b != 0 {

@@ -1,3 +1,4 @@
+// Package singlenumber solves Single Number.
 package singlenumber
 
 // TODO: summarize the problem in one line.

@@ -1,3 +1,4 @@
+// Package countdigitappearances solves Count Digit Appearances.
 package countdigitappearances
 
 // TODO: summarize the problem in one line.
@@ -12,7 +13,7 @@ package countdigitappearances
 //
 // - 1 <= nums.length <= 1000
 // - 1 <= nums[i] <= 10^6
-// - 0 <= digit <= 9
+// - 0 <= digit <= 9.
 func countDigitOccurrences(nums []int, digit int) int {
 	// Approach:
 	count := 0

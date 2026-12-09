@@ -1,3 +1,4 @@
+// Package thresholdmajorityqueries solves Threshold Majority Queries.
 package thresholdmajorityqueries
 
 import (
@@ -32,7 +33,7 @@ type query struct {
 // - 1 <= queries.length <= 5 * 10^4
 // - queries[i] = [l_i, r_i, threshold_i]
 // - 0 <= l_i <= r_i < n
-// - 1 <= threshold_i <= r_i - l_i + 1
+// - 1 <= threshold_i <= r_i - l_i + 1.
 func subarrayMajority(nums []int, queries [][]int) []int {
 	n, m := len(nums), len(queries)
 

@@ -1,3 +1,4 @@
+// Package spiralmatrixii solves Spiral Matrix II.
 package spiralmatrixii
 
 // TODO: summarize the problem in one line.
@@ -8,7 +9,7 @@ package spiralmatrixii
 //
 // Constraints:
 //
-// - 1 <= n <= 20
+// - 1 <= n <= 20.
 func generateMatrix(n int) [][]int {
 	// Approach:
 	// Initialize the matrix

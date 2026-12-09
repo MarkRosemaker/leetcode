@@ -1,3 +1,4 @@
+// Package kokoeatingbananas solves Koko Eating Bananas.
 package kokoeatingbananas
 
 import (
@@ -21,7 +22,7 @@ import (
 //
 // - 1 <= piles.length <= 10^4
 // - piles.length <= h <= 10^9
-// - 1 <= piles[i] <= 10^9
+// - 1 <= piles[i] <= 10^9.
 func minEatingSpeed(piles []int, h int) int {
 	// Approach:
 	l, r := 1, slices.Max(piles)

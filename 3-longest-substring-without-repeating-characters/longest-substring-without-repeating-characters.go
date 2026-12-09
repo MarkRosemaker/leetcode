@@ -1,3 +1,4 @@
+// Package longestsubstringwithoutrepeatingcharacters solves Longest Substring Without Repeating Characters.
 package longestsubstringwithoutrepeatingcharacters
 
 // Find the length of the longest substring in s without duplicate characters.

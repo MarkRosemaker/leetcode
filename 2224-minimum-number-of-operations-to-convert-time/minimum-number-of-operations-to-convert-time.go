@@ -1,3 +1,4 @@
+// Package minimumnumberofoperationstoconverttime solves Minimum Number of Operations to Convert Time.
 package minimumnumberofoperationstoconverttime
 
 import (
@@ -20,7 +21,7 @@ import (
 // Constraints:
 //
 // - current and correct are in the format "HH:MM"
-// - current <= correct
+// - current <= correct.
 func convertTime(current, correct string) int {
 	// Approach:
 	diff := parseTime(correct) - parseTime(current)
@@ -34,7 +35,7 @@ func convertTime(current, correct string) int {
 	return ops
 }
 
-// parseTime converts a time string to minutes
+// parseTime converts a time string to minutes.
 func parseTime(ts string) int {
 	// t, _ := time.Parse("15:04", ts)
 	// return t.Minute() + t.Hour()*60

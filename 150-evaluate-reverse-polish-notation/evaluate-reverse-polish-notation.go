@@ -1,3 +1,4 @@
+// Package evaluatereversepolishnotation solves Evaluate Reverse Polish Notation.
 package evaluatereversepolishnotation
 
 import (

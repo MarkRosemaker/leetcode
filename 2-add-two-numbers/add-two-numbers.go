@@ -1,9 +1,11 @@
+// Package addtwonumbers solves Add Two Numbers.
 package addtwonumbers
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
 )
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // TODO: summarize the problem in one line.

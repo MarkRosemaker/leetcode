@@ -1,3 +1,4 @@
+// Package countcellsinoverlappinghorizontalandverticalsubstrings solves Count Cells in Overlapping Horizontal and Vertical Substrings.
 package countcellsinoverlappinghorizontalandverticalsubstrings
 
 // TODO: summarize the problem in one line.

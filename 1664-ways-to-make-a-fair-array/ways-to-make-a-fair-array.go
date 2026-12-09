@@ -1,3 +1,4 @@
+// Package waystomakeafairarray solves Ways to Make a Fair Array.
 package waystomakeafairarray
 
 // TODO: summarize the problem in one line.
@@ -19,7 +20,7 @@ package waystomakeafairarray
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - 1 <= nums[i] <= 10^4
+// - 1 <= nums[i] <= 10^4.
 func waysToMakeFair(nums []int) int {
 	// Approach:
 	// Calculate the difference between odd and even sums, excluding the first element

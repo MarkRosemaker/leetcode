@@ -1,3 +1,4 @@
+// Package wordsearch solves Word Search.
 package wordsearch
 
 import "slices"

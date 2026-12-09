@@ -1,3 +1,4 @@
+// Package wordladderii solves Word Ladder II.
 package wordladderii
 
 // TODO: summarize the problem in one line.
@@ -114,7 +115,7 @@ func findLadders(beginWord, endWord string, wordList []string) [][]string {
 	return res
 }
 
-// isAdjacent returns true if a and b differ by exactly one character
+// isAdjacent returns true if a and b differ by exactly one character.
 func isAdjacent(a, b string) bool {
 	for i := range a {
 		if a[i] == b[i] {

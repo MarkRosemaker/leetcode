@@ -1,3 +1,4 @@
+// Package encodeanddecodestrings solves Encode and Decode Strings.
 package encodeanddecodestrings
 
 import (
@@ -6,11 +7,11 @@ import (
 )
 
 const (
-	// separate the preamble from the concatenated strings
+	// separate the preamble from the concatenated strings.
 	sepPreamble = '|'
-	// separate the lengths from each other in the preamble
+	// separate the lengths from each other in the preamble.
 	sepLengths = ','
-	// the zero byte, if subtracted from '0' to '9' gives the digit
+	// the zero byte, if subtracted from '0' to '9' gives the digit.
 	zero = '0'
 )
 

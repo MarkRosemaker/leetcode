@@ -1,3 +1,4 @@
+// Package triangle solves Triangle.
 package triangle
 
 import "slices"

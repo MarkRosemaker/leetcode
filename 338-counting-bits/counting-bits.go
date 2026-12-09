@@ -1,3 +1,4 @@
+// Package countingbits solves Counting Bits.
 package countingbits
 
 // Return an array where each element is the number of 1's in the binary representation of the corresponding index.

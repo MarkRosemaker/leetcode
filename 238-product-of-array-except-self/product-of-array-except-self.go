@@ -1,3 +1,4 @@
+// Package productofarrayexceptself solves Product of Array Except Self.
 package productofarrayexceptself
 
 import (

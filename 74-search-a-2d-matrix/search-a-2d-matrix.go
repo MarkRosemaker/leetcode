@@ -1,3 +1,4 @@
+// Package searcha2dmatrix solves Search a 2D Matrix.
 package searcha2dmatrix
 
 // TODO: summarize the problem in one line.
@@ -18,7 +19,7 @@ package searcha2dmatrix
 // - m == matrix.length
 // - n == matrix[i].length
 // - 1 <= m, n <= 100
-// - -10^4 <= matrix[i][j], target <= 10^4
+// - -10^4 <= matrix[i][j], target <= 10^4.
 func searchMatrix(matrix [][]int, target int) bool {
 	// Approach:
 	m, n := len(matrix), len(matrix[0])

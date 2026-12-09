@@ -1,17 +1,19 @@
+// Package tree holds a binary search tree and its three traversals.
 package tree
 
-import "fmt"
-
+// BinaryNode is a node of a binary search tree.
 type BinaryNode struct {
 	Data  int
 	Left  *BinaryNode
 	Right *BinaryNode
 }
 
+// NewBinaryNode returns a tree of one node holding value.
 func NewBinaryNode(value int) *BinaryNode {
 	return &BinaryNode{Data: value}
 }
 
+// Insert adds value to the tree, to the left of the values greater than it.
 func (n *BinaryNode) Insert(value int) {
 	if value <= n.Data {
 		if n.Left == nil {
@@ -28,6 +30,7 @@ func (n *BinaryNode) Insert(value int) {
 	}
 }
 
+// Contains reports whether the tree holds value.
 func (n *BinaryNode) Contains(value int) bool {
 	if n.Data == value {
 		return true
@@ -48,38 +51,38 @@ func (n *BinaryNode) Contains(value int) bool {
 	}
 }
 
-func (n *BinaryNode) printInOrder() {
+func (n *BinaryNode) inOrder(visit func(int)) {
 	if n.Left != nil {
-		n.Left.printInOrder()
+		n.Left.inOrder(visit)
 	}
 
-	fmt.Println(n.Data)
+	visit(n.Data)
 
 	if n.Right != nil {
-		n.Right.printInOrder()
+		n.Right.inOrder(visit)
 	}
 }
 
-func (n *BinaryNode) printPreOrder() {
-	fmt.Println(n.Data)
+func (n *BinaryNode) preOrder(visit func(int)) {
+	visit(n.Data)
 
 	if n.Left != nil {
-		n.Left.printPreOrder()
+		n.Left.preOrder(visit)
 	}
 
 	if n.Right != nil {
-		n.Right.printPreOrder()
+		n.Right.preOrder(visit)
 	}
 }
 
-func (n *BinaryNode) printPostOrder() {
+func (n *BinaryNode) postOrder(visit func(int)) {
 	if n.Left != nil {
-		n.Left.printPostOrder()
+		n.Left.postOrder(visit)
 	}
 
 	if n.Right != nil {
-		n.Right.printPostOrder()
+		n.Right.postOrder(visit)
 	}
 
-	fmt.Println(n.Data)
+	visit(n.Data)
 }

@@ -1,9 +1,11 @@
+// Package kthsmallestelementinabst solves Kth Smallest Element in a BST.
 package kthsmallestelementinabst
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // Return the kth smallest value (1-indexed) of all the values of the nodes in the binary search tree.

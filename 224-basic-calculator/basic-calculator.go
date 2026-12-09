@@ -1,3 +1,4 @@
+// Package basiccalculator solves Basic Calculator.
 package basiccalculator
 
 // TODO: summarize the problem in one line.

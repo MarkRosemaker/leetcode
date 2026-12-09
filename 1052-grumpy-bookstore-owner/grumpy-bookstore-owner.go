@@ -1,3 +1,4 @@
+// Package grumpybookstoreowner solves Grumpy Bookstore Owner.
 package grumpybookstoreowner
 
 const isGrumpy, isNotGrumpy = 1, 0

@@ -1,3 +1,4 @@
+// Package majorityfrequencycharacters solves Majority Frequency Characters.
 package majorityfrequencycharacters
 
 // TODO: summarize the problem in one line.

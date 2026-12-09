@@ -1,7 +1,6 @@
 package subtreeofanothertree
 
 import (
-	"math"
 	"testing"
 
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
@@ -9,8 +8,6 @@ import (
 
 func TestIsSubtree(t *testing.T) {
 	t.Parallel()
-
-	const null = math.MaxInt
 
 	for _, tc := range []struct {
 		root    string

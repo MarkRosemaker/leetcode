@@ -1,8 +1,10 @@
+// Package containvirus solves Contain Virus.
 package containvirus
 
 // Cell represents a cell in the grid, with its row and column indices.
 type Cell = [2]int
 
+// Cells is a set of cells.
 type Cells map[Cell]struct{}
 
 func (cs Cells) set(r, c int) { cs[Cell{r, c}] = struct{}{} }
@@ -37,7 +39,7 @@ func (w *World) newRegion(visited [][]bool, rStart, cStart int) *Region {
 	return r
 }
 
-// addCell adds an infected cell to the region
+// addCell adds an infected cell to the region.
 func (reg *Region) addCell(w *World, visited [][]bool, r, c int) {
 	if visited[r][c] { // already visited
 		return

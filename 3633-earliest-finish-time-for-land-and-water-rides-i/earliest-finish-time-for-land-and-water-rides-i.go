@@ -1,3 +1,4 @@
+// Package earliestfinishtimeforlandandwaterridesi solves Earliest Finish Time for Land and Water Rides I.
 package earliestfinishtimeforlandandwaterridesi
 
 import (
@@ -31,7 +32,7 @@ import (
 // - 1 <= n, m <= 100
 // - landStartTime.length == landDuration.length == n
 // - waterStartTime.length == waterDuration.length == m
-// - 1 <= landStartTime[i], landDuration[i], waterStartTime[j], waterDuration[j] <= 1000
+// - 1 <= landStartTime[i], landDuration[i], waterStartTime[j], waterDuration[j] <= 1000.
 func earliestFinishTime(
 	landStartTime, landDuration []int,
 	waterStartTime, waterDuration []int,

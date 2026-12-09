@@ -1,3 +1,4 @@
+// Package findtheleastfrequentdigit solves Find The Least Frequent Digit.
 package findtheleastfrequentdigit
 
 const base = 10
@@ -14,7 +15,7 @@ const base = 10
 //
 // Constraints:
 //
-// - 1 <= n <= 2^31 - 1
+// - 1 <= n <= 2^31 - 1.
 func getLeastFrequentDigit(n int) int {
 	// Approach:
 	freq := make([]int, base)

@@ -1,3 +1,4 @@
+// Package decodeways solves Decode Ways.
 package decodeways
 
 import "slices"

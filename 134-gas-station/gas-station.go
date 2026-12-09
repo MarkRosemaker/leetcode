@@ -1,3 +1,4 @@
+// Package gasstation solves Gas Station.
 package gasstation
 
 // TODO: summarize the problem in one line.

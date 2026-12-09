@@ -1,3 +1,4 @@
+// Package wherewilltheballfall solves Where Will the Ball Fall.
 package wherewilltheballfall
 
 // TODO: summarize the problem in one line.

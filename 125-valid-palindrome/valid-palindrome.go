@@ -1,3 +1,4 @@
+// Package validpalindrome solves Valid Palindrome.
 package validpalindrome
 
 // Return true if a given string is a palindrome, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters.

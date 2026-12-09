@@ -1,7 +1,9 @@
+// Package groupanagrams solves Group Anagrams.
 package groupanagrams
 
 const keyLength = 'z' - 'a' + 1 // runes are between 'a' and 'z'
 
+// Key counts a word's letters, so that anagrams share it.
 type Key [keyLength]byte
 
 // Group anagrams together from an array of strings.

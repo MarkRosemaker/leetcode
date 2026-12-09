@@ -1,3 +1,4 @@
+// Package jumpgame solves Jump Game.
 package jumpgame
 
 import (
@@ -15,7 +16,7 @@ import (
 // Constraints:
 //
 // - 1 <= nums.length <= 10^4
-// - 0 <= nums[i] <= 10^5
+// - 0 <= nums[i] <= 10^5.
 func canJump(nums []int) bool {
 	// Approach: Iterate backward and adjust the reachable index based on jump lengths.
 	idxReachesEnd := len(nums) - 1

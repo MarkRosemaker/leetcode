@@ -1,3 +1,4 @@
+// Package besttimetobuyandsellstockii solves Best Time to Buy and Sell Stock II.
 package besttimetobuyandsellstockii
 
 // TODO: summarize the problem in one line.
@@ -13,7 +14,7 @@ package besttimetobuyandsellstockii
 // Constraints:
 //
 // - 1 <= prices.length <= 3 * 10^4
-// - 0 <= prices[i] <= 10^4
+// - 0 <= prices[i] <= 10^4.
 func maxProfit(prices []int) int {
 	// Approach:
 	res := 0

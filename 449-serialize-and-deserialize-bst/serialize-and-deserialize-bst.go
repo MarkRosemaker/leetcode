@@ -1,3 +1,4 @@
+// Package serializeanddeserializebst solves Serialize and Deserialize BST.
 package serializeanddeserializebst
 
 import (
@@ -6,6 +7,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 const (
@@ -14,7 +16,7 @@ const (
 	sepRightEnd  = ')'
 )
 
-// TODO: summarize the problem in one line.
+// Codec TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/serialize-and-deserialize-bst/
 //
@@ -35,6 +37,7 @@ type Codec struct {
 	i    int
 }
 
+// Constructor returns a new Codec.
 func Constructor() Codec { return Codec{} }
 
 func (c *Codec) serialize(root *TreeNode) string {

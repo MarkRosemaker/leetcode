@@ -1,3 +1,4 @@
+// Package searchinrotatedsortedarray solves Search in Rotated Sorted Array.
 package searchinrotatedsortedarray
 
 // Search for a target value in a rotated sorted array.
@@ -18,7 +19,7 @@ package searchinrotatedsortedarray
 // - -10^4 <= nums[i] <= 10^4
 // - All values of nums are unique.
 // - nums is an ascending array that is possibly rotated.
-// - -10^4 <= target <= 10^4
+// - -10^4 <= target <= 10^4.
 func search(nums []int, target int) int {
 	// Approach: Binary search. Determine which half is ordered and search within it.
 	l, r := 0, len(nums)-1

@@ -1,3 +1,4 @@
+// Package ransomnote solves Ransom Note.
 package ransomnote
 
 const numLetters = 'z' - 'a' + 1

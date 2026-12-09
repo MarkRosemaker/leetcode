@@ -1,6 +1,7 @@
+// Package minstack solves Min Stack.
 package minstack
 
-// TODO: summarize the problem in one line.
+// MinStack TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/min-stack/
 //

@@ -1,3 +1,4 @@
+// Package lastmomentbeforeallantsfalloutofaplank solves Last Moment Before All Ants Fall Out of a Plank.
 package lastmomentbeforeallantsfalloutofaplank
 
 import (

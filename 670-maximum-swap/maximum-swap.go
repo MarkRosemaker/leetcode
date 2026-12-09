@@ -1,3 +1,4 @@
+// Package maximumswap solves Maximum Swap.
 package maximumswap
 
 import (
@@ -14,7 +15,7 @@ import (
 //
 // Constraints:
 //
-// - 0 <= num <= 10^8
+// - 0 <= num <= 10^8.
 func maximumSwap(num int) int {
 	// Approach:
 	// Create an array to store the digits of the number

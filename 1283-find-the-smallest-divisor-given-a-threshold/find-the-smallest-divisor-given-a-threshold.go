@@ -1,3 +1,4 @@
+// Package findthesmallestdivisorgivenathreshold solves Find the Smallest Divisor Given a Threshold.
 package findthesmallestdivisorgivenathreshold
 
 import (
@@ -19,7 +20,7 @@ import (
 //
 // - 1 <= nums.length <= 5 * 10^4
 // - 1 <= nums[i] <= 10^6
-// - nums.length <= threshold <= 10^6
+// - nums.length <= threshold <= 10^6.
 func smallestDivisor(nums []int, threshold int) int {
 	// Approach:
 	isBelowThreshold := func(divisor int) bool {

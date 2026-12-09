@@ -1,3 +1,4 @@
+// Package numberofstudentsdoinghomeworkatagiventime solves Number of Students Doing Homework at a Given Time.
 package numberofstudentsdoinghomeworkatagiventime
 
 // TODO: summarize the problem in one line.
@@ -15,7 +16,7 @@ package numberofstudentsdoinghomeworkatagiventime
 // - startTime.length == endTime.length
 // - 1 <= startTime.length <= 100
 // - 1 <= startTime[i] <= endTime[i] <= 1000
-// - 1 <= queryTime <= 1000
+// - 1 <= queryTime <= 1000.
 func busyStudent(startTime, endTime []int, queryTime int) int {
 	// Approach:
 	res := 0

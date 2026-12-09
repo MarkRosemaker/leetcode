@@ -1,10 +1,11 @@
+// Package findmedianfromdatastream solves Find Median from Data Stream.
 package findmedianfromdatastream
 
 import (
 	"container/heap"
 )
 
-// Find the median from a data stream.
+// MedianFinder finds the median of a data stream.
 //
 // https://leetcode.com/problems/find-median-from-data-stream/
 //
@@ -37,8 +38,10 @@ type MedianFinder struct {
 	lower Max[int]
 }
 
+// Constructor returns a new MedianFinder.
 func Constructor() MedianFinder { return MedianFinder{} }
 
+// AddNum implements the problem's addNum.
 func (m *MedianFinder) AddNum(num int) {
 	if len(m.lower) == 0 || num < m.lower[0] {
 		// the number is lower than the median, push it on the heap of lower numbers
@@ -58,6 +61,7 @@ func (m *MedianFinder) AddNum(num int) {
 	}
 }
 
+// FindMedian implements the problem's findMedian.
 func (m *MedianFinder) FindMedian() float64 {
 	if len(m.lower) == len(m.higher) {
 		return float64(m.lower[0]+m.higher[0]) / 2

@@ -1,3 +1,4 @@
+// Package closestequalelementqueries solves Closest Equal Element Queries.
 package closestequalelementqueries
 
 const maxNum = 1e6
@@ -18,7 +19,7 @@ const maxNum = 1e6
 //
 // - 1 <= queries.length <= nums.length <= 10^5
 // - 1 <= nums[i] <= 10^6
-// - 0 <= queries[i] < nums.length
+// - 0 <= queries[i] < nums.length.
 func solveQueries(nums, queries []int) []int {
 	// Approach:
 	n := len(nums)

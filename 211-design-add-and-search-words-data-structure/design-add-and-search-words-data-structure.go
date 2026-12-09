@@ -1,8 +1,9 @@
+// Package designaddandsearchwordsdatastructure solves Design Add and Search Words Data Structure.
 package designaddandsearchwordsdatastructure
 
 import "slices"
 
-// Design a data structure supporting add and search operations with '.' wildcard.
+// WordDictionary adds words and searches them, with '.' as a wildcard.
 //
 // https://leetcode.com/problems/design-add-and-search-words-data-structure/
 //
@@ -30,8 +31,10 @@ type WordDictionary struct {
 
 type trie = WordDictionary
 
+// Constructor returns a new WordDictionary.
 func Constructor() WordDictionary { return WordDictionary{nodes: []*trie{}} }
 
+// AddWord implements the problem's addWord.
 func (w *WordDictionary) AddWord(word string) {
 	n := w
 	for _, c := range word {
@@ -48,6 +51,7 @@ func (w *WordDictionary) AddWord(word string) {
 	n.isEnd = true
 }
 
+// Search implements the problem's search.
 func (w WordDictionary) Search(word string) bool {
 	n := &w
 	for i, c := range word {

@@ -1,3 +1,4 @@
+// Package maximumamountofmoneyrobotcanearn solves Maximum Amount of Money Robot Can Earn.
 package maximumamountofmoneyrobotcanearn
 
 import "math"
@@ -45,7 +46,7 @@ type solver struct {
 // - m == coins.length
 // - n == coins[i].length
 // - 1 <= m, n <= 500
-// - -1000 <= coins[i][j] <= 1000
+// - -1000 <= coins[i][j] <= 1000.
 func maximumAmount(coins [][]int) int {
 	// Approach:
 	m, n := len(coins), len(coins[0])
@@ -83,7 +84,8 @@ func (p solver) solveCell(i, j int) dpState {
 	bestState := dpState{}
 
 	// Retrieve the best dpState from the two possible predecessor cells: from above (i-1, j) and from left (i, j-1).
-	if i > 0 && j > 0 {
+	switch {
+	case i > 0 && j > 0:
 		fromAbove := p.solveCell(i-1, j)
 		fromLeft := p.solveCell(i, j-1)
 		bestState = dpState{
@@ -91,9 +93,9 @@ func (p solver) solveCell(i, j int) dpState {
 			max(fromAbove[1], fromLeft[1]),
 			max(fromAbove[2], fromLeft[2]),
 		}
-	} else if i > 0 {
+	case i > 0:
 		bestState = p.solveCell(i-1, j)
-	} else if j > 0 {
+	case j > 0:
 		bestState = p.solveCell(i, j-1)
 	}
 

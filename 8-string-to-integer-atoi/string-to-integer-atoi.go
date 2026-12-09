@@ -1,3 +1,4 @@
+// Package stringtointegeratoi solves String to Integer (atoi).
 package stringtointegeratoi
 
 import (

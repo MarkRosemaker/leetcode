@@ -1,3 +1,4 @@
+// Package validatebinarytreenodes solves Validate Binary Tree Nodes.
 package validatebinarytreenodes
 
 // TODO: summarize the problem in one line.
@@ -14,7 +15,7 @@ package validatebinarytreenodes
 //
 // - n == leftChild.length == rightChild.length
 // - 1 <= n <= 10^4
-// - -1 <= leftChild[i], rightChild[i] <= n - 1
+// - -1 <= leftChild[i], rightChild[i] <= n - 1.
 func validateBinaryTreeNodes(n int, leftChild, rightChild []int) bool {
 	// Approach:
 	// Count the in-degrees of each node

@@ -1,7 +1,6 @@
 package binarytreezigzaglevelordertraversal
 
 import (
-	"math"
 	"slices"
 	"testing"
 
@@ -10,8 +9,6 @@ import (
 
 func TestZigzagLevelOrder(t *testing.T) {
 	t.Parallel()
-
-	const null = math.MaxInt
 
 	for _, tc := range []struct {
 		root string

@@ -1,3 +1,4 @@
+// Package binarytreemaximumpathsum solves Binary Tree Maximum Path Sum.
 package binarytreemaximumpathsum
 
 import (
@@ -6,6 +7,7 @@ import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // Return the maximum path sum of any non-empty path in a binary tree.
@@ -21,7 +23,7 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [1, 3 * 10^4].
-// - -1000 <= Node.val <= 1000
+// - -1000 <= Node.val <= 1000.
 func maxPathSum(root *TreeNode) int {
 	// Approach: Use DFS to calculate the maximum path sum for each node, considering both left and right subtrees.
 	sum, _ := maxPathSumAndTouching(root)

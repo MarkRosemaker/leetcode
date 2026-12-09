@@ -1,3 +1,4 @@
+// Package reversewordsinastring solves Reverse Words in a String.
 package reversewordsinastring
 
 import (
@@ -76,7 +77,7 @@ func reverseWords(s string) string {
 
 func nonSpace(r rune) bool { return r != ' ' }
 
-// alternative solution, takes O(n) space
+// alternative solution, takes O(n) space.
 func reverseWords2(s string) string {
 	words := strings.Fields(s)
 

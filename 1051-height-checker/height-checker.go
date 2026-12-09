@@ -1,3 +1,4 @@
+// Package heightchecker solves Height Checker.
 package heightchecker
 
 const maxHeight = 100
@@ -15,7 +16,7 @@ const maxHeight = 100
 // Constraints:
 //
 // - 1 <= heights.length <= 100
-// - 1 <= heights[i] <= 100
+// - 1 <= heights[i] <= 100.
 func heightChecker(heights []int) int {
 	// Approach:
 	// Count the heights of all the students

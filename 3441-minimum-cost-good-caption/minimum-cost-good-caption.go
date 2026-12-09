@@ -1,3 +1,4 @@
+// Package minimumcostgoodcaption solves Minimum Cost Good Caption.
 package minimumcostgoodcaption
 
 import (
@@ -122,7 +123,7 @@ func minCostGoodCaption(caption string) string {
 			}
 		}
 
-		if 0 == pos || validGroup {
+		if pos == 0 || validGroup {
 			// try out all characters after pos
 			for _, ch := range chars {
 				cost := solve(pos+1, ch, 1)
@@ -139,7 +140,7 @@ func minCostGoodCaption(caption string) string {
 			}
 		}
 
-		if 0 == pos || res[pos-1] != res[pos] {
+		if pos == 0 || res[pos-1] != res[pos] {
 			lenGroup = 1
 		}
 	}

@@ -1,9 +1,11 @@
+// Package removenthnodefromendoflist solves Remove Nth Node From End of List.
 package removenthnodefromendoflist
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
 )
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // Remove the nth node from the end of a linked list.

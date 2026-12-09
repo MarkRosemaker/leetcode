@@ -1,3 +1,4 @@
+// Package minimumremovalstobalancearray solves Minimum Removals to Balance Array.
 package minimumremovalstobalancearray
 
 import (
@@ -22,7 +23,7 @@ import (
 //
 // - 1 <= nums.length <= 10^5
 // - 1 <= nums[i] <= 10^9
-// - 1 <= k <= 10^5
+// - 1 <= k <= 10^5.
 func minRemoval(nums []int, k int) int {
 	// Approach:
 	slices.Sort(nums) // Sort the array to make windowing easier

@@ -1,3 +1,4 @@
+// Package substringmatchingpattern solves Substring Matching Pattern.
 package substringmatchingpattern
 
 import (
@@ -19,7 +20,7 @@ import (
 // - 1 <= s.length <= 50
 // - 1 <= p.length <= 50
 // - s contains only lowercase English letters.
-// - p contains only lowercase English letters and exactly one '*'
+// - p contains only lowercase English letters and exactly one '*'.
 func hasMatch(s, p string) bool {
 	// Approach:
 	split := strings.Split(p, "*")

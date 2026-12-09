@@ -1,3 +1,4 @@
+// Package climbingstairs solves Climbing Stairs.
 package climbingstairs
 
 const maxN = 45
@@ -12,7 +13,7 @@ const maxN = 45
 //
 // Constraints:
 //
-// - 1 <= n <= 45
+// - 1 <= n <= 45.
 func climbStairs(n int) int {
 	// Approach: Use a precomputed Fibonacci sequence to determine the number of ways to climb n stairs.
 	// it's a fibonacci sequence

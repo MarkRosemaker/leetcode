@@ -1,3 +1,4 @@
+// Package trafficsignalcolor solves Traffic Signal Color.
 package trafficsignalcolor
 
 // TODO: summarize the problem in one line.
@@ -16,7 +17,7 @@ package trafficsignalcolor
 //
 // Constraints:
 //
-// - 0 <= timer <= 1000
+// - 0 <= timer <= 1000.
 func trafficSignal(timer int) string {
 	// Approach:
 	switch timer {

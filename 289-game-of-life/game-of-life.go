@@ -1,13 +1,14 @@
+// Package gameoflife solves Game of Life.
 package gameoflife
 
-// Constants representing the states of cells
+// Constants representing the states of cells.
 const (
 	dead = 0
 	live = 1
 )
 
 // Directions array for neighbor coordinates relative to a cell
-// Each pair represents [row offset, column offset]
+// Each pair represents [row offset, column offset].
 var directions = [8][2]int{
 	{-1, -1}, {-1, 0}, {-1, 1}, // Top-left, top, top-right
 	{0, -1}, {0, 1}, // Left, right

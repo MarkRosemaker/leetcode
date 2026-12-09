@@ -1,3 +1,4 @@
+// Package findminimuminrotatedsortedarray solves Find Minimum in Rotated Sorted Array.
 package findminimuminrotatedsortedarray
 
 // Return the minimum element of a sorted rotated array of unique elements.

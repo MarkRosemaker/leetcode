@@ -1,3 +1,4 @@
+// Package relativeranks solves Relative Ranks.
 package relativeranks
 
 import (

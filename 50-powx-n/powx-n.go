@@ -1,3 +1,4 @@
+// Package powxn solves Pow(x, n).
 package powxn
 
 // TODO: summarize the problem in one line.
@@ -12,7 +13,7 @@ package powxn
 // - -2^31 <= n <= 2^31-1
 // - n is an integer.
 // - Either x is not zero or n > 0.
-// - -10^4 <= x^n <= 10^4
+// - -10^4 <= x^n <= 10^4.
 func myPow(x float64, n int) float64 {
 	// Approach:
 	if n == 0 {

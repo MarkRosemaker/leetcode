@@ -1,9 +1,11 @@
+// Package reorderlist solves Reorder List.
 package reorderlist
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
 )
 
+// ListNode is a node of a singly linked list, as LeetCode defines it.
 type ListNode = linkedlist.Node[int]
 
 // Reorder a linked list to be in the form L0 → Ln → L1 → Ln-1 → L2 → Ln-2 → …
@@ -23,7 +25,7 @@ type ListNode = linkedlist.Node[int]
 // Constraints:
 //
 // - The number of nodes in the list is in the range [1, 5 * 10^4].
-// - 1 <= Node.val <= 1000
+// - 1 <= Node.val <= 1000.
 func reorderList(head *ListNode) {
 	// Approach: Use a recursive approach to reorder the list by switching nodes.
 	// O(n) - find the middle of the list

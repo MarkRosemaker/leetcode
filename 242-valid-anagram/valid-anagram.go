@@ -1,3 +1,4 @@
+// Package validanagram solves Valid Anagram.
 package validanagram
 
 const numLetters int = 'z' - 'a' + 1

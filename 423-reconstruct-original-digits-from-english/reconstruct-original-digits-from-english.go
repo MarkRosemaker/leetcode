@@ -1,3 +1,4 @@
+// Package reconstructoriginaldigitsfromenglish solves Reconstruct Original Digits from English.
 package reconstructoriginaldigitsfromenglish
 
 var digits = []struct {

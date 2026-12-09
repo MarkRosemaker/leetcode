@@ -1,7 +1,9 @@
+// Package numberofdaysbetweentwodates solves Number of Days Between Two Dates.
 package numberofdaysbetweentwodates
 
 const numDaysInYear = 365
 
+// The months, numbered from 1.
 const (
 	January = 1 + iota
 	February

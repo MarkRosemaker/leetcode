@@ -1,6 +1,7 @@
+// Package lettercombinationsofaphonenumber solves Letter Combinations of a Phone Number.
 package lettercombinationsofaphonenumber
 
-// the letters for each number
+// the letters for each number.
 var letters = map[byte][]byte{
 	'2': {'a', 'b', 'c'},
 	'3': {'d', 'e', 'f'},

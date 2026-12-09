@@ -1,3 +1,4 @@
+// Package jumpgameii solves Jump Game II.
 package jumpgameii
 
 // TODO: summarize the problem in one line.

@@ -1,3 +1,4 @@
+// Package minimumaddtomakeparenthesesvalid solves Minimum Add to Make Parentheses Valid.
 package minimumaddtomakeparenthesesvalid
 
 // TODO: summarize the problem in one line.
@@ -26,11 +27,12 @@ func minAddToMakeValid(s string) int {
 	added := 0
 
 	for _, r := range s {
-		if r == '(' {
+		switch {
+		case r == '(':
 			numOpened++
-		} else if numOpened > 0 {
+		case numOpened > 0:
 			numOpened--
-		} else {
+		default:
 			added++
 		}
 	}

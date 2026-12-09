@@ -1,3 +1,4 @@
+// Package houserobberii solves House Robber II.
 package houserobberii
 
 // Return the maximum amount of money you can rob tonight without alerting the police, given the houses are arranged in a circle.
@@ -11,7 +12,7 @@ package houserobberii
 // Constraints:
 //
 // - 1 <= nums.length <= 100
-// - 0 <= nums[i] <= 1000
+// - 0 <= nums[i] <= 1000.
 func rob(nums []int) int {
 	// Approach: Use dynamic programming to handle the circular arrangement of houses by considering two cases: excluding the first house or excluding the last house.
 	if len(nums) == 1 {

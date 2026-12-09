@@ -1,9 +1,11 @@
+// Package distributecoinsinbinarytree solves Distribute Coins in Binary Tree.
 package distributecoinsinbinarytree
 
 import (
 	"github.com/MarkRosemaker/leetcode-ds/binarytree"
 )
 
+// TreeNode is a node of a binary tree, as LeetCode defines it.
 type TreeNode = binarytree.Node[int]
 
 // TODO: summarize the problem in one line.

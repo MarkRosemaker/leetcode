@@ -1,3 +1,4 @@
+// Package xorafterrangemultiplicationqueriesii solves XOR After Range Multiplication Queries II.
 package xorafterrangemultiplicationqueriesii
 
 import (
@@ -19,12 +20,12 @@ const (
 //
 // This allows storing all query data in a single uint64 for sorting.
 const (
-	VBITS, SBITS, RBITS    = 30, 17, 8
-	VMASK, SMASK, RMASK    = 1<<VBITS - 1, 1<<SBITS - 1, 1<<RBITS - 1
-	SSHIFT, RSHIFT, KSHIFT = VBITS, VBITS + SBITS, VBITS + SBITS + RBITS
+	vBits, sBits, rBits    = 30, 17, 8
+	vMask, sMask, rMask    = 1<<vBits - 1, 1<<sBits - 1, 1<<rBits - 1
+	sShift, rShift, kShift = vBits, vBits + sBits, vBits + sBits + rBits
 )
 
-// Precomputed modular inverses for all possible v (up to maxN = 1e5)
+// Precomputed modular inverses for all possible v (up to maxN = 1e5).
 var (
 	inv    [maxN + 1]uint64
 	events [maxN]uint64 // scratch space for packing events
@@ -40,12 +41,12 @@ func init() {
 
 // pack encodes (k, residue, start, value) into a single uint64 for sorting.
 func pack(k, res, st, v uint64) uint64 {
-	return k<<KSHIFT | res<<RSHIFT | st<<SSHIFT | v
+	return k<<kShift | res<<rShift | st<<sShift | v
 }
 
 // unpack decodes the packed event back into its components.
 func unpack(e uint64) (k, res, st, v uint64) {
-	return e >> KSHIFT, e >> RSHIFT & RMASK, e >> SSHIFT & SMASK, e & VMASK
+	return e >> kShift, e >> rShift & rMask, e >> sShift & sMask, e & vMask
 }
 
 // TODO: summarize the problem in one line.
@@ -73,7 +74,7 @@ func unpack(e uint64) (k, res, st, v uint64) {
 // - queries[i] = [l_i, r_i, k_i, v_i]
 // - 0 <= l_i <= r_i < n
 // - 1 <= k_i <= n
-// - 1 <= v_i <= 10^5
+// - 1 <= v_i <= 10^5.
 func xorAfterQueries(nums []int, queries [][]int) int {
 	// Approach:
 	n := uint64(len(nums))

@@ -1,3 +1,4 @@
+// Package minimumpathsum solves Minimum Path Sum.
 package minimumpathsum
 
 // TODO: summarize the problem in one line.
@@ -13,7 +14,7 @@ package minimumpathsum
 // - m == grid.length
 // - n == grid[i].length
 // - 1 <= m, n <= 200
-// - 0 <= grid[i][j] <= 200
+// - 0 <= grid[i][j] <= 200.
 func minPathSum(grid [][]int) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

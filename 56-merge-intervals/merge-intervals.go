@@ -1,3 +1,4 @@
+// Package mergeintervals solves Merge Intervals.
 package mergeintervals
 
 import (
@@ -16,7 +17,7 @@ const start, end = 0, 1
 //
 // - 1 <= intervals.length <= 10^4
 // - intervals[i].length == 2
-// - 0 <= start_i <= end_i <= 10^4
+// - 0 <= start_i <= end_i <= 10^4.
 func merge(intervals [][]int) [][]int {
 	// Approach: Sort intervals and merge overlapping intervals by comparing start and end.
 	slices.SortFunc(intervals, less)

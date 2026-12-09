@@ -1,3 +1,4 @@
+// Package partitionequalsubsetsum solves Partition Equal Subset Sum.
 package partitionequalsubsetsum
 
 // TODO: summarize the problem in one line.
@@ -9,7 +10,7 @@ package partitionequalsubsetsum
 // Constraints:
 //
 // - 1 <= nums.length <= 200
-// - 1 <= nums[i] <= 100
+// - 1 <= nums[i] <= 100.
 func canPartition(nums []int) bool {
 	// Approach:
 	// calculate the sum of all numbers

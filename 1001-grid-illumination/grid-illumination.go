@@ -1,3 +1,4 @@
+// Package gridillumination solves Grid Illumination.
 package gridillumination
 
 // TODO: summarize the problem in one line.
@@ -22,7 +23,7 @@ package gridillumination
 // - lamps[i].length == 2
 // - 0 <= row_i, col_i < n
 // - queries[j].length == 2
-// - 0 <= row_j, col_j < n
+// - 0 <= row_j, col_j < n.
 func gridIllumination(n int, lamps, queries [][]int) []int {
 	// Approach:
 	// construct lamp grid recording the position of the lamps

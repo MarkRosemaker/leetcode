@@ -1,3 +1,4 @@
+// Package twosumiiinputarrayissorted solves Two Sum II - Input Array Is Sorted.
 package twosumiiinputarrayissorted
 
 // TODO: summarize the problem in one line.

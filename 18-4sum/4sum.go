@@ -1,3 +1,4 @@
+// Package p4sum solves 4Sum.
 package p4sum
 
 import (
@@ -21,7 +22,7 @@ import (
 //
 // - 1 <= nums.length <= 200
 // - -10^9 <= nums[i] <= 10^9
-// - -10^9 <= target <= 10^9
+// - -10^9 <= target <= 10^9.
 func fourSum(nums []int, target int) [][]int {
 	// Approach:
 	n := len(nums)

@@ -1,3 +1,4 @@
+// Package mostprofitassigningwork solves Most Profit Assigning Work.
 package mostprofitassigningwork
 
 import (
@@ -25,7 +26,7 @@ import (
 // - n == profit.length
 // - m == worker.length
 // - 1 <= n, m <= 10^4
-// - 1 <= difficulty[i], profit[i], worker[i] <= 10^5
+// - 1 <= difficulty[i], profit[i], worker[i] <= 10^5.
 func maxProfitAssignment(difficulty, profit, worker []int) int {
 	// Approach:
 	n := len(difficulty) // == len(profit)
@@ -59,6 +60,7 @@ func maxProfitAssignment(difficulty, profit, worker []int) int {
 	return total
 }
 
+// Job is a job's difficulty and profit.
 type Job struct {
 	difficulty int
 	profit     int

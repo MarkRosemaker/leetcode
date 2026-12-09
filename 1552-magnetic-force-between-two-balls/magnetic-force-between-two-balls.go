@@ -1,3 +1,4 @@
+// Package magneticforcebetweentwoballs solves Magnetic Force Between Two Balls.
 package magneticforcebetweentwoballs
 
 import (
@@ -20,7 +21,7 @@ import (
 // - 2 <= n <= 10^5
 // - 1 <= position[i] <= 10^9
 // - All integers in position are distinct.
-// - 2 <= m <= position.length
+// - 2 <= m <= position.length.
 func maxDistance(position []int, m int) int {
 	// Approach:
 	slices.Sort(position)

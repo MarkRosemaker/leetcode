@@ -1,3 +1,4 @@
+// Package minimumsubsequenceinnonincreasingorder solves Minimum Subsequence in Non-Increasing Order.
 package minimumsubsequenceinnonincreasingorder
 
 import (
@@ -17,7 +18,7 @@ import (
 // Constraints:
 //
 // - 1 <= nums.length <= 500
-// - 1 <= nums[i] <= 100
+// - 1 <= nums[i] <= 100.
 func minSubsequence(nums []int) []int {
 	// Approach:
 	// Reverse sorting ensures the subsequence has minimum size and maximum total sum

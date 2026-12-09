@@ -1,10 +1,11 @@
+// Package insertdeletegetrandomo1 solves Insert Delete GetRandom O(1).
 package insertdeletegetrandomo1
 
 import (
 	"math/rand"
 )
 
-// TODO: summarize the problem in one line.
+// RandomizedSet TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/insert-delete-getrandom-o1/
 //
@@ -28,9 +29,10 @@ type RandomizedSet struct {
 	vals []int
 }
 
+// Constructor returns a new RandomizedSet.
 func Constructor() RandomizedSet { return RandomizedSet{set: map[int]int{}} }
 
-// Inserts an item `val` into the set if not present. Returns `true` if the item was not present, `false` otherwise.
+// Insert inserts an item `val` into the set if not present. Returns `true` if the item was not present, `false` otherwise.
 func (r *RandomizedSet) Insert(val int) bool {
 	if _, ok := r.set[val]; ok {
 		return !ok
@@ -43,7 +45,7 @@ func (r *RandomizedSet) Insert(val int) bool {
 	return true
 }
 
-// Removes an item `val` from the set if present. Returns `true` if the item was present, `false` otherwise
+// Remove removes an item `val` from the set if present. Returns `true` if the item was present, `false` otherwise.
 func (r *RandomizedSet) Remove(val int) bool {
 	if _, ok := r.set[val]; !ok {
 		return false
@@ -66,5 +68,5 @@ func (r *RandomizedSet) Remove(val int) bool {
 	return true
 }
 
-// Returns a random element from the current set of elements (it's guaranteed that at least one element exists when this method is called). Each element must have the same probability of being returned.
+// GetRandom returns a random element from the current set of elements (it's guaranteed that at least one element exists when this method is called). Each element must have the same probability of being returned.
 func (r *RandomizedSet) GetRandom() int { return r.vals[rand.Intn(len(r.vals))] }

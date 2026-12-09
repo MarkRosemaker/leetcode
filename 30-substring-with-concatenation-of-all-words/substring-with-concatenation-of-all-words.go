@@ -1,3 +1,4 @@
+// Package substringwithconcatenationofallwords solves Substring with Concatenation of All Words.
 package substringwithconcatenationofallwords
 
 // TODO: summarize the problem in one line.

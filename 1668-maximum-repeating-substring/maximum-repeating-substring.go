@@ -1,3 +1,4 @@
+// Package maximumrepeatingsubstring solves Maximum Repeating Substring.
 package maximumrepeatingsubstring
 
 // TODO: summarize the problem in one line.
