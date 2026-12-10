@@ -1,10 +1,5 @@
-// Package magneticforcebetweentwoballs solves Magnetic Force Between Two Balls.
-package magneticforcebetweentwoballs
-
-import (
-	"slices"
-)
-
+// Package magneticforcebetweentwoballs is LeetCode problem 1552, Magnetic Force Between Two Balls.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/magnetic-force-between-two-balls/
@@ -21,7 +16,13 @@ import (
 // - 2 <= n <= 10^5
 // - 1 <= position[i] <= 10^9
 // - All integers in position are distinct.
-// - 2 <= m <= position.length.
+// - 2 <= m <= position.length
+package magneticforcebetweentwoballs
+
+import (
+	"slices"
+)
+
 func maxDistance(position []int, m int) int {
 	// Approach:
 	slices.Sort(position)

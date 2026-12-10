@@ -1,11 +1,5 @@
-// Package combinations solves Combinations.
-package combinations
-
-import (
-	"math/big"
-	"slices"
-)
-
+// Package combinations is LeetCode problem 77, Combinations.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/combinations/
@@ -17,7 +11,14 @@ import (
 // Constraints:
 //
 // - 1 <= n <= 20
-// - 1 <= k <= n.
+// - 1 <= k <= n
+package combinations
+
+import (
+	"math/big"
+	"slices"
+)
+
 func combine(n, k int) [][]int {
 	// Approach:
 	// initialize array of combinations with length of binomial of n and k

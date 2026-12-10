@@ -1,11 +1,5 @@
-// Package sumofevennumbersafterqueries solves Sum of Even Numbers After Queries.
-package sumofevennumbersafterqueries
-
-const (
-	value = 0
-	index = 1
-)
-
+// Package sumofevennumbersafterqueries is LeetCode problem 985, Sum of Even Numbers After Queries.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/sum-of-even-numbers-after-queries/
@@ -22,7 +16,14 @@ const (
 // - -10^4 <= nums[i] <= 10^4
 // - 1 <= queries.length <= 10^4
 // - -10^4 <= val_i <= 10^4
-// - 0 <= index_i < nums.length.
+// - 0 <= index_i < nums.length
+package sumofevennumbersafterqueries
+
+const (
+	value = 0
+	index = 1
+)
+
 func sumEvenAfterQueries(nums []int, queries [][]int) []int {
 	// Approach:
 	answer := make([]int, len(queries))

@@ -1,15 +1,5 @@
-// Package mergeksortedlists solves Merge k Sorted Lists.
-package mergeksortedlists
-
-import (
-	"container/heap"
-
-	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
-)
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package mergeksortedlists is LeetCode problem 23, Merge k Sorted Lists.
+//
 // Merge k sorted linked lists into one sorted linked list.
 //
 // https://leetcode.com/problems/merge-k-sorted-lists/
@@ -26,6 +16,17 @@ type ListNode = linkedlist.Node[int]
 // - -10^4 <= lists[i][j] <= 10^4
 // - lists[i] is sorted in ascending order.
 // - The sum of lists[i].length will not exceed 10^4.
+package mergeksortedlists
+
+import (
+	"container/heap"
+
+	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
+)
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func mergeKLists(lists []*ListNode) *ListNode {
 	// Approach: Use a min-heap to keep track of the smallest current node among the lists, extract and add to result.
 	// init heap

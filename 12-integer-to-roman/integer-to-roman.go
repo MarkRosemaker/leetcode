@@ -1,6 +1,5 @@
-// Package integertoroman solves Integer to Roman.
-package integertoroman
-
+// Package integertoroman is LeetCode problem 12, Integer to Roman.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/integer-to-roman/
@@ -27,7 +26,9 @@ package integertoroman
 //
 // Constraints:
 //
-// - 1 <= num <= 3999.
+// - 1 <= num <= 3999
+package integertoroman
+
 func intToRoman(num int) string {
 	// Approach:
 	res := []byte{}

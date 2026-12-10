@@ -1,12 +1,5 @@
-// Package insertinterval solves Insert Interval.
-package insertinterval
-
-import (
-	"slices"
-)
-
-const start, end = 0, 1
-
+// Package insertinterval is LeetCode problem 57, Insert Interval.
+//
 // Insert a new interval into an array of non-overlapping intervals and merge overlapping intervals if necessary.
 //
 // https://leetcode.com/problems/insert-interval/
@@ -28,7 +21,15 @@ const start, end = 0, 1
 // - 0 <= start_i <= end_i <= 10^5
 // - intervals is sorted by start_i in ascending order.
 // - newInterval.length == 2
-// - 0 <= start <= end <= 10^5.
+// - 0 <= start <= end <= 10^5
+package insertinterval
+
+import (
+	"slices"
+)
+
+const start, end = 0, 1
+
 func insert(intervals [][]int, newInterval []int) [][]int {
 	// Approach: Find the correct position to insert and merge intervals by comparing start and end times.
 	i := 0

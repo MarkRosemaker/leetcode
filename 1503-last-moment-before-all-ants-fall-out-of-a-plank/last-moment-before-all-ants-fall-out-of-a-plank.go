@@ -1,10 +1,5 @@
-// Package lastmomentbeforeallantsfalloutofaplank solves Last Moment Before All Ants Fall Out of a Plank.
-package lastmomentbeforeallantsfalloutofaplank
-
-import (
-	"slices"
-)
-
+// Package lastmomentbeforeallantsfalloutofaplank is LeetCode problem 1503, Last Moment Before All Ants Fall Out of a Plank.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/last-moment-before-all-ants-fall-out-of-a-plank/
@@ -26,6 +21,12 @@ import (
 // - 0 <= right[i] <= n
 // - 1 <= left.length + right.length <= n + 1
 // - All values of left and right are unique, and each value can appear only in one of the two arrays.
+package lastmomentbeforeallantsfalloutofaplank
+
+import (
+	"slices"
+)
+
 func getLastMoment(n int, left, right []int) int {
 	// Approach:
 	return max(slices.Max(append(left, 0)), n-slices.Min(append(right, n)))

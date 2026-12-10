@@ -1,10 +1,5 @@
-// Package productofarrayexceptself solves Product of Array Except Self.
-package productofarrayexceptself
-
-import (
-	"slices"
-)
-
+// Package productofarrayexceptself is LeetCode problem 238, Product of Array Except Self.
+//
 // Return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i].
 //
 // https://leetcode.com/problems/product-of-array-except-self/
@@ -22,6 +17,12 @@ import (
 // - The input is generated such that answer[i] is guaranteed to fit in a 32-bit integer.
 //
 // Follow up: Can you solve the problem in O(1) extra space complexity? (The output array does not count as extra space for space complexity analysis.)
+package productofarrayexceptself
+
+import (
+	"slices"
+)
+
 func productExceptSelf(nums []int) []int {
 	// Approach: Use two passes to calculate the product of elements except self, one pass for the left product and one for the right product.
 	result := make([]int, len(nums))

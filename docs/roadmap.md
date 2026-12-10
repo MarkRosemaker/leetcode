@@ -2,9 +2,9 @@
 
 ## Summaries
 
-177 of the solved problems have no summary yet: their doc comment still opens
-with "TODO: summarize the problem in one line.", after the type's name for a
-design problem, and the README shows no summary for them. Write one for each.
+177 of the solved problems have no summary yet: their package comment's
+summary is still "TODO: summarize the problem in one line.", and the README
+shows no summary for them. Write one for each.
 
 ## Approaches
 

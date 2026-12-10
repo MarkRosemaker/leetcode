@@ -1,10 +1,5 @@
-// Package minimumnumberofarrowstoburstballoons solves Minimum Number of Arrows to Burst Balloons.
-package minimumnumberofarrowstoburstballoons
-
-import (
-	"slices"
-)
-
+// Package minimumnumberofarrowstoburstballoons is LeetCode problem 452, Minimum Number of Arrows to Burst Balloons.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
@@ -19,7 +14,13 @@ import (
 //
 // - 1 <= points.length <= 10^5
 // - points[i].length == 2
-// - -2^31 <= x_start < x_end <= 2^31 - 1.
+// - -2^31 <= x_start < x_end <= 2^31 - 1
+package minimumnumberofarrowstoburstballoons
+
+import (
+	"slices"
+)
+
 func findMinArrowShots(points [][]int) int {
 	// Approach:
 	// sort the balloons by end point

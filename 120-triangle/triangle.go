@@ -1,8 +1,5 @@
-// Package triangle solves Triangle.
-package triangle
-
-import "slices"
-
+// Package triangle is LeetCode problem 120, Triangle.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/triangle/
@@ -19,6 +16,10 @@ import "slices"
 // - -10^4 <= triangle[i][j] <= 10^4
 //
 // Follow up: Could you do this using only O(n) extra space, where n is the total number of rows in the triangle?
+package triangle
+
+import "slices"
+
 func minimumTotal(triangle [][]int) int {
 	// Approach:
 	// Greedy approach: start at the bottom and store on the next row up

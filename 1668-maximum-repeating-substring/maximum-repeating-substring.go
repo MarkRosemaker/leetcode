@@ -1,6 +1,5 @@
-// Package maximumrepeatingsubstring solves Maximum Repeating Substring.
-package maximumrepeatingsubstring
-
+// Package maximumrepeatingsubstring is LeetCode problem 1668, Maximum Repeating Substring.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximum-repeating-substring/
@@ -14,6 +13,8 @@ package maximumrepeatingsubstring
 // - 1 <= sequence.length <= 100
 // - 1 <= word.length <= 100
 // - sequence and word contains only lowercase English letters.
+package maximumrepeatingsubstring
+
 func maxRepeating(sequence, word string) int {
 	// Approach:
 	// Initialize the result and the lengths

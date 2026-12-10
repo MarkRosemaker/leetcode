@@ -1,13 +1,5 @@
-// Package lowestcommonancestorofabinarysearchtree solves Lowest Common Ancestor of a Binary Search Tree.
-package lowestcommonancestorofabinarysearchtree
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package lowestcommonancestorofabinarysearchtree is LeetCode problem 235, Lowest Common Ancestor of a Binary Search Tree.
+//
 // Return the lowest common ancestor (LCA) node of two given nodes in a binary search tree (BST).
 //
 // https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
@@ -23,6 +15,15 @@ type TreeNode = binarytree.Node[int]
 // - All Node.val are unique.
 // - p != q
 // - p and q will exist in the BST.
+package lowestcommonancestorofabinarysearchtree
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func lowestCommonAncestor(n, p, q *TreeNode) *TreeNode {
 	// Approach: Use the properties of BST to traverse the tree and find the lowest common ancestor.
 	for {

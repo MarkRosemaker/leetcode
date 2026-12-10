@@ -1,11 +1,5 @@
-// Package relativeranks solves Relative Ranks.
-package relativeranks
-
-import (
-	"sort"
-	"strconv"
-)
-
+// Package relativeranks is LeetCode problem 506, Relative Ranks.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/relative-ranks/
@@ -27,6 +21,13 @@ import (
 // - 1 <= n <= 10^4
 // - 0 <= score[i] <= 10^6
 // - All the values in score are unique.
+package relativeranks
+
+import (
+	"sort"
+	"strconv"
+)
+
 func findRelativeRanks(score []int) []string {
 	// Approach:
 	n := len(score)

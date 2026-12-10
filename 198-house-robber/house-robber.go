@@ -1,6 +1,5 @@
-// Package houserobber solves House Robber.
-package houserobber
-
+// Package houserobber is LeetCode problem 198, House Robber.
+//
 // Return the maximum amount of money you can rob tonight without alerting the police.
 //
 // https://leetcode.com/problems/house-robber/
@@ -12,7 +11,9 @@ package houserobber
 // Constraints:
 //
 // - 1 <= nums.length <= 100
-// - 0 <= nums[i] <= 400.
+// - 0 <= nums[i] <= 400
+package houserobber
+
 func rob(nums []int) int {
 	// Approach: Keep track of the maximum for same parity, different parity.
 	// "sameParity" can be thought of as "last time we robbed a house of the same parity"

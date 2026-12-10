@@ -1,6 +1,5 @@
-// Package differentwaystoaddparentheses solves Different Ways to Add Parentheses.
-package differentwaystoaddparentheses
-
+// Package differentwaystoaddparentheses is LeetCode problem 241, Different Ways to Add Parentheses.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/different-ways-to-add-parentheses/
@@ -15,6 +14,8 @@ package differentwaystoaddparentheses
 // - expression consists of digits and the operator '+', '-', and '*'.
 // - All the integer values in the input expression are in the range [0, 99].
 // - The integer values in the input expression do not have a leading '-' or '+' denoting the sign.
+package differentwaystoaddparentheses
+
 func diffWaysToCompute(expression string) []int {
 	// Approach:
 	// Parse the expression into numbers and operators.

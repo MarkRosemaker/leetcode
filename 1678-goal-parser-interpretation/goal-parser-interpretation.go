@@ -1,6 +1,5 @@
-// Package goalparserinterpretation solves Goal Parser Interpretation.
-package goalparserinterpretation
-
+// Package goalparserinterpretation is LeetCode problem 1678, Goal Parser Interpretation.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/goal-parser-interpretation/
@@ -13,6 +12,8 @@ package goalparserinterpretation
 //
 // - 1 <= command.length <= 100
 // - command consists of "G", "()", and/or "(al)" in some order.
+package goalparserinterpretation
+
 func interpret(command string) string {
 	// Approach:
 	n := len(command)

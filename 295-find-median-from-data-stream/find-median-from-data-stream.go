@@ -1,10 +1,5 @@
-// Package findmedianfromdatastream solves Find Median from Data Stream.
-package findmedianfromdatastream
-
-import (
-	"container/heap"
-)
-
+// Package findmedianfromdatastream is LeetCode problem 295, Find Median from Data Stream.
+//
 // MedianFinder finds the median of a data stream.
 //
 // https://leetcode.com/problems/find-median-from-data-stream/
@@ -30,6 +25,13 @@ import (
 //
 // - If all integer numbers from the stream are in the range [0, 100], how would you optimize your solution?
 // - If 99% of all integer numbers from the stream are in the range [0, 100], how would you optimize your solution?
+package findmedianfromdatastream
+
+import (
+	"container/heap"
+)
+
+// MedianFinder is the design the problem asks for.
 type MedianFinder struct {
 	// Approach: Use two heaps (max-heap for lower half, min-heap for upper half) to dynamically track and find the median.
 	// numbers higher than or equal to the median

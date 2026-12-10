@@ -1,6 +1,5 @@
-// Package longestpalindromicsubstring solves Longest Palindromic Substring.
-package longestpalindromicsubstring
-
+// Package longestpalindromicsubstring is LeetCode problem 5, Longest Palindromic Substring.
+//
 // Find the longest palindromic substring in s.
 //
 // https://leetcode.com/problems/longest-palindromic-substring/
@@ -11,6 +10,8 @@ package longestpalindromicsubstring
 //
 // - 1 <= s.length <= 1000
 // - s consist of only digits and English letters.
+package longestpalindromicsubstring
+
 func longestPalindrome(s string) string {
 	// Approach: Expand around center. Check odd and even length palindromes.
 	n := len(s)

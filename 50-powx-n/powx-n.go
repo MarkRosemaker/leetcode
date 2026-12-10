@@ -1,6 +1,5 @@
-// Package powxn solves Pow(x, n).
-package powxn
-
+// Package powxn is LeetCode problem 50, Pow(x, n).
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/powx-n/
@@ -13,7 +12,9 @@ package powxn
 // - -2^31 <= n <= 2^31-1
 // - n is an integer.
 // - Either x is not zero or n > 0.
-// - -10^4 <= x^n <= 10^4.
+// - -10^4 <= x^n <= 10^4
+package powxn
+
 func myPow(x float64, n int) float64 {
 	// Approach:
 	if n == 0 {

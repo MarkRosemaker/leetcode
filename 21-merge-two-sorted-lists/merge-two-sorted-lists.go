@@ -1,11 +1,5 @@
-// Package mergetwosortedlists solves Merge Two Sorted Lists.
-package mergetwosortedlists
-
-import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package mergetwosortedlists is LeetCode problem 21, Merge Two Sorted Lists.
+//
 // Merge two sorted linked lists.
 //
 // https://leetcode.com/problems/merge-two-sorted-lists/
@@ -21,6 +15,13 @@ type ListNode = linkedlist.Node[int]
 // - The number of nodes in both lists is in the range [0, 50].
 // - -100 <= Node.val <= 100
 // - Both list1 and list2 are sorted in non-decreasing order.
+package mergetwosortedlists
+
+import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func mergeTwoLists(list1, list2 *ListNode) *ListNode {
 	// Approach: Recursively merge by comparing node values, return the smaller node as head.
 	// if one list is empty, we can just return the other one

@@ -1,6 +1,5 @@
-// Package graphvalidtree solves Graph Valid Tree.
-package graphvalidtree
-
+// Package graphvalidtree is LeetCode problem 261, Graph Valid Tree.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/graph-valid-tree/
@@ -17,6 +16,8 @@ package graphvalidtree
 // - 0 <= a_i, b_i < n
 // - a_i != b_i
 // - There are no self-loops or repeated edges.
+package graphvalidtree
+
 func validTree(n int, edges [][]int) bool {
 	// Approach:
 	// tree:

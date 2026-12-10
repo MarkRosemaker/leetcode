@@ -1,8 +1,5 @@
-// Package reverseinteger solves Reverse Integer.
-package reverseinteger
-
-import "math"
-
+// Package reverseinteger is LeetCode problem 7, Reverse Integer.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/reverse-integer/
@@ -13,7 +10,11 @@ import "math"
 //
 // Constraints:
 //
-// - -2^31 <= x <= 2^31 - 1.
+// - -2^31 <= x <= 2^31 - 1
+package reverseinteger
+
+import "math"
+
 func reverse(x int) int {
 	// Approach:
 	res := 0

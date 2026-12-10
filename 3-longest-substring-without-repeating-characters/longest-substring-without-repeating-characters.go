@@ -1,6 +1,5 @@
-// Package longestsubstringwithoutrepeatingcharacters solves Longest Substring Without Repeating Characters.
-package longestsubstringwithoutrepeatingcharacters
-
+// Package longestsubstringwithoutrepeatingcharacters is LeetCode problem 3, Longest Substring Without Repeating Characters.
+//
 // Find the length of the longest substring in s without duplicate characters.
 //
 // https://leetcode.com/problems/longest-substring-without-repeating-characters/
@@ -11,6 +10,8 @@ package longestsubstringwithoutrepeatingcharacters
 //
 // - 0 <= s.length <= 10^5
 // - s consists of English letters, digits, symbols and spaces.
+package longestsubstringwithoutrepeatingcharacters
+
 func lengthOfLongestSubstring(s string) int {
 	// Approach: Sliding window with hash map. Track characters and their indices. Move window to avoid duplicates.
 	// map characters to their last seen index

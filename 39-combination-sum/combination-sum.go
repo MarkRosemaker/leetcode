@@ -1,8 +1,5 @@
-// Package combinationsum solves Combination Sum.
-package combinationsum
-
-import "slices"
-
+// Package combinationsum is LeetCode problem 39, Combination Sum.
+//
 // Return all unique combinations of candidates that sum to target.
 //
 // https://leetcode.com/problems/combination-sum/
@@ -18,7 +15,11 @@ import "slices"
 // - 1 <= candidates.length <= 30
 // - 2 <= candidates[i] <= 40
 // - All elements of candidates are distinct.
-// - 1 <= target <= 40.
+// - 1 <= target <= 40
+package combinationsum
+
+import "slices"
+
 func combinationSum(candidates []int, target int) [][]int {
 	// Approach: Use recursion to try each candidate, subtract from target, and check for solutions.
 	var res [][]int

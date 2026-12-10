@@ -1,6 +1,5 @@
-// Package numberofstudentsdoinghomeworkatagiventime solves Number of Students Doing Homework at a Given Time.
-package numberofstudentsdoinghomeworkatagiventime
-
+// Package numberofstudentsdoinghomeworkatagiventime is LeetCode problem 1450, Number of Students Doing Homework at a Given Time.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/number-of-students-doing-homework-at-a-given-time/
@@ -16,7 +15,9 @@ package numberofstudentsdoinghomeworkatagiventime
 // - startTime.length == endTime.length
 // - 1 <= startTime.length <= 100
 // - 1 <= startTime[i] <= endTime[i] <= 1000
-// - 1 <= queryTime <= 1000.
+// - 1 <= queryTime <= 1000
+package numberofstudentsdoinghomeworkatagiventime
+
 func busyStudent(startTime, endTime []int, queryTime int) int {
 	// Approach:
 	res := 0

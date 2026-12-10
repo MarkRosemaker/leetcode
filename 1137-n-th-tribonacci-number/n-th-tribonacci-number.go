@@ -1,8 +1,5 @@
-// Package nthtribonaccinumber solves N-th Tribonacci Number.
-package nthtribonaccinumber
-
-var cache = []int{0, 1, 1}
-
+// Package nthtribonaccinumber is LeetCode problem 1137, N-th Tribonacci Number.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/n-th-tribonacci-number/
@@ -17,6 +14,10 @@ var cache = []int{0, 1, 1}
 //
 // - 0 <= n <= 37
 // - The answer is guaranteed to fit within a 32-bit integer, ie. answer <= 2^31 - 1.
+package nthtribonaccinumber
+
+var cache = []int{0, 1, 1}
+
 func tribonacci(n int) int {
 	// Approach:
 	if n < len(cache) {

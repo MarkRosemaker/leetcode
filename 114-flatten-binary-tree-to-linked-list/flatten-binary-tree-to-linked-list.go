@@ -1,11 +1,5 @@
-// Package flattenbinarytreetolinkedlist solves Flatten Binary Tree to Linked List.
-package flattenbinarytreetolinkedlist
-
-import "github.com/MarkRosemaker/leetcode-ds/binarytree"
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package flattenbinarytreetolinkedlist is LeetCode problem 114, Flatten Binary Tree to Linked List.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
@@ -21,6 +15,13 @@ type TreeNode = binarytree.Node[int]
 // - -100 <= Node.val <= 100
 //
 // Follow up: Can you flatten the tree in-place (with O(1) extra space)?
+package flattenbinarytreetolinkedlist
+
+import "github.com/MarkRosemaker/leetcode-ds/binarytree"
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func flatten(root *TreeNode) {
 	// Approach:
 	if root == nil {

@@ -1,6 +1,5 @@
-// Package findvalidpairofadjacentdigitsinstring solves Find Valid Pair of Adjacent Digits in String.
-package findvalidpairofadjacentdigitsinstring
-
+// Package findvalidpairofadjacentdigitsinstring is LeetCode problem 3438, Find Valid Pair of Adjacent Digits in String.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/find-valid-pair-of-adjacent-digits-in-string/
@@ -16,6 +15,8 @@ package findvalidpairofadjacentdigitsinstring
 //
 // - 2 <= s.length <= 100
 // - s only consists of digits from '1' to '9'.
+package findvalidpairofadjacentdigitsinstring
+
 func findValidPair(s string) string {
 	// Approach:
 	count := map[byte]int{}

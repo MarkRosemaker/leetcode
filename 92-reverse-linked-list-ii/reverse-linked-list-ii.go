@@ -1,13 +1,5 @@
-// Package reverselinkedlistii solves Reverse Linked List II.
-package reverselinkedlistii
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
-)
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package reverselinkedlistii is LeetCode problem 92, Reverse Linked List II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/reverse-linked-list-ii/
@@ -22,6 +14,15 @@ type ListNode = linkedlist.Node[int]
 // - 1 <= left <= right <= n
 //
 // Follow up: Could you do it in one pass?
+package reverselinkedlistii
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
+)
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func reverseBetween(head *ListNode, left, right int) *ListNode {
 	// Approach:
 	// Exit early if we don't need to make changes

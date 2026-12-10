@@ -1,13 +1,5 @@
-// Package maximumnonnegativeproductinamatrix solves Maximum Non Negative Product in a Matrix.
-package maximumnonnegativeproductinamatrix
-
-const divisor = 1_000_000_007
-
-// pair represents the maximum and minimum product up to a certain cell.
-type pair [2]int
-
-const maxProduct, minProduct = 0, 1
-
+// Package maximumnonnegativeproductinamatrix is LeetCode problem 1594, Maximum Non Negative Product in a Matrix.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximum-non-negative-product-in-a-matrix/
@@ -25,7 +17,16 @@ const maxProduct, minProduct = 0, 1
 // - m == grid.length
 // - n == grid[i].length
 // - 1 <= m, n <= 15
-// - -4 <= grid[i][j] <= 4.
+// - -4 <= grid[i][j] <= 4
+package maximumnonnegativeproductinamatrix
+
+const divisor = 1_000_000_007
+
+// pair represents the maximum and minimum product up to a certain cell.
+type pair [2]int
+
+const maxProduct, minProduct = 0, 1
+
 func maxProductPath(grid [][]int) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

@@ -1,8 +1,5 @@
-// Package designaddandsearchwordsdatastructure solves Design Add and Search Words Data Structure.
-package designaddandsearchwordsdatastructure
-
-import "slices"
-
+// Package designaddandsearchwordsdatastructure is LeetCode problem 211, Design Add and Search Words Data Structure.
+//
 // WordDictionary adds words and searches them, with '.' as a wildcard.
 //
 // https://leetcode.com/problems/design-add-and-search-words-data-structure/
@@ -22,6 +19,11 @@ import "slices"
 // - word in search consist of '.' or lowercase English letters.
 // - There will be at most 2 dots in word for search queries.
 // - At most 10^4 calls will be made to addWord and search.
+package designaddandsearchwordsdatastructure
+
+import "slices"
+
+// WordDictionary is the design the problem asks for.
 type WordDictionary struct {
 	// Approach: Use a trie data structure to store words and support search with '.' wildcard for any letter.
 	nodes []*trie

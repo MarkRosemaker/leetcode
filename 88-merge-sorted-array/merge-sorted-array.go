@@ -1,6 +1,5 @@
-// Package mergesortedarray solves Merge Sorted Array.
-package mergesortedarray
-
+// Package mergesortedarray is LeetCode problem 88, Merge Sorted Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/merge-sorted-array/
@@ -20,6 +19,8 @@ package mergesortedarray
 // - -10^9 <= nums1[i], nums2[j] <= 10^9
 //
 // Follow up: Can you come up with an algorithm that runs in O(m + n) time?
+package mergesortedarray
+
 func merge(nums1 []int, m int, nums2 []int, n int) {
 	// Approach:
 	switch {

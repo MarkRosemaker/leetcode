@@ -1,11 +1,5 @@
-// Package maximumsubarray solves Maximum Subarray.
-package maximumsubarray
-
-import (
-	"math"
-	"slices"
-)
-
+// Package maximumsubarray is LeetCode problem 53, Maximum Subarray.
+//
 // Find the subarray with the largest sum in an integer array.
 //
 // https://leetcode.com/problems/maximum-subarray/
@@ -18,6 +12,13 @@ import (
 // - -10^4 <= nums[i] <= 10^4
 //
 // Follow up: If you have figured out the O(n) solution, try coding another solution using the divide and conquer approach, which is more subtle.
+package maximumsubarray
+
+import (
+	"math"
+	"slices"
+)
+
 func maxSubArray(nums []int) int {
 	// Approach: Use Kadane's algorithm to keep track of the maximum subarray sum.
 	sum := nums[0]

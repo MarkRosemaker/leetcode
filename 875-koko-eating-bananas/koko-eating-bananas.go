@@ -1,11 +1,5 @@
-// Package kokoeatingbananas solves Koko Eating Bananas.
-package kokoeatingbananas
-
-import (
-	"math"
-	"slices"
-)
-
+// Package kokoeatingbananas is LeetCode problem 875, Koko Eating Bananas.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/koko-eating-bananas/
@@ -22,7 +16,14 @@ import (
 //
 // - 1 <= piles.length <= 10^4
 // - piles.length <= h <= 10^9
-// - 1 <= piles[i] <= 10^9.
+// - 1 <= piles[i] <= 10^9
+package kokoeatingbananas
+
+import (
+	"math"
+	"slices"
+)
+
 func minEatingSpeed(piles []int, h int) int {
 	// Approach:
 	l, r := 1, slices.Max(piles)

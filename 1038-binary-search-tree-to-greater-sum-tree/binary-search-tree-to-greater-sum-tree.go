@@ -1,13 +1,5 @@
-// Package binarysearchtreetogreatersumtree solves Binary Search Tree to Greater Sum Tree.
-package binarysearchtreetogreatersumtree
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package binarysearchtreetogreatersumtree is LeetCode problem 1038, Binary Search Tree to Greater Sum Tree.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/
@@ -26,7 +18,16 @@ type TreeNode = binarytree.Node[int]
 // - 0 <= Node.val <= 100
 // - All the values in the tree are unique.
 //
-// Note: This question is the same as 538: https://leetcode.com/problems/convert-bst-to-greater-tree/.
+// Note: This question is the same as 538: https://leetcode.com/problems/convert-bst-to-greater-tree/
+package binarysearchtreetogreatersumtree
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func bstToGst(root *TreeNode) *TreeNode {
 	// Approach:
 	sum := 0

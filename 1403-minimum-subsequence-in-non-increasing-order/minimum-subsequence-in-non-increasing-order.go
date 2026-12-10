@@ -1,10 +1,5 @@
-// Package minimumsubsequenceinnonincreasingorder solves Minimum Subsequence in Non-Increasing Order.
-package minimumsubsequenceinnonincreasingorder
-
-import (
-	"slices"
-)
-
+// Package minimumsubsequenceinnonincreasingorder is LeetCode problem 1403, Minimum Subsequence in Non-Increasing Order.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/
@@ -18,7 +13,13 @@ import (
 // Constraints:
 //
 // - 1 <= nums.length <= 500
-// - 1 <= nums[i] <= 100.
+// - 1 <= nums[i] <= 100
+package minimumsubsequenceinnonincreasingorder
+
+import (
+	"slices"
+)
+
 func minSubsequence(nums []int) []int {
 	// Approach:
 	// Reverse sorting ensures the subsequence has minimum size and maximum total sum

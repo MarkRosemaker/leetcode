@@ -1,6 +1,5 @@
-// Package gasstation solves Gas Station.
-package gasstation
-
+// Package gasstation is LeetCode problem 134, Gas Station.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/gas-station/
@@ -17,6 +16,8 @@ package gasstation
 // - 1 <= n <= 10^5
 // - 0 <= gas[i], cost[i] <= 10^4
 // - The input is generated such that the answer is unique.
+package gasstation
+
 func canCompleteCircuit(gas, cost []int) int {
 	// Approach:
 	n := len(gas)

@@ -1,10 +1,5 @@
-// Package p3sumclosest solves 3Sum Closest.
-package p3sumclosest
-
-import (
-	"slices"
-)
-
+// Package p3sumclosest is LeetCode problem 16, 3Sum Closest.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/3sum-closest/
@@ -21,7 +16,13 @@ import (
 //
 // - 3 <= nums.length <= 500
 // - -1000 <= nums[i] <= 1000
-// - -10^4 <= target <= 10^4.
+// - -10^4 <= target <= 10^4
+package p3sumclosest
+
+import (
+	"slices"
+)
+
 func threeSumClosest(nums []int, target int) int {
 	// Approach:
 	// O(log(n)*n)

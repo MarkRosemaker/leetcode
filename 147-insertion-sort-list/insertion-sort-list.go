@@ -1,13 +1,5 @@
-// Package insertionsortlist solves Insertion Sort List.
-package insertionsortlist
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
-)
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package insertionsortlist is LeetCode problem 147, Insertion Sort List.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/insertion-sort-list/
@@ -27,7 +19,16 @@ type ListNode = linkedlist.Node[int]
 // Constraints:
 //
 // - The number of nodes in the list is in the range [1, 5000].
-// - -5000 <= Node.val <= 5000.
+// - -5000 <= Node.val <= 5000
+package insertionsortlist
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
+)
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func insertionSortList(head *ListNode) *ListNode {
 	// Approach:
 	// Create a dummy node to act as the new head of the sorted list.

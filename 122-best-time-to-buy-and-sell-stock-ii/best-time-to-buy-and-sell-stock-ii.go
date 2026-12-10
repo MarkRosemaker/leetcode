@@ -1,6 +1,5 @@
-// Package besttimetobuyandsellstockii solves Best Time to Buy and Sell Stock II.
-package besttimetobuyandsellstockii
-
+// Package besttimetobuyandsellstockii is LeetCode problem 122, Best Time to Buy and Sell Stock II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
@@ -14,7 +13,9 @@ package besttimetobuyandsellstockii
 // Constraints:
 //
 // - 1 <= prices.length <= 3 * 10^4
-// - 0 <= prices[i] <= 10^4.
+// - 0 <= prices[i] <= 10^4
+package besttimetobuyandsellstockii
+
 func maxProfit(prices []int) int {
 	// Approach:
 	res := 0

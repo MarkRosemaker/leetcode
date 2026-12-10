@@ -1,11 +1,5 @@
-// Package wordbreak solves Word Break.
-package wordbreak
-
-import "sort"
-
-// per the constrains, each word is not very long.
-const maxWordLen = 20
-
+// Package wordbreak is LeetCode problem 139, Word Break.
+//
 // Return true if the string can be segmented into a space-separated sequence of one or more dictionary words.
 //
 // https://leetcode.com/problems/word-break/
@@ -21,6 +15,13 @@ const maxWordLen = 20
 // - 1 <= wordDict[i].length <= 20
 // - s and wordDict[i] consist of only lowercase English letters.
 // - All the strings of wordDict are unique.
+package wordbreak
+
+import "sort"
+
+// per the constrains, each word is not very long.
+const maxWordLen = 20
+
 func wordBreak(s string, wordDict []string) bool {
 	// Approach: Use dynamic programming to check if each substring can be segmented into dictionary words.
 	// prepare dictionary for quick lookup:

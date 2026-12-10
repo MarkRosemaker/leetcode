@@ -1,13 +1,5 @@
-// Package twolettercardgame solves Two-Letter Card Game.
-package twolettercardgame
-
-import (
-	"container/heap"
-)
-
-// Number of possible letters ('a' to 'j').
-const numLetters int = 'j' - 'a' + 1
-
+// Package twolettercardgame is LeetCode problem 3664, Two-Letter Card Game.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/two-letter-card-game/
@@ -31,6 +23,15 @@ const numLetters int = 'j' - 'a' + 1
 // - cards[i].length == 2
 // - Each cards[i] is composed of only lowercase English letters between 'a' and 'j'.
 // - x is a lowercase English letter between 'a' and 'j'.
+package twolettercardgame
+
+import (
+	"container/heap"
+)
+
+// Number of possible letters ('a' to 'j').
+const numLetters int = 'j' - 'a' + 1
+
 func score(cards []string, x byte) int {
 	// freqXFirst: counts of cards with x in the first position and another letter in the second
 	// freqXSecond: counts of cards with x in the second position and another letter in the first

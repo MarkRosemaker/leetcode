@@ -1,14 +1,5 @@
-// Package sequentialdigits solves Sequential Digits.
-package sequentialdigits
-
-import (
-	"strconv"
-)
-
-const (
-	maxHigh = 123456789
-)
-
+// Package sequentialdigits is LeetCode problem 1291, Sequential Digits.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/sequential-digits/
@@ -19,7 +10,17 @@ const (
 //
 // Constraints:
 //
-// - 10 <= low <= high <= 10^9.
+// - 10 <= low <= high <= 10^9
+package sequentialdigits
+
+import (
+	"strconv"
+)
+
+const (
+	maxHigh = 123456789
+)
+
 func sequentialDigits(low, high int) []int {
 	// Approach:
 	if high > maxHigh {

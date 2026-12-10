@@ -1,6 +1,5 @@
-// Package gridillumination solves Grid Illumination.
-package gridillumination
-
+// Package gridillumination is LeetCode problem 1001, Grid Illumination.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/grid-illumination/
@@ -23,7 +22,9 @@ package gridillumination
 // - lamps[i].length == 2
 // - 0 <= row_i, col_i < n
 // - queries[j].length == 2
-// - 0 <= row_j, col_j < n.
+// - 0 <= row_j, col_j < n
+package gridillumination
+
 func gridIllumination(n int, lamps, queries [][]int) []int {
 	// Approach:
 	// construct lamp grid recording the position of the lamps

@@ -1,6 +1,5 @@
-// Package validparentheses solves Valid Parentheses.
-package validparentheses
-
+// Package validparentheses is LeetCode problem 20, Valid Parentheses.
+//
 // Determine if s containing '()', '[]', '{}' is valid.
 //
 // https://leetcode.com/problems/valid-parentheses/
@@ -17,6 +16,8 @@ package validparentheses
 //
 // - 1 <= s.length <= 10^4
 // - s consists of parentheses only '()[]{}'.
+package validparentheses
+
 func isValid(s string) bool {
 	// Approach: Use a stack. Push open brackets, pop and check for matching close brackets.
 	if len(s)%2 != 0 {

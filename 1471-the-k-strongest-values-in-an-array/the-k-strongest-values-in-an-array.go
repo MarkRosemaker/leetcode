@@ -1,10 +1,5 @@
-// Package thekstrongestvaluesinanarray solves The k Strongest Values in an Array.
-package thekstrongestvaluesinanarray
-
-import (
-	"slices"
-)
-
+// Package thekstrongestvaluesinanarray is LeetCode problem 1471, The k Strongest Values in an Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/the-k-strongest-values-in-an-array/
@@ -25,7 +20,13 @@ import (
 //
 // - 1 <= arr.length <= 10^5
 // - -10^5 <= arr[i] <= 10^5
-// - 1 <= k <= arr.length.
+// - 1 <= k <= arr.length
+package thekstrongestvaluesinanarray
+
+import (
+	"slices"
+)
+
 func getStrongest(arr []int, k int) []int {
 	// Approach:
 	// Sort the array to easily find the median and compare strengths

@@ -1,4 +1,21 @@
-// Package thresholdmajorityqueries solves Threshold Majority Queries.
+// Package thresholdmajorityqueries is LeetCode problem 3636, Threshold Majority Queries.
+//
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/threshold-majority-queries/
+//
+// You are given an integer array nums of length n and an array queries, where queries[i] = [l_i, r_i, threshold_i].
+//
+// Return an array of integers ans where ans[i] is equal to the element in the subarray nums[l_i...r_i] that appears at least threshold_i times, selecting the element with the highest frequency (choosing the smallest in case of a tie), or -1 if no such element exists.
+//
+// Constraints:
+//
+// - 1 <= nums.length == n <= 10^4
+// - 1 <= nums[i] <= 10^9
+// - 1 <= queries.length <= 5 * 10^4
+// - queries[i] = [l_i, r_i, threshold_i]
+// - 0 <= l_i <= r_i < n
+// - 1 <= threshold_i <= r_i - l_i + 1
 package thresholdmajorityqueries
 
 import (
@@ -18,22 +35,6 @@ type query struct {
 	queryIdx  int
 }
 
-// TODO: summarize the problem in one line.
-//
-// https://leetcode.com/problems/threshold-majority-queries/
-//
-// You are given an integer array nums of length n and an array queries, where queries[i] = [l_i, r_i, threshold_i].
-//
-// Return an array of integers ans where ans[i] is equal to the element in the subarray nums[l_i...r_i] that appears at least threshold_i times, selecting the element with the highest frequency (choosing the smallest in case of a tie), or -1 if no such element exists.
-//
-// Constraints:
-//
-// - 1 <= nums.length == n <= 10^4
-// - 1 <= nums[i] <= 10^9
-// - 1 <= queries.length <= 5 * 10^4
-// - queries[i] = [l_i, r_i, threshold_i]
-// - 0 <= l_i <= r_i < n
-// - 1 <= threshold_i <= r_i - l_i + 1.
 func subarrayMajority(nums []int, queries [][]int) []int {
 	n, m := len(nums), len(queries)
 

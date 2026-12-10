@@ -1,4 +1,26 @@
-// Package minimumoperationstotransformarrayintoalternatingprime solves Minimum Operations to Transform Array into Alternating Prime.
+// Package minimumoperationstotransformarrayintoalternatingprime is LeetCode problem 3896, Minimum Operations to Transform Array into Alternating Prime.
+//
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/
+//
+// You are given an integer array nums.
+//
+// An array is considered alternating prime if:
+//
+// - Elements at even indices (0-based) are prime numbers.
+// - Elements at odd indices are non-prime numbers.
+//
+// In one operation, you may increment any element by 1.
+//
+// Return the minimum number of operations required to transform nums into an alternating prime array.
+//
+// A prime number is a natural number greater than 1 with only two factors, 1 and itself.
+//
+// Constraints:
+//
+// - 1 <= nums.length <= 10^5
+// - 1 <= nums[i] <= 10^5
 package minimumoperationstotransformarrayintoalternatingprime
 
 import (
@@ -34,27 +56,6 @@ func init() {
 	}
 }
 
-// TODO: summarize the problem in one line.
-//
-// https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/
-//
-// You are given an integer array nums.
-//
-// An array is considered alternating prime if:
-//
-// - Elements at even indices (0-based) are prime numbers.
-// - Elements at odd indices are non-prime numbers.
-//
-// In one operation, you may increment any element by 1.
-//
-// Return the minimum number of operations required to transform nums into an alternating prime array.
-//
-// A prime number is a natural number greater than 1 with only two factors, 1 and itself.
-//
-// Constraints:
-//
-// - 1 <= nums.length <= 10^5
-// - 1 <= nums[i] <= 10^5.
 func minOperations(nums []int) int {
 	// Approach:
 	ops := 0

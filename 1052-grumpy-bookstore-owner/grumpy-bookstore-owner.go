@@ -1,8 +1,5 @@
-// Package grumpybookstoreowner solves Grumpy Bookstore Owner.
-package grumpybookstoreowner
-
-const isGrumpy, isNotGrumpy = 1, 0
-
+// Package grumpybookstoreowner is LeetCode problem 1052, Grumpy Bookstore Owner.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/grumpy-bookstore-owner/
@@ -23,6 +20,10 @@ const isGrumpy, isNotGrumpy = 1, 0
 // - 1 <= minutes <= n <= 2 * 10^4
 // - 0 <= customers[i] <= 1000
 // - grumpy[i] is either 0 or 1.
+package grumpybookstoreowner
+
+const isGrumpy, isNotGrumpy = 1, 0
+
 func maxSatisfied(customers, grumpy []int, minutes int) int {
 	// Approach:
 	n := len(customers)

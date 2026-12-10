@@ -1,12 +1,5 @@
-// Package mergeintervals solves Merge Intervals.
-package mergeintervals
-
-import (
-	"slices"
-)
-
-const start, end = 0, 1
-
+// Package mergeintervals is LeetCode problem 56, Merge Intervals.
+//
 // Merge all overlapping intervals in an array of intervals and return non-overlapping intervals.
 //
 // https://leetcode.com/problems/merge-intervals/
@@ -17,7 +10,15 @@ const start, end = 0, 1
 //
 // - 1 <= intervals.length <= 10^4
 // - intervals[i].length == 2
-// - 0 <= start_i <= end_i <= 10^4.
+// - 0 <= start_i <= end_i <= 10^4
+package mergeintervals
+
+import (
+	"slices"
+)
+
+const start, end = 0, 1
+
 func merge(intervals [][]int) [][]int {
 	// Approach: Sort intervals and merge overlapping intervals by comparing start and end.
 	slices.SortFunc(intervals, less)

@@ -1,11 +1,5 @@
-// Package exclusivetimeoffunctions solves Exclusive Time of Functions.
-package exclusivetimeoffunctions
-
-import (
-	"strconv"
-	"strings"
-)
-
+// Package exclusivetimeoffunctions is LeetCode problem 636, Exclusive Time of Functions.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/exclusive-time-of-functions/
@@ -29,6 +23,13 @@ import (
 // - No two start events will happen at the same timestamp.
 // - No two end events will happen at the same timestamp.
 // - Each function has an "end" log for each "start" log.
+package exclusivetimeoffunctions
+
+import (
+	"strconv"
+	"strings"
+)
+
 func exclusiveTime(n int, logs []string) []int {
 	// Approach:
 	execTime := make([]int, n)

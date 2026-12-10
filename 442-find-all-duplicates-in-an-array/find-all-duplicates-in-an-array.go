@@ -1,6 +1,5 @@
-// Package findallduplicatesinanarray solves Find All Duplicates in an Array.
-package findallduplicatesinanarray
-
+// Package findallduplicatesinanarray is LeetCode problem 442, Find All Duplicates in an Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/find-all-duplicates-in-an-array/
@@ -15,6 +14,8 @@ package findallduplicatesinanarray
 // - 1 <= n <= 10^5
 // - 1 <= nums[i] <= n
 // - Each element in nums appears once or twice.
+package findallduplicatesinanarray
+
 func findDuplicates(nums []int) []int {
 	// Approach:
 	res := []int{}

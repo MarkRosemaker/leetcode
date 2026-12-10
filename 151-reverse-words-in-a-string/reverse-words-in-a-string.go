@@ -1,12 +1,5 @@
-// Package reversewordsinastring solves Reverse Words in a String.
-package reversewordsinastring
-
-import (
-	"bytes"
-	"slices"
-	"strings"
-)
-
+// Package reversewordsinastring is LeetCode problem 151, Reverse Words in a String.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/reverse-words-in-a-string/
@@ -26,6 +19,14 @@ import (
 // - There is at least one word in s.
 //
 // Follow-up: If the string data type is mutable in your language, can you solve it in-place with O(1) extra space?
+package reversewordsinastring
+
+import (
+	"bytes"
+	"slices"
+	"strings"
+)
+
 func reverseWords(s string) string {
 	// Approach:
 	bs := []byte(s)

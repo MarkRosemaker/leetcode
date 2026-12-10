@@ -1,6 +1,5 @@
-// Package countingbits solves Counting Bits.
-package countingbits
-
+// Package countingbits is LeetCode problem 338, Counting Bits.
+//
 // Return an array where each element is the number of 1's in the binary representation of the corresponding index.
 //
 // https://leetcode.com/problems/counting-bits/
@@ -16,6 +15,8 @@ package countingbits
 // Follow up:
 //
 // - It is very easy to come up with a solution with a runtime of O(n log n). Can you do it in linear time O(n) and possibly in a single pass?
+package countingbits
+
 func countBits(n int) []int {
 	// Approach: Use dynamic programming by leveraging previously computed results for the number of 1's.
 	ans := make([]int, n+1)

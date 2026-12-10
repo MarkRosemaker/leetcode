@@ -1,6 +1,5 @@
-// Package wordladderii solves Word Ladder II.
-package wordladderii
-
+// Package wordladderii is LeetCode problem 126, Word Ladder II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/word-ladder-ii/
@@ -23,6 +22,8 @@ package wordladderii
 // - beginWord != endWord
 // - All the words in wordList are unique.
 // - The sum of all shortest transformation sequences does not exceed 10^5.
+package wordladderii
+
 func findLadders(beginWord, endWord string, wordList []string) [][]string {
 	// Approach:
 	n := len(wordList)

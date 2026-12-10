@@ -1,14 +1,5 @@
-// Package clonegraph solves Clone Graph.
-package clonegraph
-
-// Node is a node of a graph, as LeetCode defines it.
-type Node struct {
-	Val       int
-	Neighbors []*Node
-}
-
-const nodeListLen = 101
-
+// Package clonegraph is LeetCode problem 133, Clone Graph.
+//
 // Return a deep copy (clone) of a connected undirected graph given a reference to a node.
 //
 // https://leetcode.com/problems/clone-graph/
@@ -39,6 +30,16 @@ const nodeListLen = 101
 // - Node.val is unique for each node.
 // - There are no repeated edges and no self-loops in the graph.
 // - The Graph is connected and all nodes can be visited starting from the given node.
+package clonegraph
+
+// Node is a node of a graph, as LeetCode defines it.
+type Node struct {
+	Val       int
+	Neighbors []*Node
+}
+
+const nodeListLen = 101
+
 func cloneGraph(node *Node) *Node {
 	// Approach: Use DFS to clone each node and its neighbors, keeping track of cloned nodes to avoid cycles.
 	if node == nil {

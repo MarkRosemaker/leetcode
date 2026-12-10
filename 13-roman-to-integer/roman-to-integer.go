@@ -1,8 +1,5 @@
-// Package romantointeger solves Roman to Integer.
-package romantointeger
-
-var vals = map[rune]int{'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
-
+// Package romantointeger is LeetCode problem 13, Roman to Integer.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/roman-to-integer/
@@ -33,6 +30,10 @@ var vals = map[rune]int{'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M
 // - 1 <= s.length <= 15
 // - s contains only the characters ('I', 'V', 'X', 'L', 'C', 'D', 'M').
 // - It is guaranteed that s is a valid roman numeral in the range [1, 3999].
+package romantointeger
+
+var vals = map[rune]int{'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
+
 func romanToInt(s string) int {
 	// Approach:
 	num := 0

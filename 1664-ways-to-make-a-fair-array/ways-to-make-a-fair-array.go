@@ -1,6 +1,5 @@
-// Package waystomakeafairarray solves Ways to Make a Fair Array.
-package waystomakeafairarray
-
+// Package waystomakeafairarray is LeetCode problem 1664, Ways to Make a Fair Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/ways-to-make-a-fair-array/
@@ -20,7 +19,9 @@ package waystomakeafairarray
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - 1 <= nums[i] <= 10^4.
+// - 1 <= nums[i] <= 10^4
+package waystomakeafairarray
+
 func waysToMakeFair(nums []int) int {
 	// Approach:
 	// Calculate the difference between odd and even sums, excluding the first element

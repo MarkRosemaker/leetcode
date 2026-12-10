@@ -1,11 +1,5 @@
-// Package theskylineproblem solves The Skyline Problem.
-package theskylineproblem
-
-import (
-	"container/heap"
-	"sort"
-)
-
+// Package theskylineproblem is LeetCode problem 218, The Skyline Problem.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/the-skyline-problem/
@@ -30,6 +24,13 @@ import (
 // - 0 <= left_i < right_i <= 2^31 - 1
 // - 1 <= height_i <= 2^31 - 1
 // - buildings is sorted by left_i in non-decreasing order.
+package theskylineproblem
+
+import (
+	"container/heap"
+	"sort"
+)
+
 func getSkyline(bs [][]int) [][]int {
 	// Approach:
 	points := make([]*Point, len(bs)*2)

@@ -1,10 +1,5 @@
-// Package arrayofdoubledpairs solves Array of Doubled Pairs.
-package arrayofdoubledpairs
-
-import (
-	"slices"
-)
-
+// Package arrayofdoubledpairs is LeetCode problem 954, Array of Doubled Pairs.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/array-of-doubled-pairs/
@@ -15,7 +10,13 @@ import (
 //
 // - 2 <= arr.length <= 3 * 10^4
 // - arr.length is even.
-// - -10^5 <= arr[i] <= 10^5.
+// - -10^5 <= arr[i] <= 10^5
+package arrayofdoubledpairs
+
+import (
+	"slices"
+)
+
 func canReorderDoubled(arr []int) bool {
 	// Approach:
 	// Count the frequency of each number in the array.

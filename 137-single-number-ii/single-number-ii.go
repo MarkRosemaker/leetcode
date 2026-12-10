@@ -1,6 +1,5 @@
-// Package singlenumberii solves Single Number II.
-package singlenumberii
-
+// Package singlenumberii is LeetCode problem 137, Single Number II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/single-number-ii/
@@ -14,6 +13,8 @@ package singlenumberii
 // - 1 <= nums.length <= 3 * 10^4
 // - -2^31 <= nums[i] <= 2^31 - 1
 // - Each element in nums appears exactly three times except for one element which appears once.
+package singlenumberii
+
 func singleNumber(nums []int) int {
 	// Approach:
 	// Each binary bit of an integer can only represent 2 states, 0 or 1. However, we need to represent the sum of the `i`-th bit of all integers traversed so far modulo 3. Therefore, we can use two integers `ones` and `twos` to represent it. There are three possible cases:

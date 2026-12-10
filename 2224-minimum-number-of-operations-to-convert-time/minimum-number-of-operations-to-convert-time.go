@@ -1,11 +1,5 @@
-// Package minimumnumberofoperationstoconverttime solves Minimum Number of Operations to Convert Time.
-package minimumnumberofoperationstoconverttime
-
-import (
-	"strconv"
-	"strings"
-)
-
+// Package minimumnumberofoperationstoconverttime is LeetCode problem 2224, Minimum Number of Operations to Convert Time.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-number-of-operations-to-convert-time/
@@ -21,7 +15,14 @@ import (
 // Constraints:
 //
 // - current and correct are in the format "HH:MM"
-// - current <= correct.
+// - current <= correct
+package minimumnumberofoperationstoconverttime
+
+import (
+	"strconv"
+	"strings"
+)
+
 func convertTime(current, correct string) int {
 	// Approach:
 	diff := parseTime(correct) - parseTime(current)

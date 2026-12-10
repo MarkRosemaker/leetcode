@@ -1,4 +1,24 @@
-// Package containvirus solves Contain Virus.
+// Package containvirus is LeetCode problem 749, Contain Virus.
+//
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/contain-virus/
+//
+// A virus is spreading rapidly, and your task is to quarantine the infected area by installing walls.
+//
+// The world is modeled as an m x n binary grid isInfected, where isInfected[i][j] == 0 represents uninfected cells, and isInfected[i][j] == 1 represents cells contaminated with the virus. A wall (and only one wall) can be installed between any two 4-directionally adjacent cells, on the shared boundary.
+//
+// Every night, the virus spreads to all neighboring cells in all four directions unless blocked by a wall. Resources are limited. Each day, you can install walls around only one region (i.e., the affected area (continuous block of infected cells) that threatens the most uninfected cells the following night). There will never be a tie.
+//
+// Return the number of walls used to quarantine all the infected regions. If the world will become fully infected, return the number of walls used.
+//
+// Constraints:
+//
+// - m == isInfected.length
+// - n == isInfected[i].length
+// - 1 <= m, n <= 50
+// - isInfected[i][j] is either 0 or 1.
+// - There is always a contiguous viral region throughout the described process that will infect strictly more uncontaminated squares in the next round.
 package containvirus
 
 // Cell represents a cell in the grid, with its row and column indices.
@@ -111,25 +131,6 @@ func (w *World) getRegions() Regions {
 
 var directions = [][]int{{-1, 0}, {1, 0}, {0, -1}, {0, 1}}
 
-// TODO: summarize the problem in one line.
-//
-// https://leetcode.com/problems/contain-virus/
-//
-// A virus is spreading rapidly, and your task is to quarantine the infected area by installing walls.
-//
-// The world is modeled as an m x n binary grid isInfected, where isInfected[i][j] == 0 represents uninfected cells, and isInfected[i][j] == 1 represents cells contaminated with the virus. A wall (and only one wall) can be installed between any two 4-directionally adjacent cells, on the shared boundary.
-//
-// Every night, the virus spreads to all neighboring cells in all four directions unless blocked by a wall. Resources are limited. Each day, you can install walls around only one region (i.e., the affected area (continuous block of infected cells) that threatens the most uninfected cells the following night). There will never be a tie.
-//
-// Return the number of walls used to quarantine all the infected regions. If the world will become fully infected, return the number of walls used.
-//
-// Constraints:
-//
-// - m == isInfected.length
-// - n == isInfected[i].length
-// - 1 <= m, n <= 50
-// - isInfected[i][j] is either 0 or 1.
-// - There is always a contiguous viral region throughout the described process that will infect strictly more uncontaminated squares in the next round.
 func containVirus(isInfected [][]int) int {
 	// Approach:
 	// Initialize the world with the infected grid and an empty set of walls

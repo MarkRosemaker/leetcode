@@ -1,6 +1,5 @@
-// Package countsubmatriceswithallones solves Count Submatrices With All Ones.
-package countsubmatriceswithallones
-
+// Package countsubmatriceswithallones is LeetCode problem 1504, Count Submatrices With All Ones.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/count-submatrices-with-all-ones/
@@ -11,6 +10,8 @@ package countsubmatriceswithallones
 //
 // - 1 <= m, n <= 150
 // - mat[i][j] is either 0 or 1.
+package countsubmatriceswithallones
+
 func numSubmat(mat [][]int) int {
 	// Approach:
 	m, n := len(mat), len(mat[0])

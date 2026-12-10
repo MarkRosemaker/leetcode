@@ -1,10 +1,5 @@
-// Package countandsay solves Count and Say.
-package countandsay
-
-import (
-	"strings"
-)
-
+// Package countandsay is LeetCode problem 38, Count and Say.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/count-and-say/
@@ -23,6 +18,12 @@ import (
 // - 1 <= n <= 30
 //
 // Follow up: Could you solve it iteratively?
+package countandsay
+
+import (
+	"strings"
+)
+
 func countAndSay(n int) string {
 	// Approach:
 	return toString(countAndSayEncoded(n))

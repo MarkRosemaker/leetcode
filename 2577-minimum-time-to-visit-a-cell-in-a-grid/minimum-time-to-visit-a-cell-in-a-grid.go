@@ -1,13 +1,5 @@
-// Package minimumtimetovisitacellinagrid solves Minimum Time to Visit a Cell In a Grid.
-package minimumtimetovisitacellinagrid
-
-import (
-	"container/heap"
-)
-
-// Directions for moving up, down, left, right.
-var directions = [][2]int{{0, -1}, {0, 1}, {-1, 0}, {1, 0}}
-
+// Package minimumtimetovisitacellinagrid is LeetCode problem 2577, Minimum Time to Visit a Cell In a Grid.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-time-to-visit-a-cell-in-a-grid/
@@ -25,7 +17,16 @@ var directions = [][2]int{{0, -1}, {0, 1}, {-1, 0}, {1, 0}}
 // - 2 <= m, n <= 1000
 // - 4 <= m * n <= 10^5
 // - 0 <= grid[i][j] <= 10^5
-// - grid[0][0] == 0.
+// - grid[0][0] == 0
+package minimumtimetovisitacellinagrid
+
+import (
+	"container/heap"
+)
+
+// Directions for moving up, down, left, right.
+var directions = [][2]int{{0, -1}, {0, 1}, {-1, 0}, {1, 0}}
+
 func minimumTime(grid [][]int) int {
 	// Approach:
 	// Early exit: if both adjacent cells from (0,0) are blocked at time 1, impossible

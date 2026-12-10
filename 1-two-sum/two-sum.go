@@ -1,6 +1,5 @@
-// Package twosum solves Two Sum.
-package twosum
-
+// Package twosum is LeetCode problem 1, Two Sum.
+//
 // Find two distinct indices in nums such that their sum is target.
 //
 // https://leetcode.com/problems/two-sum/
@@ -19,6 +18,8 @@ package twosum
 // - Only one valid answer exists.
 //
 // Follow-up: Can you come up with an algorithm that is less than O(n^2) time complexity?
+package twosum
+
 func twoSum(nums []int, target int) []int {
 	// Approach: Hash map. Iterate and check if current value exists. If yes, return indices; otherwise, store.
 	// we record already in the first iteration which other number we would need

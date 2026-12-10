@@ -8,17 +8,16 @@ the file names they were written with, and a folder may hold the images the
 problem's text shows.
 
 The code is laid out as `leet new` writes it, which passes the golangci-lint
-configuration devtool generates: a package comment naming the problem, a doc
-comment that opens with a one-line summary, links the problem, holds its text
-and ends with a period, and a comment on every exported name. A design
-problem's doc comment is on its type, so its summary starts with the type's
-name.
+configuration devtool generates. The package comment holds the problem: a
+line that names it, as in `Package twosum is LeetCode problem 1, Two Sum.`, a
+one-line summary, the problem's link and its text. Every exported name has a
+doc comment of its own; a design problem's type says it is the design the
+problem asks for.
 
 A solution is solved once nothing in it panics with `"not solved"`, the
 marker `leet new` writes into a stub. `leet readme` reads the folders and
 writes `README/tail.md`: the solved problems with their title and difficulty
-from the leetcode-catalog that `leet` embeds, and the first line of each
-solution's doc comment.
+from the leetcode-catalog that `leet` embeds, and each solution's summary.
 
 - `contests/<contest>/` holds a contest's ranking and the links to its
   problems; `contests/<slug>/` a contest problem without a number yet, until

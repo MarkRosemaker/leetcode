@@ -1,4 +1,15 @@
-// Package minimumtimedifference solves Minimum Time Difference.
+// Package minimumtimedifference is LeetCode problem 539, Minimum Time Difference.
+//
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/minimum-time-difference/
+//
+// Given a list of 24-hour clock time points in "HH:MM" format, return the minimum minutes difference between any two time-points in the list.
+//
+// Constraints:
+//
+// - 2 <= timePoints.length <= 2 * 10^4
+// - timePoints[i] is in the format "HH:MM".
 package minimumtimedifference
 
 import (
@@ -11,16 +22,6 @@ const (
 	minInDay  = minInHour * 24
 )
 
-// TODO: summarize the problem in one line.
-//
-// https://leetcode.com/problems/minimum-time-difference/
-//
-// Given a list of 24-hour clock time points in "HH:MM" format, return the minimum minutes difference between any two time-points in the list.
-//
-// Constraints:
-//
-// - 2 <= timePoints.length <= 2 * 10^4
-// - timePoints[i] is in the format "HH:MM".
 func findMinDifference(timePoints []string) int {
 	// Approach:
 	// Construct a timeline with points

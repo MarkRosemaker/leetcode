@@ -1,13 +1,5 @@
-// Package addtwonumbers solves Add Two Numbers.
-package addtwonumbers
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
-)
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package addtwonumbers is LeetCode problem 2, Add Two Numbers.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/add-two-numbers/
@@ -21,6 +13,15 @@ type ListNode = linkedlist.Node[int]
 // - The number of nodes in each linked list is in the range [1, 100].
 // - 0 <= Node.val <= 9
 // - It is guaranteed that the list represents a number that does not have leading zeros.
+package addtwonumbers
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/linkedlist"
+)
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func addTwoNumbers(l1, l2 *ListNode) *ListNode {
 	// Approach:
 	root := &ListNode{}

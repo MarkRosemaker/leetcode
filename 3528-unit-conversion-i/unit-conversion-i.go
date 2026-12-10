@@ -1,11 +1,5 @@
-// Package unitconversioni solves Unit Conversion I.
-package unitconversioni
-
-const (
-	divisor                                  = 1e9 + 7
-	sourceUnit, targetUnit, conversionFactor = 0, 1, 2
-)
-
+// Package unitconversioni is LeetCode problem 3528, Unit Conversion I.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/unit-conversion-i/
@@ -21,6 +15,13 @@ const (
 // - 0 <= sourceUnit_i, targetUnit_i < n
 // - 1 <= conversionFactor_i <= 10^9
 // - It is guaranteed that unit 0 can be converted into any other unit through a unique combination of conversions without using any conversions in the opposite direction.
+package unitconversioni
+
+const (
+	divisor                                  = 1e9 + 7
+	sourceUnit, targetUnit, conversionFactor = 0, 1, 2
+)
+
 func baseUnitConversions(conversions [][]int) []int {
 	// Approach:
 	n := len(conversions) + 1

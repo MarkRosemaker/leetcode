@@ -1,6 +1,5 @@
-// Package validsudoku solves Valid Sudoku.
-package validsudoku
-
+// Package validsudoku is LeetCode problem 36, Valid Sudoku.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/valid-sudoku/
@@ -21,6 +20,8 @@ package validsudoku
 // - board.length == 9
 // - board[i].length == 9
 // - board[i][j] is a digit 1-9 or '.'.
+package validsudoku
+
 func isValidSudoku(board [][]byte) bool {
 	// Approach:
 	//  1. Each row must contain the digits `1-9` without repetition.

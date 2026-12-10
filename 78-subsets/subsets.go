@@ -1,8 +1,5 @@
-// Package subsets solves Subsets.
-package subsets
-
-import "slices"
-
+// Package subsets is LeetCode problem 78, Subsets.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/subsets/
@@ -16,6 +13,10 @@ import "slices"
 // - 1 <= nums.length <= 10
 // - -10 <= nums[i] <= 10
 // - All the numbers of nums are unique.
+package subsets
+
+import "slices"
+
 func subsets(nums []int) [][]int {
 	// Approach:
 	return subsets2([][]int{{}}, nums)

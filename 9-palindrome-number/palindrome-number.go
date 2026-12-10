@@ -1,6 +1,5 @@
-// Package palindromenumber solves Palindrome Number.
-package palindromenumber
-
+// Package palindromenumber is LeetCode problem 9, Palindrome Number.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/palindrome-number/
@@ -12,6 +11,8 @@ package palindromenumber
 // - -2^31 <= x <= 2^31 - 1
 //
 // Follow up: Could you solve it without converting the integer to a string?
+package palindromenumber
+
 func isPalindrome(x int) bool {
 	// Approach:
 	if x == 0 {

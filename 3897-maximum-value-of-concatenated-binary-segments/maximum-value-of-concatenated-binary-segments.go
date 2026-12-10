@@ -1,14 +1,5 @@
-// Package maximumvalueofconcatenatedbinarysegments solves Maximum Value of Concatenated Binary Segments.
-package maximumvalueofconcatenatedbinarysegments
-
-import (
-	"slices"
-)
-
-const divisor = 1e9 + 7
-
-const ones, zeros = 0, 1
-
+// Package maximumvalueofconcatenatedbinarysegments is LeetCode problem 3897, Maximum Value of Concatenated Binary Segments.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximum-value-of-concatenated-binary-segments/
@@ -35,6 +26,16 @@ const ones, zeros = 0, 1
 // - 0 <= nums1[i], nums0[i] <= 10^4
 // - nums1[i] + nums0[i] > 0
 // - The total sum of all elements in nums1 and nums0 does not exceed 2 * 10^5.
+package maximumvalueofconcatenatedbinarysegments
+
+import (
+	"slices"
+)
+
+const divisor = 1e9 + 7
+
+const ones, zeros = 0, 1
+
 func maxValue(nums1, nums0 []int) int {
 	// Approach:
 	n := len(nums1)

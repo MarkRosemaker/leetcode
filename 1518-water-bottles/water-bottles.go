@@ -1,6 +1,5 @@
-// Package waterbottles solves Water Bottles.
-package waterbottles
-
+// Package waterbottles is LeetCode problem 1518, Water Bottles.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/water-bottles/
@@ -14,7 +13,9 @@ package waterbottles
 // Constraints:
 //
 // - 1 <= numBottles <= 100
-// - 2 <= numExchange <= 100.
+// - 2 <= numExchange <= 100
+package waterbottles
+
 func numWaterBottles(numBottles, numExchange int) int {
 	// Approach:
 	// We first drink all water bottles

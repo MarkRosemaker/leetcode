@@ -1,8 +1,5 @@
-// Package setmatrixzeroes solves Set Matrix Zeroes.
-package setmatrixzeroes
-
-import "slices"
-
+// Package setmatrixzeroes is LeetCode problem 73, Set Matrix Zeroes.
+//
 // Set entire rows and columns to zero if an element is zero, in place.
 //
 // https://leetcode.com/problems/set-matrix-zeroes/
@@ -23,6 +20,10 @@ import "slices"
 // - A straightforward solution using O(mn) space is probably a bad idea.
 // - A simple improvement uses O(m + n) space, but still not the best solution.
 // - Could you devise a constant space solution?
+package setmatrixzeroes
+
+import "slices"
+
 func setZeroes(matrix [][]int) {
 	// Approach: Use last row and column as markers to avoid extra space.
 	m := len(matrix)

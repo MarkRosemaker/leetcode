@@ -1,13 +1,5 @@
-// Package constructbinarytreefrompreorderandinordertraversal solves Construct Binary Tree from Preorder and Inorder Traversal.
-package constructbinarytreefrompreorderandinordertraversal
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package constructbinarytreefrompreorderandinordertraversal is LeetCode problem 105, Construct Binary Tree from Preorder and Inorder Traversal.
+//
 // Construct a binary tree from its preorder and inorder traversal arrays.
 //
 // https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
@@ -23,6 +15,15 @@ type TreeNode = binarytree.Node[int]
 // - Each value of inorder also appears in preorder.
 // - preorder is guaranteed to be the preorder traversal of the tree.
 // - inorder is guaranteed to be the inorder traversal of the tree.
+package constructbinarytreefrompreorderandinordertraversal
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func buildTree(preorder, inorder []int) *TreeNode {
 	// Approach: Use a depth-first search (DFS) approach with indices to build the tree from preorder and inorder arrays.
 	// create a map to quickly find the index of the value in the inorder array

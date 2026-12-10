@@ -1,11 +1,5 @@
-// Package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist solves People Whose List of Favorite Companies Is Not a Subset of Another List.
-package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist
-
-import (
-	"slices"
-	"sort"
-)
-
+// Package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist is LeetCode problem 1452, People Whose List of Favorite Companies Is Not a Subset of Another List.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/
@@ -22,6 +16,13 @@ import (
 // - All strings in favoriteCompanies[i] are distinct.
 // - All lists of favorite companies are distinct, that is, If we sort alphabetically each list then favoriteCompanies[i] != favoriteCompanies[j].
 // - All strings consist of lowercase English letters only.
+package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist
+
+import (
+	"slices"
+	"sort"
+)
+
 func peopleIndexes(favoriteCompanies [][]string) []int {
 	// Approach:
 	// Make it easy to compare sets by creating a map for each one

@@ -1,13 +1,5 @@
-// Package subtreeofanothertree solves Subtree of Another Tree.
-package subtreeofanothertree
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package subtreeofanothertree is LeetCode problem 572, Subtree of Another Tree.
+//
 // Return true if there is a subtree of root with the same structure and node values of subRoot.
 //
 // https://leetcode.com/problems/subtree-of-another-tree/
@@ -21,7 +13,16 @@ type TreeNode = binarytree.Node[int]
 // - The number of nodes in the root tree is in the range [1, 2000].
 // - The number of nodes in the subRoot tree is in the range [1, 1000].
 // - -10^4 <= root.val <= 10^4
-// - -10^4 <= subRoot.val <= 10^4.
+// - -10^4 <= subRoot.val <= 10^4
+package subtreeofanothertree
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func isSubtree(root, subRoot *TreeNode) bool {
 	// Approach: Traverse the main tree and check if any subtree is identical to the subRoot.
 	return root != nil &&

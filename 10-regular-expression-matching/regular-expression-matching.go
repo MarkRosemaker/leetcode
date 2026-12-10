@@ -1,6 +1,5 @@
-// Package regularexpressionmatching solves Regular Expression Matching.
-package regularexpressionmatching
-
+// Package regularexpressionmatching is LeetCode problem 10, Regular Expression Matching.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/regular-expression-matching/
@@ -19,6 +18,8 @@ package regularexpressionmatching
 // - s contains only lowercase English letters.
 // - p contains only lowercase English letters, '.', and '*'.
 // - It is guaranteed for each appearance of the character '*', there will be a previous valid character to match.
+package regularexpressionmatching
+
 func isMatch(s, p string) bool {
 	// Approach:
 	m := len(s)

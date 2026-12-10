@@ -1,11 +1,5 @@
-// Package mergeinbetweenlinkedlists solves Merge In Between Linked Lists.
-package mergeinbetweenlinkedlists
-
-import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package mergeinbetweenlinkedlists is LeetCode problem 1669, Merge In Between Linked Lists.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/merge-in-between-linked-lists/
@@ -24,7 +18,14 @@ type ListNode = linkedlist.Node[int]
 //
 // - 3 <= list1.length <= 10^4
 // - 1 <= a <= b < list1.length - 1
-// - 1 <= list2.length <= 10^4.
+// - 1 <= list2.length <= 10^4
+package mergeinbetweenlinkedlists
+
+import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func mergeInBetween(list1 *ListNode, a, b int, list2 *ListNode) *ListNode {
 	// Approach:
 	// Find the a node

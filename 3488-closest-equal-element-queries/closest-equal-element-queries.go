@@ -1,8 +1,5 @@
-// Package closestequalelementqueries solves Closest Equal Element Queries.
-package closestequalelementqueries
-
-const maxNum = 1e6
-
+// Package closestequalelementqueries is LeetCode problem 3488, Closest Equal Element Queries.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/closest-equal-element-queries/
@@ -19,7 +16,11 @@ const maxNum = 1e6
 //
 // - 1 <= queries.length <= nums.length <= 10^5
 // - 1 <= nums[i] <= 10^6
-// - 0 <= queries[i] < nums.length.
+// - 0 <= queries[i] < nums.length
+package closestequalelementqueries
+
+const maxNum = 1e6
+
 func solveQueries(nums, queries []int) []int {
 	// Approach:
 	n := len(nums)

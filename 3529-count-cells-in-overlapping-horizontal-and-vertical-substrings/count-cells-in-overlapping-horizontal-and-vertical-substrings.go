@@ -1,6 +1,5 @@
-// Package countcellsinoverlappinghorizontalandverticalsubstrings solves Count Cells in Overlapping Horizontal and Vertical Substrings.
-package countcellsinoverlappinghorizontalandverticalsubstrings
-
+// Package countcellsinoverlappinghorizontalandverticalsubstrings is LeetCode problem 3529, Count Cells in Overlapping Horizontal and Vertical Substrings.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/count-cells-in-overlapping-horizontal-and-vertical-substrings/
@@ -25,6 +24,8 @@ package countcellsinoverlappinghorizontalandverticalsubstrings
 // - 1 <= m * n <= 10^5
 // - 1 <= pattern.length <= m * n
 // - grid and pattern consist of only lowercase English letters.
+package countcellsinoverlappinghorizontalandverticalsubstrings
+
 func countCells(grid [][]byte, pattern string) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

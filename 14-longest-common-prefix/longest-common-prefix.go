@@ -1,6 +1,5 @@
-// Package longestcommonprefix solves Longest Common Prefix.
-package longestcommonprefix
-
+// Package longestcommonprefix is LeetCode problem 14, Longest Common Prefix.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/longest-common-prefix/
@@ -14,6 +13,8 @@ package longestcommonprefix
 // - 1 <= strs.length <= 200
 // - 0 <= strs[i].length <= 200
 // - strs[i] consists of only lowercase English letters if it is non-empty.
+package longestcommonprefix
+
 func longestCommonPrefix(strs []string) string {
 	// Approach:
 	prefix := []byte(strs[0])

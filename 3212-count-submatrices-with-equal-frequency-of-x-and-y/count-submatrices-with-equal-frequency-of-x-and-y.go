@@ -1,6 +1,5 @@
-// Package countsubmatriceswithequalfrequencyofxandy solves Count Submatrices With Equal Frequency of X and Y.
-package countsubmatriceswithequalfrequencyofxandy
-
+// Package countsubmatriceswithequalfrequencyofxandy is LeetCode problem 3212, Count Submatrices With Equal Frequency of X and Y.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/
@@ -15,6 +14,8 @@ package countsubmatriceswithequalfrequencyofxandy
 //
 // - 1 <= grid.length, grid[i].length <= 1000
 // - grid[i][j] is either 'X', 'Y', or '.'.
+package countsubmatriceswithequalfrequencyofxandy
+
 func numberOfSubmatrices(grid [][]byte) int {
 	// Approach:
 	rows, cols := len(grid), len(grid[0])

@@ -1,6 +1,5 @@
-// Package minimumdeletionstomakestringbalanced solves Minimum Deletions to Make String Balanced.
-package minimumdeletionstomakestringbalanced
-
+// Package minimumdeletionstomakestringbalanced is LeetCode problem 1653, Minimum Deletions to Make String Balanced.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/
@@ -15,6 +14,8 @@ package minimumdeletionstomakestringbalanced
 //
 // - 1 <= s.length <= 10^5
 // - s[i] is 'a' or 'b'.
+package minimumdeletionstomakestringbalanced
+
 func minimumDeletions(s string) int {
 	// Approach:
 	// Keep track of the best result and how many b's we encounter

@@ -1,8 +1,5 @@
-// Package climbingstairs solves Climbing Stairs.
-package climbingstairs
-
-const maxN = 45
-
+// Package climbingstairs is LeetCode problem 70, Climbing Stairs.
+//
 // Determine the number of distinct ways to climb a staircase with n steps, where each step can be either 1 or 2 steps.
 //
 // https://leetcode.com/problems/climbing-stairs/
@@ -13,7 +10,11 @@ const maxN = 45
 //
 // Constraints:
 //
-// - 1 <= n <= 45.
+// - 1 <= n <= 45
+package climbingstairs
+
+const maxN = 45
+
 func climbStairs(n int) int {
 	// Approach: Use a precomputed Fibonacci sequence to determine the number of ways to climb n stairs.
 	// it's a fibonacci sequence

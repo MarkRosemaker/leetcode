@@ -1,6 +1,5 @@
-// Package medianoftwosortedarrays solves Median of Two Sorted Arrays.
-package medianoftwosortedarrays
-
+// Package medianoftwosortedarrays is LeetCode problem 4, Median of Two Sorted Arrays.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/median-of-two-sorted-arrays/
@@ -16,7 +15,9 @@ package medianoftwosortedarrays
 // - 0 <= m <= 1000
 // - 0 <= n <= 1000
 // - 1 <= m + n <= 2000
-// - -10^6 <= nums1[i], nums2[i] <= 10^6.
+// - -10^6 <= nums1[i], nums2[i] <= 10^6
+package medianoftwosortedarrays
+
 func findMedianSortedArrays(nums1, nums2 []int) float64 {
 	// Approach:
 	l1, l2, r1, r2 := 0, 0, len(nums1)-1, len(nums2)-1

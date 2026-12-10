@@ -1,8 +1,5 @@
-// Package ransomnote solves Ransom Note.
-package ransomnote
-
-const numLetters = 'z' - 'a' + 1
-
+// Package ransomnote is LeetCode problem 383, Ransom Note.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/ransom-note/
@@ -15,6 +12,10 @@ const numLetters = 'z' - 'a' + 1
 //
 // - 1 <= ransomNote.length, magazine.length <= 10^5
 // - ransomNote and magazine consist of lowercase English letters.
+package ransomnote
+
+const numLetters = 'z' - 'a' + 1
+
 func canConstruct(ransomNote, magazine string) bool {
 	// Approach:
 	letters := [numLetters]int{}

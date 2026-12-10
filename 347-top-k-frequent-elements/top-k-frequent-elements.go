@@ -1,11 +1,5 @@
-// Package topkfrequentelements solves Top K Frequent Elements.
-package topkfrequentelements
-
-import (
-	"container/heap"
-	"slices"
-)
-
+// Package topkfrequentelements is LeetCode problem 347, Top K Frequent Elements.
+//
 // Return the k most frequent elements in the array.
 //
 // https://leetcode.com/problems/top-k-frequent-elements/
@@ -20,6 +14,13 @@ import (
 // - It is guaranteed that the answer is unique.
 //
 // Follow up: Your algorithm's time complexity must be better than O(n log n), where n is the array's size.
+package topkfrequentelements
+
+import (
+	"container/heap"
+	"slices"
+)
+
 func topKFrequent(nums []int, k int) []int {
 	// Approach: Use a priority queue (min-heap) to keep track of the k most frequent elements.
 	if k == len(nums) {

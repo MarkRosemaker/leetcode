@@ -1,6 +1,5 @@
-// Package countdigitappearances solves Count Digit Appearances.
-package countdigitappearances
-
+// Package countdigitappearances is LeetCode problem 3895, Count Digit Appearances.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/count-digit-appearances/
@@ -13,7 +12,9 @@ package countdigitappearances
 //
 // - 1 <= nums.length <= 1000
 // - 1 <= nums[i] <= 10^6
-// - 0 <= digit <= 9.
+// - 0 <= digit <= 9
+package countdigitappearances
+
 func countDigitOccurrences(nums []int, digit int) int {
 	// Approach:
 	count := 0

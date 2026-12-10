@@ -1,6 +1,5 @@
-// Package findminimuminrotatedsortedarray solves Find Minimum in Rotated Sorted Array.
-package findminimuminrotatedsortedarray
-
+// Package findminimuminrotatedsortedarray is LeetCode problem 153, Find Minimum in Rotated Sorted Array.
+//
 // Return the minimum element of a sorted rotated array of unique elements.
 //
 // https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
@@ -23,6 +22,8 @@ package findminimuminrotatedsortedarray
 // - -5000 <= nums[i] <= 5000
 // - All the integers of nums are unique.
 // - nums is sorted and rotated between 1 and n times.
+package findminimuminrotatedsortedarray
+
 func findMin(nums []int) int {
 	// Approach: Use binary search to find the minimum element by comparing mid and right elements.
 	l, r := 0, len(nums)-1

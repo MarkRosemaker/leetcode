@@ -1,12 +1,5 @@
-// Package wigglesortii solves Wiggle Sort II.
-package wigglesortii
-
-const (
-	rangeMin   = 0
-	rangeMax   = 5000
-	rangeWidth = rangeMax - rangeMin + 1
-)
-
+// Package wigglesortii is LeetCode problem 324, Wiggle Sort II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/wiggle-sort-ii/
@@ -22,6 +15,14 @@ const (
 // - It is guaranteed that there will be an answer for the given input nums.
 //
 // Follow Up: Can you do it in O(n) time and/or in-place with O(1) extra space?
+package wigglesortii
+
+const (
+	rangeMin   = 0
+	rangeMax   = 5000
+	rangeWidth = rangeMax - rangeMin + 1
+)
+
 func wiggleSort(nums []int) {
 	// Approach:
 	n := len(nums)

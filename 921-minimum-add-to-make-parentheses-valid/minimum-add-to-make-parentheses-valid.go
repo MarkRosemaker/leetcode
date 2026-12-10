@@ -1,6 +1,5 @@
-// Package minimumaddtomakeparenthesesvalid solves Minimum Add to Make Parentheses Valid.
-package minimumaddtomakeparenthesesvalid
-
+// Package minimumaddtomakeparenthesesvalid is LeetCode problem 921, Minimum Add to Make Parentheses Valid.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
@@ -21,6 +20,8 @@ package minimumaddtomakeparenthesesvalid
 //
 // - 1 <= s.length <= 1000
 // - s[i] is either '(' or ')'.
+package minimumaddtomakeparenthesesvalid
+
 func minAddToMakeValid(s string) int {
 	// Approach:
 	numOpened := 0

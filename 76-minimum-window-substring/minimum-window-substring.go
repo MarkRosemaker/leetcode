@@ -1,10 +1,5 @@
-// Package minimumwindowsubstring solves Minimum Window Substring.
-package minimumwindowsubstring
-
-import "math"
-
-const dictLen = 'z' - 'A' + 1
-
+// Package minimumwindowsubstring is LeetCode problem 76, Minimum Window Substring.
+//
 // Return the minimum window substring of s that contains all characters of t.
 //
 // https://leetcode.com/problems/minimum-window-substring/
@@ -21,6 +16,12 @@ const dictLen = 'z' - 'A' + 1
 // - s and t consist of uppercase and lowercase English letters.
 //
 // Follow up: Could you find an algorithm that runs in O(m + n) time?
+package minimumwindowsubstring
+
+import "math"
+
+const dictLen = 'z' - 'A' + 1
+
 func minWindow(s, t string) string {
 	// Approach: Use a sliding window to track the needed characters and adjust the window to find the minimum substring.
 	// create a dictionary of all letters we need
