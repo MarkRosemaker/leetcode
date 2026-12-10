@@ -1,11 +1,5 @@
-// Package nextpermutation solves Next Permutation.
-package nextpermutation
-
-import (
-	"math"
-	"slices"
-)
-
+// Package nextpermutation is LeetCode problem 31, Next Permutation.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/next-permutation/
@@ -29,7 +23,14 @@ import (
 // Constraints:
 //
 // - 1 <= nums.length <= 100
-// - 0 <= nums[i] <= 100.
+// - 0 <= nums[i] <= 100
+package nextpermutation
+
+import (
+	"math"
+	"slices"
+)
+
 func nextPermutation(nums []int) {
 	// Approach:
 	// Traverse from the end to find the first pair where nums[i-1] < nums[i]

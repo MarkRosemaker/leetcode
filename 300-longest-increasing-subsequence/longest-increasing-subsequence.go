@@ -1,6 +1,5 @@
-// Package longestincreasingsubsequence solves Longest Increasing Subsequence.
-package longestincreasingsubsequence
-
+// Package longestincreasingsubsequence is LeetCode problem 300, Longest Increasing Subsequence.
+//
 // Find the length of the longest strictly increasing subsequence.
 //
 // https://leetcode.com/problems/longest-increasing-subsequence/
@@ -13,6 +12,8 @@ package longestincreasingsubsequence
 // - -10^4 <= nums[i] <= 10^4
 //
 // Follow up: Can you come up with an algorithm that runs in O(n log(n)) time complexity?
+package longestincreasingsubsequence
+
 func lengthOfLIS(nums []int) int {
 	// Approach: Use binary search to determine the position to replace or extend the subsequence.
 	var sub []int

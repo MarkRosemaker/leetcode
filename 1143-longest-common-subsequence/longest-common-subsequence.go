@@ -1,6 +1,5 @@
-// Package longestcommonsubsequence solves Longest Common Subsequence.
-package longestcommonsubsequence
-
+// Package longestcommonsubsequence is LeetCode problem 1143, Longest Common Subsequence.
+//
 // Return the length of the longest common subsequence of two strings.
 //
 // https://leetcode.com/problems/longest-common-subsequence/
@@ -17,6 +16,8 @@ package longestcommonsubsequence
 //
 // - 1 <= text1.length, text2.length <= 1000
 // - text1 and text2 consist of only lowercase English characters.
+package longestcommonsubsequence
+
 func longestCommonSubsequence(text1, text2 string) int {
 	// Approach: Use dynamic programming with two arrays to store the lengths of longest common subsequences.
 	// make sure text1 is shorter

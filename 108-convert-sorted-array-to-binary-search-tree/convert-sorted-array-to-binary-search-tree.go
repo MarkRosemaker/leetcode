@@ -1,11 +1,5 @@
-// Package convertsortedarraytobinarysearchtree solves Convert Sorted Array to Binary Search Tree.
-package convertsortedarraytobinarysearchtree
-
-import "github.com/MarkRosemaker/leetcode-ds/binarytree"
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package convertsortedarraytobinarysearchtree is LeetCode problem 108, Convert Sorted Array to Binary Search Tree.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
@@ -17,6 +11,13 @@ type TreeNode = binarytree.Node[int]
 // - 1 <= nums.length <= 10^4
 // - -10^4 <= nums[i] <= 10^4
 // - nums is sorted in a strictly increasing order.
+package convertsortedarraytobinarysearchtree
+
+import "github.com/MarkRosemaker/leetcode-ds/binarytree"
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func sortedArrayToBST(nums []int) *TreeNode {
 	// Approach:
 	if len(nums) == 0 {

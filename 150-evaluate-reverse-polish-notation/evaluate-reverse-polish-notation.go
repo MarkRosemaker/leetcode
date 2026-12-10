@@ -1,10 +1,5 @@
-// Package evaluatereversepolishnotation solves Evaluate Reverse Polish Notation.
-package evaluatereversepolishnotation
-
-import (
-	"strconv"
-)
-
+// Package evaluatereversepolishnotation is LeetCode problem 150, Evaluate Reverse Polish Notation.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/evaluate-reverse-polish-notation/
@@ -26,6 +21,12 @@ import (
 //
 // - 1 <= tokens.length <= 10^4
 // - tokens[i] is either an operator: "+", "-", "*", or "/", or an integer in the range [-200, 200].
+package evaluatereversepolishnotation
+
+import (
+	"strconv"
+)
+
 func evalRPN(tokens []string) int {
 	// Approach:
 	args := []int{}

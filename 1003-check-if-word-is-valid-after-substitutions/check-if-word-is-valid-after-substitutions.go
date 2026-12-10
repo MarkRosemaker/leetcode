@@ -1,6 +1,5 @@
-// Package checkifwordisvalidaftersubstitutions solves Check If Word Is Valid After Substitutions.
-package checkifwordisvalidaftersubstitutions
-
+// Package checkifwordisvalidaftersubstitutions is LeetCode problem 1003, Check If Word Is Valid After Substitutions.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/
@@ -16,7 +15,9 @@ package checkifwordisvalidaftersubstitutions
 // Constraints:
 //
 // - 1 <= s.length <= 2 * 10^4
-// - s consists of letters 'a', 'b', and 'c'.
+// - s consists of letters 'a', 'b', and 'c'
+package checkifwordisvalidaftersubstitutions
+
 func isValid(s string) bool {
 	// Approach:
 	var parsed []byte

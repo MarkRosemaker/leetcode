@@ -1,10 +1,5 @@
-// Package shiftingletters solves Shifting Letters.
-package shiftingletters
-
-import "slices"
-
-const numLetters = 'z' - 'a' + 1
-
+// Package shiftingletters is LeetCode problem 848, Shifting Letters.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/shifting-letters/
@@ -24,7 +19,13 @@ const numLetters = 'z' - 'a' + 1
 // - 1 <= s.length <= 10^5
 // - s consists of lowercase English letters.
 // - shifts.length == s.length
-// - 0 <= shifts[i] <= 10^9.
+// - 0 <= shifts[i] <= 10^9
+package shiftingletters
+
+import "slices"
+
+const numLetters = 'z' - 'a' + 1
+
 func shiftingLetters(s string, shifts []int) string {
 	// Approach:
 	res := []byte(s)

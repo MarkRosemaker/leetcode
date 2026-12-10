@@ -1,4 +1,16 @@
-// Package numberofdaysbetweentwodates solves Number of Days Between Two Dates.
+// Package numberofdaysbetweentwodates is LeetCode problem 1360, Number of Days Between Two Dates.
+//
+// TODO: summarize the problem in one line.
+//
+// https://leetcode.com/problems/number-of-days-between-two-dates/
+//
+// Write a program to count the number of days between two dates.
+//
+// The two dates are given as strings, their format is YYYY-MM-DD as shown in the examples.
+//
+// Constraints:
+//
+// - The given dates are valid dates between the years 1971 and 2100.
 package numberofdaysbetweentwodates
 
 const numDaysInYear = 365
@@ -34,17 +46,6 @@ var daysInMonth = [...]int{
 	December:  31,
 }
 
-// TODO: summarize the problem in one line.
-//
-// https://leetcode.com/problems/number-of-days-between-two-dates/
-//
-// Write a program to count the number of days between two dates.
-//
-// The two dates are given as strings, their format is YYYY-MM-DD as shown in the examples.
-//
-// Constraints:
-//
-// - The given dates are valid dates between the years 1971 and 2100.
 func daysBetweenDates(date1, date2 string) int {
 	// Approach:
 	y1, m1, d1 := parseDate(date1)

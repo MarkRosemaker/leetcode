@@ -1,13 +1,5 @@
-// Package binarytreelevelordertraversal solves Binary Tree Level Order Traversal.
-package binarytreelevelordertraversal
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package binarytreelevelordertraversal is LeetCode problem 102, Binary Tree Level Order Traversal.
+//
 // Return the level order traversal of a binary tree's nodes' values (from left to right, level by level).
 //
 // https://leetcode.com/problems/binary-tree-level-order-traversal/
@@ -17,7 +9,16 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [0, 2000].
-// - -1000 <= Node.val <= 1000.
+// - -1000 <= Node.val <= 1000
+package binarytreelevelordertraversal
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func levelOrder(root *TreeNode) [][]int {
 	// Approach: Use a breadth-first search (BFS) approach with a queue to traverse the tree level by level.
 	return dp(root, nil, 0)

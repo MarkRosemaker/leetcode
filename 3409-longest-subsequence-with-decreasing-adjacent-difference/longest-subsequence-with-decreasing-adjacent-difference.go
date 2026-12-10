@@ -1,8 +1,5 @@
-// Package longestsubsequencewithdecreasingadjacentdifference solves Longest Subsequence With Decreasing Adjacent Difference.
-package longestsubsequencewithdecreasingadjacentdifference
-
-const maxNum = 300 // equal to maximum possible difference +1
-
+// Package longestsubsequencewithdecreasingadjacentdifference is LeetCode problem 3409, Longest Subsequence With Decreasing Adjacent Difference.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference/
@@ -16,7 +13,11 @@ const maxNum = 300 // equal to maximum possible difference +1
 // Constraints:
 //
 // - 2 <= nums.length <= 10^4
-// - 1 <= nums[i] <= 300.
+// - 1 <= nums[i] <= 300
+package longestsubsequencewithdecreasingadjacentdifference
+
+const maxNum = 300 // equal to maximum possible difference +1
+
 func longestSubsequence(nums []int) int {
 	// Approach:
 	// 2D DP array dp[num][diff]:

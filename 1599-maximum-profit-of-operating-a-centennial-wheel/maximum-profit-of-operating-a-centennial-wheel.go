@@ -1,8 +1,5 @@
-// Package maximumprofitofoperatingacentennialwheel solves Maximum Profit of Operating a Centennial Wheel.
-package maximumprofitofoperatingacentennialwheel
-
-const customersPerGondola = 4
-
+// Package maximumprofitofoperatingacentennialwheel is LeetCode problem 1599, Maximum Profit of Operating a Centennial Wheel.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximum-profit-of-operating-a-centennial-wheel/
@@ -20,7 +17,11 @@ const customersPerGondola = 4
 // - n == customers.length
 // - 1 <= n <= 10^5
 // - 0 <= customers[i] <= 50
-// - 1 <= boardingCost, runningCost <= 100.
+// - 1 <= boardingCost, runningCost <= 100
+package maximumprofitofoperatingacentennialwheel
+
+const customersPerGondola = 4
+
 func minOperationsMaxProfit(customers []int, boardingCost, runningCost int) int {
 	// Approach:
 	// Keep track of the maximum profit and the minimum number of rotations needed to achieve that profit.

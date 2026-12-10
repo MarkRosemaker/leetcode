@@ -1,7 +1,7 @@
 My solutions to LeetCode problems, in Go. Each problem has a folder,
 `<number>-<slug>`, with the solution and a table test of its examples. The
-solution's doc comment holds my one-line summary, the problem's link and
-LeetCode's full problem text; an `// Approach:` comment next to the code says
+package comment holds my one-line summary, the problem's link and LeetCode's
+full problem text; an `// Approach:` comment next to the code says
 how it is solved. `go test ./...` runs every test.
 
 The folders are scaffolded with `leet`, from

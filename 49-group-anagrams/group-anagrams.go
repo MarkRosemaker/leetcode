@@ -1,11 +1,5 @@
-// Package groupanagrams solves Group Anagrams.
-package groupanagrams
-
-const keyLength = 'z' - 'a' + 1 // runes are between 'a' and 'z'
-
-// Key counts a word's letters, so that anagrams share it.
-type Key [keyLength]byte
-
+// Package groupanagrams is LeetCode problem 49, Group Anagrams.
+//
 // Group anagrams together from an array of strings.
 //
 // https://leetcode.com/problems/group-anagrams/
@@ -17,6 +11,13 @@ type Key [keyLength]byte
 // - 1 <= strs.length <= 10^4
 // - 0 <= strs[i].length <= 100
 // - strs[i] consists of lowercase English letters.
+package groupanagrams
+
+const keyLength = 'z' - 'a' + 1 // runes are between 'a' and 'z'
+
+// Key counts a word's letters, so that anagrams share it.
+type Key [keyLength]byte
+
 func groupAnagrams(strs []string) [][]string {
 	// Approach: Use a character count as a key to group anagrams.
 	idxInGroups := make(map[Key]int, len(strs))

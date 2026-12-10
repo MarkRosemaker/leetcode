@@ -1,8 +1,5 @@
-// Package reversebits solves Reverse Bits.
-package reversebits
-
-const bits = 32
-
+// Package reversebits is LeetCode problem 190, Reverse Bits.
+//
 // Reverse bits of a given 32 bits unsigned integer.
 //
 // https://leetcode.com/problems/reverse-bits/
@@ -15,6 +12,10 @@ const bits = 32
 // - n is even.
 //
 // Follow up: If this function is called many times, how would you optimize it?
+package reversebits
+
+const bits = 32
+
 func reverseBits(num uint32) (res uint32) {
 	// Approach: Use bitwise operations to reverse the bits by shifting and setting bits.
 	for range bits {

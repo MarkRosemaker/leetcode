@@ -1,6 +1,5 @@
-// Package binarysearch solves Binary Search.
-package binarysearch
-
+// Package binarysearch is LeetCode problem 704, Binary Search.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/binary-search/
@@ -15,6 +14,8 @@ package binarysearch
 // - -10^4 < nums[i], target < 10^4
 // - All the integers in nums are unique.
 // - nums is sorted in ascending order.
+package binarysearch
+
 func search(nums []int, target int) int {
 	// Approach:
 	l, r := 0, len(nums)-1

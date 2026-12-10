@@ -1,6 +1,5 @@
-// Package wordsearchii solves Word Search II.
-package wordsearchii
-
+// Package wordsearchii is LeetCode problem 212, Word Search II.
+//
 // Return all words from the list that can be constructed from letters of sequentially adjacent cells on the board.
 //
 // https://leetcode.com/problems/word-search-ii/
@@ -19,6 +18,8 @@ package wordsearchii
 // - 1 <= words[i].length <= 10
 // - words[i] consists of lowercase English letters.
 // - All the strings of words are unique.
+package wordsearchii
+
 func findWords(board [][]byte, words []string) []string {
 	// Approach: Use a trie to store words and backtracking to search for valid words on the board.
 	tr := newTrie()

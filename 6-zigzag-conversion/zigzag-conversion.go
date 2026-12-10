@@ -1,6 +1,5 @@
-// Package zigzagconversion solves Zigzag Conversion.
-package zigzagconversion
-
+// Package zigzagconversion is LeetCode problem 6, Zigzag Conversion.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/zigzag-conversion/
@@ -21,7 +20,9 @@ package zigzagconversion
 //
 // - 1 <= s.length <= 1000
 // - s consists of English letters (lower-case and upper-case), ',' and '.'.
-// - 1 <= numRows <= 1000.
+// - 1 <= numRows <= 1000
+package zigzagconversion
+
 func convert(s string, numRows int) string {
 	// Approach:
 	if numRows == 1 {

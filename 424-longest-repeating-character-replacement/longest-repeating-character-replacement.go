@@ -1,6 +1,5 @@
-// Package longestrepeatingcharacterreplacement solves Longest Repeating Character Replacement.
-package longestrepeatingcharacterreplacement
-
+// Package longestrepeatingcharacterreplacement is LeetCode problem 424, Longest Repeating Character Replacement.
+//
 // Return the length of the longest substring containing the same letter after performing at most k character replacements.
 //
 // https://leetcode.com/problems/longest-repeating-character-replacement/
@@ -13,7 +12,9 @@ package longestrepeatingcharacterreplacement
 //
 // - 1 <= s.length <= 10^5
 // - s consists of only uppercase English letters.
-// - 0 <= k <= s.length.
+// - 0 <= k <= s.length
+package longestrepeatingcharacterreplacement
+
 func characterReplacement(s string, k int) int {
 	// Approach: Use a sliding window to maintain the longest substring with the same letter after performing at most k replacements.
 	// count the occurance of each uppercase letter

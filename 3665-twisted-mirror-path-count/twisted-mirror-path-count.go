@@ -1,14 +1,5 @@
-// Package twistedmirrorpathcount solves Twisted Mirror Path Count.
-package twistedmirrorpathcount
-
-const (
-	divisor       = 1_000_000_007
-	numDirections = 2
-)
-
-// Position is a cell, as its row and column.
-type Position [numDirections]int
-
+// Package twistedmirrorpathcount is LeetCode problem 3665, Twisted Mirror Path Count.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/twisted-mirror-path-count/
@@ -37,7 +28,17 @@ type Position [numDirections]int
 // - n == grid[i].length
 // - 2 <= m, n <= 500
 // - grid[i][j] is either 0 or 1.
-// - grid[0][0] == grid[m - 1][n - 1] == 0.
+// - grid[0][0] == grid[m - 1][n - 1] == 0
+package twistedmirrorpathcount
+
+const (
+	divisor       = 1_000_000_007
+	numDirections = 2
+)
+
+// Position is a cell, as its row and column.
+type Position [numDirections]int
+
 func uniquePaths(grid [][]int) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

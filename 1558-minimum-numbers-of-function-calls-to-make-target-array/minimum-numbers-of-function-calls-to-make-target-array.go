@@ -1,8 +1,5 @@
-// Package minimumnumbersoffunctioncallstomaketargetarray solves Minimum Numbers of Function Calls to Make Target Array.
-package minimumnumbersoffunctioncallstomaketargetarray
-
-import "math/bits"
-
+// Package minimumnumbersoffunctioncallstomaketargetarray is LeetCode problem 1558, Minimum Numbers of Function Calls to Make Target Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-numbers-of-function-calls-to-make-target-array/
@@ -20,7 +17,11 @@ import "math/bits"
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - 0 <= nums[i] <= 10^9.
+// - 0 <= nums[i] <= 10^9
+package minimumnumbersoffunctioncallstomaketargetarray
+
+import "math/bits"
+
 func minOperations(nums []int) int {
 	// Approach:
 	numOpsIncrement, numOpsDoubling := 0, 0

@@ -1,17 +1,5 @@
-// Package maximizesubarraysumafterremovingalloccurrencesofoneelement solves Maximize Subarray Sum After Removing All Occurrences of One Element.
-package maximizesubarraysumafterremovingalloccurrencesofoneelement
-
-import (
-	"math"
-	"slices"
-)
-
-const (
-	maxLength               = 1e5
-	minVal                  = -1e6
-	lowestPossibleSum int64 = minVal * maxLength
-)
-
+// Package maximizesubarraysumafterremovingalloccurrencesofoneelement is LeetCode problem 3410, Maximize Subarray Sum After Removing All Occurrences of One Element.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element/
@@ -28,7 +16,20 @@ const (
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - -10^6 <= nums[i] <= 10^6.
+// - -10^6 <= nums[i] <= 10^6
+package maximizesubarraysumafterremovingalloccurrencesofoneelement
+
+import (
+	"math"
+	"slices"
+)
+
+const (
+	maxLength               = 1e5
+	minVal                  = -1e6
+	lowestPossibleSum int64 = minVal * maxLength
+)
+
 func maxSubarraySum(nums []int) int64 {
 	// Approach:
 	var (

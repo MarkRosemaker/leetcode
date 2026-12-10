@@ -1,6 +1,5 @@
-// Package wherewilltheballfall solves Where Will the Ball Fall.
-package wherewilltheballfall
-
+// Package wherewilltheballfall is LeetCode problem 1706, Where Will the Ball Fall.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/where-will-the-ball-fall/
@@ -22,6 +21,8 @@ package wherewilltheballfall
 // - n == grid[i].length
 // - 1 <= m, n <= 100
 // - grid[i][j] is 1 or -1.
+package wherewilltheballfall
+
 func findBall(grid [][]int) []int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

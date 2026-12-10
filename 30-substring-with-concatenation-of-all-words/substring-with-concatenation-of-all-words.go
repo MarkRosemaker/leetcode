@@ -1,6 +1,5 @@
-// Package substringwithconcatenationofallwords solves Substring with Concatenation of All Words.
-package substringwithconcatenationofallwords
-
+// Package substringwithconcatenationofallwords is LeetCode problem 30, Substring with Concatenation of All Words.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/substring-with-concatenation-of-all-words/
@@ -19,6 +18,8 @@ package substringwithconcatenationofallwords
 // - 1 <= words.length <= 5000
 // - 1 <= words[i].length <= 30
 // - s and words[i] consist of lowercase English letters.
+package substringwithconcatenationofallwords
+
 func findSubstring(s string, words []string) []int {
 	// Approach:
 	lenWord := len(words[0])

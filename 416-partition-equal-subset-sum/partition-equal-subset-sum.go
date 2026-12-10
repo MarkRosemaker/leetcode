@@ -1,6 +1,5 @@
-// Package partitionequalsubsetsum solves Partition Equal Subset Sum.
-package partitionequalsubsetsum
-
+// Package partitionequalsubsetsum is LeetCode problem 416, Partition Equal Subset Sum.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/partition-equal-subset-sum/
@@ -10,7 +9,9 @@ package partitionequalsubsetsum
 // Constraints:
 //
 // - 1 <= nums.length <= 200
-// - 1 <= nums[i] <= 100.
+// - 1 <= nums[i] <= 100
+package partitionequalsubsetsum
+
 func canPartition(nums []int) bool {
 	// Approach:
 	// calculate the sum of all numbers

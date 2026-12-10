@@ -1,6 +1,5 @@
-// Package besttimetobuyandsellstock solves Best Time to Buy and Sell Stock.
-package besttimetobuyandsellstock
-
+// Package besttimetobuyandsellstock is LeetCode problem 121, Best Time to Buy and Sell Stock.
+//
 // Return the maximum profit by choosing a single day to buy and a different day to sell stock.
 //
 // https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
@@ -14,7 +13,9 @@ package besttimetobuyandsellstock
 // Constraints:
 //
 // - 1 <= prices.length <= 10^5
-// - 0 <= prices[i] <= 10^4.
+// - 0 <= prices[i] <= 10^4
+package besttimetobuyandsellstock
+
 func maxProfit(prices []int) int {
 	// Approach: Track the minimum price to buy and calculate the profit for each day, update max profit.
 	res := 0

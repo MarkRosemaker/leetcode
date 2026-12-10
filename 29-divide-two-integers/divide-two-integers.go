@@ -1,8 +1,5 @@
-// Package dividetwointegers solves Divide Two Integers.
-package dividetwointegers
-
-import "math"
-
+// Package dividetwointegers is LeetCode problem 29, Divide Two Integers.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/divide-two-integers/
@@ -18,7 +15,11 @@ import "math"
 // Constraints:
 //
 // - -2^31 <= dividend, divisor <= 2^31 - 1
-// - divisor != 0.
+// - divisor != 0
+package dividetwointegers
+
+import "math"
+
 func divide(dividend, divisor int) int {
 	// Approach:
 	// Handle the specific overflow edge case for the result.

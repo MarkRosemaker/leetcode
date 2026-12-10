@@ -1,6 +1,5 @@
-// Package jumpgameii solves Jump Game II.
-package jumpgameii
-
+// Package jumpgameii is LeetCode problem 45, Jump Game II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/jump-game-ii/
@@ -19,6 +18,8 @@ package jumpgameii
 // - 1 <= nums.length <= 10^4
 // - 0 <= nums[i] <= 1000
 // - It's guaranteed that you can reach nums[n - 1].
+package jumpgameii
+
 func jump(nums []int) int {
 	// Approach:
 	jumps := 0

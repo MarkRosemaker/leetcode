@@ -1,6 +1,5 @@
-// Package validpalindrome solves Valid Palindrome.
-package validpalindrome
-
+// Package validpalindrome is LeetCode problem 125, Valid Palindrome.
+//
 // Return true if a given string is a palindrome, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters.
 //
 // https://leetcode.com/problems/valid-palindrome/
@@ -13,6 +12,8 @@ package validpalindrome
 //
 // - 1 <= s.length <= 2 * 10^5
 // - s consists only of printable ASCII characters.
+package validpalindrome
+
 func isPalindrome(s string) bool {
 	// Approach: Use two pointers to compare characters from the start and end, skipping non-alphanumeric characters.
 	for i, j := 0, len(s)-1; i < j; {

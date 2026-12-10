@@ -1,10 +1,5 @@
-// Package minimumremovalstobalancearray solves Minimum Removals to Balance Array.
-package minimumremovalstobalancearray
-
-import (
-	"slices"
-)
-
+// Package minimumremovalstobalancearray is LeetCode problem 3634, Minimum Removals to Balance Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-removals-to-balance-array/
@@ -23,7 +18,13 @@ import (
 //
 // - 1 <= nums.length <= 10^5
 // - 1 <= nums[i] <= 10^9
-// - 1 <= k <= 10^5.
+// - 1 <= k <= 10^5
+package minimumremovalstobalancearray
+
+import (
+	"slices"
+)
+
 func minRemoval(nums []int, k int) int {
 	// Approach:
 	slices.Sort(nums) // Sort the array to make windowing easier

@@ -1,6 +1,5 @@
-// Package basiccalculator solves Basic Calculator.
-package basiccalculator
-
+// Package basiccalculator is LeetCode problem 224, Basic Calculator.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/basic-calculator/
@@ -18,6 +17,8 @@ package basiccalculator
 // - '-' could be used as a unary operation (i.e., "-1" and "-(2 + 3)" is valid).
 // - There will be no two consecutive operators in the input.
 // - Every number and running calculation will fit in a signed 32-bit integer.
+package basiccalculator
+
 func calculate(s string) int {
 	// Approach:
 	// The result and the current number being parsed

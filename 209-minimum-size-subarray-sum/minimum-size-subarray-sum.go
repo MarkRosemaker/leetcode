@@ -1,8 +1,5 @@
-// Package minimumsizesubarraysum solves Minimum Size Subarray Sum.
-package minimumsizesubarraysum
-
-import "math"
-
+// Package minimumsizesubarraysum is LeetCode problem 209, Minimum Size Subarray Sum.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-size-subarray-sum/
@@ -16,6 +13,10 @@ import "math"
 // - 1 <= nums[i] <= 10^4
 //
 // Follow up: If you have figured out the O(n) solution, try coding another solution of which the time complexity is O(n log(n)).
+package minimumsizesubarraysum
+
+import "math"
+
 func minSubArrayLen(target int, nums []int) int {
 	// Approach:
 	minLen := math.MaxInt

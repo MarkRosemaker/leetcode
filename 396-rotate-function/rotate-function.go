@@ -1,6 +1,5 @@
-// Package rotatefunction solves Rotate Function.
-package rotatefunction
-
+// Package rotatefunction is LeetCode problem 396, Rotate Function.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/rotate-function/
@@ -19,7 +18,9 @@ package rotatefunction
 //
 // - n == nums.length
 // - 1 <= n <= 10^5
-// - -100 <= nums[i] <= 100.
+// - -100 <= nums[i] <= 100
+package rotatefunction
+
 func maxRotateFunction(nums []int) int {
 	// Approach:
 	sum := 0

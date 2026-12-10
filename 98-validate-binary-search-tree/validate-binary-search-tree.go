@@ -1,15 +1,5 @@
-// Package validatebinarysearchtree solves Validate Binary Search Tree.
-package validatebinarysearchtree
-
-import (
-	"math"
-
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package validatebinarysearchtree is LeetCode problem 98, Validate Binary Search Tree.
+//
 // Determine if a binary tree is a valid binary search tree (BST).
 //
 // https://leetcode.com/problems/validate-binary-search-tree/
@@ -25,7 +15,18 @@ type TreeNode = binarytree.Node[int]
 // Constraints:
 //
 // - The number of nodes in the tree is in the range [1, 10^4].
-// - -2^31 <= Node.val <= 2^31 - 1.
+// - -2^31 <= Node.val <= 2^31 - 1
+package validatebinarysearchtree
+
+import (
+	"math"
+
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func isValidBST(root *TreeNode) bool {
 	// Approach: Use a helper function to validate the BST by checking node values within a range.
 	return valid(root, math.MinInt, math.MaxInt)

@@ -1,13 +1,5 @@
-// Package nonoverlappingintervals solves Non-overlapping Intervals.
-package nonoverlappingintervals
-
-import (
-	"math"
-	"slices"
-)
-
-const start, end = 0, 1
-
+// Package nonoverlappingintervals is LeetCode problem 435, Non-overlapping Intervals.
+//
 // Return the minimum number of intervals you need to remove to make the rest of the intervals non-overlapping.
 //
 // https://leetcode.com/problems/non-overlapping-intervals/
@@ -20,7 +12,16 @@ const start, end = 0, 1
 //
 // - 1 <= intervals.length <= 10^5
 // - intervals[i].length == 2
-// - -5 * 10^4 <= start_i < end_i <= 5 * 10^4.
+// - -5 * 10^4 <= start_i < end_i <= 5 * 10^4
+package nonoverlappingintervals
+
+import (
+	"math"
+	"slices"
+)
+
+const start, end = 0, 1
+
 func eraseOverlapIntervals(intervals [][]int) int {
 	// Approach: Sort intervals by end time and iterate to count overlapping intervals.
 	// sort the intervals by end increasing

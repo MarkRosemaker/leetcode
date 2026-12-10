@@ -1,10 +1,5 @@
-// Package simplifypath solves Simplify Path.
-package simplifypath
-
-import (
-	"strings"
-)
-
+// Package simplifypath is LeetCode problem 71, Simplify Path.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/simplify-path/
@@ -32,6 +27,12 @@ import (
 // - 1 <= path.length <= 3000
 // - path consists of English letters, digits, period '.', slash '/' or '_'.
 // - path is a valid absolute Unix path.
+package simplifypath
+
+import (
+	"strings"
+)
+
 func simplifyPath(path string) string {
 	// Approach:
 	dirs := []string{}

@@ -1,8 +1,5 @@
-// Package kthlargestelementinanarray solves Kth Largest Element in an Array.
-package kthlargestelementinanarray
-
-import "math"
-
+// Package kthlargestelementinanarray is LeetCode problem 215, Kth Largest Element in an Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/kth-largest-element-in-an-array/
@@ -16,7 +13,11 @@ import "math"
 // Constraints:
 //
 // - 1 <= k <= nums.length <= 10^5
-// - -10^4 <= nums[i] <= 10^4.
+// - -10^4 <= nums[i] <= 10^4
+package kthlargestelementinanarray
+
+import "math"
+
 func findKthLargest(nums []int, k int) int {
 	// Approach:
 	//  O(n) with n == nums.length; 16ms, 12.86MB

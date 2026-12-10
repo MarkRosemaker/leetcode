@@ -1,11 +1,5 @@
-// Package stringtointegeratoi solves String to Integer (atoi).
-package stringtointegeratoi
-
-import (
-	"math"
-	"strings"
-)
-
+// Package stringtointegeratoi is LeetCode problem 8, String to Integer (atoi).
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/string-to-integer-atoi/
@@ -27,6 +21,13 @@ import (
 //
 // - 0 <= s.length <= 200
 // - s consists of English letters (lower-case and upper-case), digits (0 - 9), ' ', '+', '-', and '.'.
+package stringtointegeratoi
+
+import (
+	"math"
+	"strings"
+)
+
 func myAtoi(s string) int {
 	// Approach:
 	// Whitespace: Ignore any leading whitespace (" ").

@@ -1,8 +1,5 @@
-// Package heightchecker solves Height Checker.
-package heightchecker
-
-const maxHeight = 100
-
+// Package heightchecker is LeetCode problem 1051, Height Checker.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/height-checker/
@@ -16,7 +13,11 @@ const maxHeight = 100
 // Constraints:
 //
 // - 1 <= heights.length <= 100
-// - 1 <= heights[i] <= 100.
+// - 1 <= heights[i] <= 100
+package heightchecker
+
+const maxHeight = 100
+
 func heightChecker(heights []int) int {
 	// Approach:
 	// Count the heights of all the students

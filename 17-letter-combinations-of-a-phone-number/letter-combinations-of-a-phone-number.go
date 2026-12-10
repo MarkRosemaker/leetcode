@@ -1,18 +1,5 @@
-// Package lettercombinationsofaphonenumber solves Letter Combinations of a Phone Number.
-package lettercombinationsofaphonenumber
-
-// the letters for each number.
-var letters = map[byte][]byte{
-	'2': {'a', 'b', 'c'},
-	'3': {'d', 'e', 'f'},
-	'4': {'g', 'h', 'i'},
-	'5': {'j', 'k', 'l'},
-	'6': {'m', 'n', 'o'},
-	'7': {'p', 'q', 'r', 's'},
-	'8': {'t', 'u', 'v'},
-	'9': {'w', 'x', 'y', 'z'},
-}
-
+// Package lettercombinationsofaphonenumber is LeetCode problem 17, Letter Combinations of a Phone Number.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/letter-combinations-of-a-phone-number/
@@ -27,6 +14,20 @@ var letters = map[byte][]byte{
 //
 // - 1 <= digits.length <= 4
 // - digits[i] is a digit in the range ['2', '9'].
+package lettercombinationsofaphonenumber
+
+// the letters for each number.
+var letters = map[byte][]byte{
+	'2': {'a', 'b', 'c'},
+	'3': {'d', 'e', 'f'},
+	'4': {'g', 'h', 'i'},
+	'5': {'j', 'k', 'l'},
+	'6': {'m', 'n', 'o'},
+	'7': {'p', 'q', 'r', 's'},
+	'8': {'t', 'u', 'v'},
+	'9': {'w', 'x', 'y', 'z'},
+}
+
 func letterCombinations(digits string) []string {
 	// Approach:
 	// special case

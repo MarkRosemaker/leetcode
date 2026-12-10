@@ -1,13 +1,5 @@
-// Package pathcrossing solves Path Crossing.
-package pathcrossing
-
-// Point is a point on the path, as x and y.
-type Point [2]int
-
-var visitedMark = struct{}{}
-
-const xIdx, yIdx = 0, 1
-
+// Package pathcrossing is LeetCode problem 1496, Path Crossing.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/path-crossing/
@@ -20,6 +12,15 @@ const xIdx, yIdx = 0, 1
 //
 // - 1 <= path.length <= 10^4
 // - path[i] is either 'N', 'S', 'E', or 'W'.
+package pathcrossing
+
+// Point is a point on the path, as x and y.
+type Point [2]int
+
+var visitedMark = struct{}{}
+
+const xIdx, yIdx = 0, 1
+
 func isPathCrossing(path string) bool {
 	// Approach:
 	origin := Point{0, 0}

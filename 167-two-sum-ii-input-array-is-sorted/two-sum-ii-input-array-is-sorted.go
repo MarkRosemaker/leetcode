@@ -1,6 +1,5 @@
-// Package twosumiiinputarrayissorted solves Two Sum II - Input Array Is Sorted.
-package twosumiiinputarrayissorted
-
+// Package twosumiiinputarrayissorted is LeetCode problem 167, Two Sum II - Input Array Is Sorted.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
@@ -22,6 +21,8 @@ package twosumiiinputarrayissorted
 // - numbers is sorted in non-decreasing order.
 // - -1000 <= target <= 1000
 // - The tests are generated such that there is exactly one solution.
+package twosumiiinputarrayissorted
+
 func twoSum(numbers []int, target int) []int {
 	// Approach:
 	l, r := 0, len(numbers)-1

@@ -1,6 +1,5 @@
-// Package loudandrich solves Loud and Rich.
-package loudandrich
-
+// Package loudandrich is LeetCode problem 851, Loud and Rich.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/loud-and-rich/
@@ -22,6 +21,8 @@ package loudandrich
 // - a_i!= b_i
 // - All the pairs of richer are unique.
 // - The observations in richer are all logically consistent.
+package loudandrich
+
 func loudAndRich(richer [][]int, quiet []int) []int {
 	// Approach:
 	n := len(quiet)

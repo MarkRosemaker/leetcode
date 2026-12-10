@@ -1,6 +1,5 @@
-// Package spiralmatrix solves Spiral Matrix.
-package spiralmatrix
-
+// Package spiralmatrix is LeetCode problem 54, Spiral Matrix.
+//
 // Return all elements of the matrix in spiral order.
 //
 // https://leetcode.com/problems/spiral-matrix/
@@ -12,7 +11,9 @@ package spiralmatrix
 // - m == matrix.length
 // - n == matrix[i].length
 // - 1 <= m, n <= 10
-// - -100 <= matrix[i][j] <= 100.
+// - -100 <= matrix[i][j] <= 100
+package spiralmatrix
+
 func spiralOrder(matrix [][]int) []int {
 	// Approach: Traverse the matrix in spiral order by adjusting boundaries and copying elements.
 	m := len(matrix)

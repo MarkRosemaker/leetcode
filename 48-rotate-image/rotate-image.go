@@ -1,6 +1,5 @@
-// Package rotateimage solves Rotate Image.
-package rotateimage
-
+// Package rotateimage is LeetCode problem 48, Rotate Image.
+//
 // Rotate an n x n 2D matrix by 90 degrees clockwise in-place.
 //
 // https://leetcode.com/problems/rotate-image/
@@ -13,7 +12,9 @@ package rotateimage
 //
 // - n == matrix.length == matrix[i].length
 // - 1 <= n <= 20
-// - -1000 <= matrix[i][j] <= 1000.
+// - -1000 <= matrix[i][j] <= 1000
+package rotateimage
+
 func rotate(matrix [][]int) {
 	// Approach: Rotate layers of the matrix starting from the outermost layer.
 	n := len(matrix)

@@ -1,11 +1,6 @@
-// Package insertdeletegetrandomo1 solves Insert Delete GetRandom O(1).
-package insertdeletegetrandomo1
-
-import (
-	"math/rand"
-)
-
-// RandomizedSet TODO: summarize the problem in one line.
+// Package insertdeletegetrandomo1 is LeetCode problem 380, Insert Delete GetRandom O(1).
+//
+// TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/insert-delete-getrandom-o1/
 //
@@ -23,6 +18,13 @@ import (
 // - -2^31 <= val <= 2^31 - 1
 // - At most 2 * 10^5 calls will be made to insert, remove, and getRandom.
 // - There will be at least one element in the data structure when getRandom is called.
+package insertdeletegetrandomo1
+
+import (
+	"math/rand"
+)
+
+// RandomizedSet is the design the problem asks for.
 type RandomizedSet struct {
 	// Approach:
 	set  map[int]int

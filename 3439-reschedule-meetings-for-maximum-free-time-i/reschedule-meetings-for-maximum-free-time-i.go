@@ -1,6 +1,5 @@
-// Package reschedulemeetingsformaximumfreetimei solves Reschedule Meetings for Maximum Free Time I.
-package reschedulemeetingsformaximumfreetimei
-
+// Package reschedulemeetingsformaximumfreetimei is LeetCode problem 3439, Reschedule Meetings for Maximum Free Time I.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/
@@ -25,6 +24,8 @@ package reschedulemeetingsformaximumfreetimei
 // - 1 <= k <= n
 // - 0 <= startTime[i] < endTime[i] <= eventTime
 // - endTime[i] <= startTime[i + 1] where i lies in the range [0, n - 2].
+package reschedulemeetingsformaximumfreetimei
+
 func maxFreeTime(eventTime, k int, startTime, endTime []int) int {
 	// Approach:
 	n := len(startTime)

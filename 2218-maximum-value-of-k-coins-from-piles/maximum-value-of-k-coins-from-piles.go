@@ -1,6 +1,5 @@
-// Package maximumvalueofkcoinsfrompiles solves Maximum Value of K Coins From Piles.
-package maximumvalueofkcoinsfrompiles
-
+// Package maximumvalueofkcoinsfrompiles is LeetCode problem 2218, Maximum Value of K Coins From Piles.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximum-value-of-k-coins-from-piles/
@@ -16,7 +15,9 @@ package maximumvalueofkcoinsfrompiles
 // - n == piles.length
 // - 1 <= n <= 1000
 // - 1 <= piles[i][j] <= 10^5
-// - 1 <= k <= sum(piles[i].length) <= 2000.
+// - 1 <= k <= sum(piles[i].length) <= 2000
+package maximumvalueofkcoinsfrompiles
+
 func maxValueOfCoins(piles [][]int, k int) int {
 	// Approach:
 	// record the sums of taking a certain number of coins from each pile

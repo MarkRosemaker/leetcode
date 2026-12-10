@@ -1,20 +1,5 @@
-// Package encodeanddecodestrings solves Encode and Decode Strings.
-package encodeanddecodestrings
-
-import (
-	"strconv"
-	"strings"
-)
-
-const (
-	// separate the preamble from the concatenated strings.
-	sepPreamble = '|'
-	// separate the lengths from each other in the preamble.
-	sepLengths = ','
-	// the zero byte, if subtracted from '0' to '9' gives the digit.
-	zero = '0'
-)
-
+// Package encodeanddecodestrings is LeetCode problem 271, Encode and Decode Strings.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/encode-and-decode-strings/
@@ -56,6 +41,22 @@ const (
 // - strs[i] contains any possible characters out of 256 valid ASCII characters.
 //
 // Follow up: Could you write a generalized algorithm to work on any possible set of characters?
+package encodeanddecodestrings
+
+import (
+	"strconv"
+	"strings"
+)
+
+const (
+	// separate the preamble from the concatenated strings.
+	sepPreamble = '|'
+	// separate the lengths from each other in the preamble.
+	sepLengths = ','
+	// the zero byte, if subtracted from '0' to '9' gives the digit.
+	zero = '0'
+)
+
 func encode(strs []string) string {
 	// Approach:
 	if strs == nil {

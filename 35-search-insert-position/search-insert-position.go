@@ -1,6 +1,5 @@
-// Package searchinsertposition solves Search Insert Position.
-package searchinsertposition
-
+// Package searchinsertposition is LeetCode problem 35, Search Insert Position.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/search-insert-position/
@@ -14,7 +13,9 @@ package searchinsertposition
 // - 1 <= nums.length <= 10^4
 // - -10^4 <= nums[i] <= 10^4
 // - nums contains distinct values sorted in ascending order.
-// - -10^4 <= target <= 10^4.
+// - -10^4 <= target <= 10^4
+package searchinsertposition
+
 func searchInsert(nums []int, target int) int {
 	// Approach:
 	l, r := 0, len(nums)-1

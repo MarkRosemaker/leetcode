@@ -1,6 +1,5 @@
-// Package trafficsignalcolor solves Traffic Signal Color.
-package trafficsignalcolor
-
+// Package trafficsignalcolor is LeetCode problem 3894, Traffic Signal Color.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/traffic-signal-color/
@@ -17,7 +16,9 @@ package trafficsignalcolor
 //
 // Constraints:
 //
-// - 0 <= timer <= 1000.
+// - 0 <= timer <= 1000
+package trafficsignalcolor
+
 func trafficSignal(timer int) string {
 	// Approach:
 	switch timer {

@@ -1,8 +1,5 @@
-// Package numbersatmostngivendigitset solves Numbers At Most N Given Digit Set.
-package numbersatmostngivendigitset
-
-import "strconv"
-
+// Package numbersatmostngivendigitset is LeetCode problem 902, Numbers At Most N Given Digit Set.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/numbers-at-most-n-given-digit-set/
@@ -18,7 +15,11 @@ import "strconv"
 // - digits[i] is a digit from '1' to '9'.
 // - All the values in digits are unique.
 // - digits is sorted in non-decreasing order.
-// - 1 <= n <= 10^9.
+// - 1 <= n <= 10^9
+package numbersatmostngivendigitset
+
+import "strconv"
+
 func atMostNGivenDigitSet(digits []string, n int) int {
 	// Approach:
 	// Precompute the length of n and convert n to a digit slice

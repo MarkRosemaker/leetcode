@@ -1,6 +1,5 @@
-// Package rectanglearea solves Rectangle Area.
-package rectanglearea
-
+// Package rectanglearea is LeetCode problem 223, Rectangle Area.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/rectangle-area/
@@ -16,7 +15,9 @@ package rectanglearea
 // - -10^4 <= ax1 <= ax2 <= 10^4
 // - -10^4 <= ay1 <= ay2 <= 10^4
 // - -10^4 <= bx1 <= bx2 <= 10^4
-// - -10^4 <= by1 <= by2 <= 10^4.
+// - -10^4 <= by1 <= by2 <= 10^4
+package rectanglearea
+
 func computeArea(
 	ax1, ay1, ax2, ay2,
 	bx1, by1, bx2, by2 int,

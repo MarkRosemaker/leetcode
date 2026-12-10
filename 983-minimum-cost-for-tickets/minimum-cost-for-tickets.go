@@ -1,6 +1,5 @@
-// Package minimumcostfortickets solves Minimum Cost For Tickets.
-package minimumcostfortickets
-
+// Package minimumcostfortickets is LeetCode problem 983, Minimum Cost For Tickets.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-cost-for-tickets/
@@ -25,7 +24,9 @@ package minimumcostfortickets
 // - 1 <= days[i] <= 365
 // - days is in strictly increasing order.
 // - costs.length == 3
-// - 1 <= costs[i] <= 1000.
+// - 1 <= costs[i] <= 1000
+package minimumcostfortickets
+
 func mincostTickets(days, costs []int) int {
 	// Approach:
 	// calculate the cumulative cost on each day until the last travel day

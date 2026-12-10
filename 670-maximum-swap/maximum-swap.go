@@ -1,10 +1,5 @@
-// Package maximumswap solves Maximum Swap.
-package maximumswap
-
-import (
-	"math"
-)
-
+// Package maximumswap is LeetCode problem 670, Maximum Swap.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/maximum-swap/
@@ -15,7 +10,13 @@ import (
 //
 // Constraints:
 //
-// - 0 <= num <= 10^8.
+// - 0 <= num <= 10^8
+package maximumswap
+
+import (
+	"math"
+)
+
 func maximumSwap(num int) int {
 	// Approach:
 	// Create an array to store the digits of the number

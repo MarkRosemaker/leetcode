@@ -1,8 +1,5 @@
-// Package findtheleastfrequentdigit solves Find The Least Frequent Digit.
-package findtheleastfrequentdigit
-
-const base = 10
-
+// Package findtheleastfrequentdigit is LeetCode problem 3663, Find The Least Frequent Digit.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/find-the-least-frequent-digit/
@@ -15,7 +12,11 @@ const base = 10
 //
 // Constraints:
 //
-// - 1 <= n <= 2^31 - 1.
+// - 1 <= n <= 2^31 - 1
+package findtheleastfrequentdigit
+
+const base = 10
+
 func getLeastFrequentDigit(n int) int {
 	// Approach:
 	freq := make([]int, base)

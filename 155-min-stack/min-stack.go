@@ -1,7 +1,6 @@
-// Package minstack solves Min Stack.
-package minstack
-
-// MinStack TODO: summarize the problem in one line.
+// Package minstack is LeetCode problem 155, Min Stack.
+//
+// TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/min-stack/
 //
@@ -22,6 +21,9 @@ package minstack
 // - -2^31 <= val <= 2^31 - 1
 // - Methods pop, top and getMin operations will always be called on non-empty stacks.
 // - At most 3 * 10^4 calls will be made to push, pop, top, and getMin.
+package minstack
+
+// MinStack is the design the problem asks for.
 type MinStack []Item
 
 // An Item holds the value of the item and the current minimum.

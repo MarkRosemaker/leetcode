@@ -1,11 +1,5 @@
-// Package linkedlistcycle solves Linked List Cycle.
-package linkedlistcycle
-
-import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
-
-// ListNode is a node of a singly linked list, as LeetCode defines it.
-type ListNode = linkedlist.Node[int]
-
+// Package linkedlistcycle is LeetCode problem 141, Linked List Cycle.
+//
 // Determine if a linked list has a cycle.
 //
 // https://leetcode.com/problems/linked-list-cycle/
@@ -23,6 +17,13 @@ type ListNode = linkedlist.Node[int]
 // - pos is -1 or a valid index in the linked-list.
 //
 // Follow up: Can you solve it using O(1) (i.e. constant) memory?
+package linkedlistcycle
+
+import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
+
+// ListNode is a node of a singly linked list, as LeetCode defines it.
+type ListNode = linkedlist.Node[int]
+
 func hasCycle(head *ListNode) bool {
 	// Approach: Use two pointers moving at different speeds to detect a cycle.
 	// use two pointers

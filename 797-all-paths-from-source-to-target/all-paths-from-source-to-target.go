@@ -1,8 +1,5 @@
-// Package allpathsfromsourcetotarget solves All Paths From Source to Target.
-package allpathsfromsourcetotarget
-
-import "slices"
-
+// Package allpathsfromsourcetotarget is LeetCode problem 797, All Paths From Source to Target.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/all-paths-from-source-to-target/
@@ -19,6 +16,10 @@ import "slices"
 // - graph[i][j] != i (i.e., there will be no self-loops).
 // - All the elements of graph[i] are unique.
 // - The input graph is guaranteed to be a DAG.
+package allpathsfromsourcetotarget
+
+import "slices"
+
 func allPathsSourceTarget(graph [][]int) [][]int {
 	// Approach:
 	res := [][]int{}

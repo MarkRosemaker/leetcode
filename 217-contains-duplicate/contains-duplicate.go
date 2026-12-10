@@ -1,6 +1,5 @@
-// Package containsduplicate solves Contains Duplicate.
-package containsduplicate
-
+// Package containsduplicate is LeetCode problem 217, Contains Duplicate.
+//
 // Return true if any value appears at least twice in the array, and false if every element is distinct.
 //
 // https://leetcode.com/problems/contains-duplicate/
@@ -10,7 +9,9 @@ package containsduplicate
 // Constraints:
 //
 // - 1 <= nums.length <= 10^5
-// - -10^9 <= nums[i] <= 10^9.
+// - -10^9 <= nums[i] <= 10^9
+package containsduplicate
+
 func containsDuplicate(nums []int) bool {
 	// Approach: Use a hash map to track unique elements and check for duplicates.
 	uniq := map[int]struct{}{}

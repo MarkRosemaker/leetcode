@@ -1,6 +1,5 @@
-// Package factorialtrailingzeroes solves Factorial Trailing Zeroes.
-package factorialtrailingzeroes
-
+// Package factorialtrailingzeroes is LeetCode problem 172, Factorial Trailing Zeroes.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/factorial-trailing-zeroes/
@@ -14,6 +13,8 @@ package factorialtrailingzeroes
 // - 0 <= n <= 10^4
 //
 // Follow up: Could you write a solution that works in logarithmic time complexity?
+package factorialtrailingzeroes
+
 func trailingZeroes(n int) int {
 	// Approach:
 	count := 0

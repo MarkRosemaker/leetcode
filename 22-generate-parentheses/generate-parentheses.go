@@ -1,6 +1,5 @@
-// Package generateparentheses solves Generate Parentheses.
-package generateparentheses
-
+// Package generateparentheses is LeetCode problem 22, Generate Parentheses.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/generate-parentheses/
@@ -9,7 +8,9 @@ package generateparentheses
 //
 // Constraints:
 //
-// - 1 <= n <= 8.
+// - 1 <= n <= 8
+package generateparentheses
+
 func generateParenthesis(n int) []string {
 	// Approach:
 	var (

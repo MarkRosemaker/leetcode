@@ -1,6 +1,5 @@
-// Package palindromicsubstrings solves Palindromic Substrings.
-package palindromicsubstrings
-
+// Package palindromicsubstrings is LeetCode problem 647, Palindromic Substrings.
+//
 // Return the number of palindromic substrings in a string.
 //
 // https://leetcode.com/problems/palindromic-substrings/
@@ -15,6 +14,8 @@ package palindromicsubstrings
 //
 // - 1 <= s.length <= 1000
 // - s consists of lowercase English letters.
+package palindromicsubstrings
+
 func countSubstrings(s string) int {
 	// Approach: Expand around each character and pair of characters as the center.
 	count := len(s) // all the characters themselves

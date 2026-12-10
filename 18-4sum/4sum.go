@@ -1,11 +1,5 @@
-// Package p4sum solves 4Sum.
-package p4sum
-
-import (
-	"math"
-	"slices"
-)
-
+// Package p4sum is LeetCode problem 18, 4Sum.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/4sum/
@@ -22,7 +16,14 @@ import (
 //
 // - 1 <= nums.length <= 200
 // - -10^9 <= nums[i] <= 10^9
-// - -10^9 <= target <= 10^9.
+// - -10^9 <= target <= 10^9
+package p4sum
+
+import (
+	"math"
+	"slices"
+)
+
 func fourSum(nums []int, target int) [][]int {
 	// Approach:
 	n := len(nums)

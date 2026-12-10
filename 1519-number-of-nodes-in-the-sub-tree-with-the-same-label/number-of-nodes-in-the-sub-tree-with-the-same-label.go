@@ -1,8 +1,5 @@
-// Package numberofnodesinthesubtreewiththesamelabel solves Number of Nodes in the Sub-Tree With the Same Label.
-package numberofnodesinthesubtreewiththesamelabel
-
-const numLetters = 'z' - 'a' + 1
-
+// Package numberofnodesinthesubtreewiththesamelabel is LeetCode problem 1519, Number of Nodes in the Sub-Tree With the Same Label.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/number-of-nodes-in-the-sub-tree-with-the-same-label/
@@ -24,6 +21,10 @@ const numLetters = 'z' - 'a' + 1
 // - a_i != b_i
 // - labels.length == n
 // - labels is consisting of only of lowercase English letters.
+package numberofnodesinthesubtreewiththesamelabel
+
+const numLetters = 'z' - 'a' + 1
+
 func countSubTrees(n int, edges [][]int, labels string) []int {
 	// Approach:
 	// Construct the graph,

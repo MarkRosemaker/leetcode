@@ -1,7 +1,6 @@
-// Package designastackwithincrementoperation solves Design a Stack With Increment Operation.
-package designastackwithincrementoperation
-
-// CustomStack TODO: summarize the problem in one line.
+// Package designastackwithincrementoperation is LeetCode problem 1381, Design a Stack With Increment Operation.
+//
+// TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/design-a-stack-with-increment-operation/
 //
@@ -19,6 +18,9 @@ package designastackwithincrementoperation
 // - 1 <= maxSize, x, k <= 1000
 // - 0 <= val <= 100
 // - At most 1000 calls will be made to each method of increment, push and pop each separately.
+package designastackwithincrementoperation
+
+// CustomStack is the design the problem asks for.
 type CustomStack struct {
 	// Approach:
 	stack   []int

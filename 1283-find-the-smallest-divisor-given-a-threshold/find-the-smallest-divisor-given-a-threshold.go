@@ -1,11 +1,5 @@
-// Package findthesmallestdivisorgivenathreshold solves Find the Smallest Divisor Given a Threshold.
-package findthesmallestdivisorgivenathreshold
-
-import (
-	"math"
-	"slices"
-)
-
+// Package findthesmallestdivisorgivenathreshold is LeetCode problem 1283, Find the Smallest Divisor Given a Threshold.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/
@@ -20,7 +14,14 @@ import (
 //
 // - 1 <= nums.length <= 5 * 10^4
 // - 1 <= nums[i] <= 10^6
-// - nums.length <= threshold <= 10^6.
+// - nums.length <= threshold <= 10^6
+package findthesmallestdivisorgivenathreshold
+
+import (
+	"math"
+	"slices"
+)
+
 func smallestDivisor(nums []int, threshold int) int {
 	// Approach:
 	isBelowThreshold := func(divisor int) bool {

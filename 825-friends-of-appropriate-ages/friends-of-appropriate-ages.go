@@ -1,8 +1,5 @@
-// Package friendsofappropriateages solves Friends Of Appropriate Ages.
-package friendsofappropriateages
-
-const maxAge = 120
-
+// Package friendsofappropriateages is LeetCode problem 825, Friends Of Appropriate Ages.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/friends-of-appropriate-ages/
@@ -25,7 +22,11 @@ const maxAge = 120
 //
 // - n == ages.length
 // - 1 <= n <= 2 * 10^4
-// - 1 <= ages[i] <= 120.
+// - 1 <= ages[i] <= 120
+package friendsofappropriateages
+
+const maxAge = 120
+
 func numFriendRequests(ages []int) int {
 	// Approach:
 	counts := [maxAge + 1]int{}

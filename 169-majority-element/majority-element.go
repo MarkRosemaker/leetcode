@@ -1,6 +1,5 @@
-// Package majorityelement solves Majority Element.
-package majorityelement
-
+// Package majorityelement is LeetCode problem 169, Majority Element.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/majority-element/
@@ -17,6 +16,8 @@ package majorityelement
 // - The input is generated such that a majority element will exist in the array.
 //
 // Follow-up: Could you solve the problem in linear time and in O(1) space?
+package majorityelement
+
 func majorityElement(nums []int) int {
 	// Approach:
 	// initialize with the first element

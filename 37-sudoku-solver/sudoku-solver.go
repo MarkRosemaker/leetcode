@@ -1,20 +1,5 @@
-// Package sudokusolver solves Sudoku Solver.
-package sudokusolver
-
-const (
-	// The length of each side of the Sudoku board (9x9 grid).
-	sudokuLen = 9
-	// ASCII value for the character '1', used as the base for digit calculations.
-	start = '1'
-)
-
-type (
-	// Regions is a collection of 9 regions (rows, columns, or boxes) in Sudoku.
-	Regions [sudokuLen]Region
-	// Region tracks which digits (1-9) are present in a row, column, or box.
-	Region [sudokuLen]bool
-)
-
+// Package sudokusolver is LeetCode problem 37, Sudoku Solver.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/sudoku-solver/
@@ -35,6 +20,22 @@ type (
 // - board[i].length == 9
 // - board[i][j] is a digit or '.'.
 // - It is guaranteed that the input board has only one solution.
+package sudokusolver
+
+const (
+	// The length of each side of the Sudoku board (9x9 grid).
+	sudokuLen = 9
+	// ASCII value for the character '1', used as the base for digit calculations.
+	start = '1'
+)
+
+type (
+	// Regions is a collection of 9 regions (rows, columns, or boxes) in Sudoku.
+	Regions [sudokuLen]Region
+	// Region tracks which digits (1-9) are present in a row, column, or box.
+	Region [sudokuLen]bool
+)
+
 func solveSudoku(board [][]byte) {
 	// Approach:
 	// Track which digits are already present in each row, column, and 3x3 square

@@ -1,8 +1,5 @@
-// Package rotatearray solves Rotate Array.
-package rotatearray
-
-import "slices"
-
+// Package rotatearray is LeetCode problem 189, Rotate Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/rotate-array/
@@ -19,6 +16,10 @@ import "slices"
 //
 // - Try to come up with as many solutions as you can. There are at least three different ways to solve this problem.
 // - Could you do it in-place with O(1) extra space?
+package rotatearray
+
+import "slices"
+
 func rotate(nums []int, k int) {
 	// Approach:
 	k %= len(nums) // simplify rotations

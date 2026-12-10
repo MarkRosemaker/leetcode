@@ -1,10 +1,5 @@
-// Package earliestfinishtimeforlandandwaterridesi solves Earliest Finish Time for Land and Water Rides I.
-package earliestfinishtimeforlandandwaterridesi
-
-import (
-	"math"
-)
-
+// Package earliestfinishtimeforlandandwaterridesi is LeetCode problem 3633, Earliest Finish Time for Land and Water Rides I.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/
@@ -32,7 +27,13 @@ import (
 // - 1 <= n, m <= 100
 // - landStartTime.length == landDuration.length == n
 // - waterStartTime.length == waterDuration.length == m
-// - 1 <= landStartTime[i], landDuration[i], waterStartTime[j], waterDuration[j] <= 1000.
+// - 1 <= landStartTime[i], landDuration[i], waterStartTime[j], waterDuration[j] <= 1000
+package earliestfinishtimeforlandandwaterridesi
+
+import (
+	"math"
+)
+
 func earliestFinishTime(
 	landStartTime, landDuration []int,
 	waterStartTime, waterDuration []int,

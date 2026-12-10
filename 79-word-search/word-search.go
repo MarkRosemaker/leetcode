@@ -1,8 +1,5 @@
-// Package wordsearch solves Word Search.
-package wordsearch
-
-import "slices"
-
+// Package wordsearch is LeetCode problem 79, Word Search.
+//
 // Return true if the word exists in the grid by constructing it from sequentially adjacent cells.
 //
 // https://leetcode.com/problems/word-search/
@@ -20,6 +17,10 @@ import "slices"
 // - board and word consists of only lowercase and uppercase English letters.
 //
 // Follow up: Could you use search pruning to make your solution faster with a larger board?
+package wordsearch
+
+import "slices"
+
 func exist(board [][]byte, word string) bool {
 	// Approach: Use a depth-first search (DFS) approach with pruning to find the word in the grid.
 	m := len(board)

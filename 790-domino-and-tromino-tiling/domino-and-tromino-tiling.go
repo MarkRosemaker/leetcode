@@ -1,10 +1,5 @@
-// Package dominoandtrominotiling solves Domino and Tromino Tiling.
-package dominoandtrominotiling
-
-const divisor = 1e9 + 7
-
-var cache = []int{1, 1, 2}
-
+// Package dominoandtrominotiling is LeetCode problem 790, Domino and Tromino Tiling.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/domino-and-tromino-tiling/
@@ -19,7 +14,13 @@ var cache = []int{1, 1, 2}
 //
 // Constraints:
 //
-// - 1 <= n <= 1000.
+// - 1 <= n <= 1000
+package dominoandtrominotiling
+
+const divisor = 1e9 + 7
+
+var cache = []int{1, 1, 2}
+
 func numTilings(n int) int {
 	// Approach:
 	if n < len(cache) {

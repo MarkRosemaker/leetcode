@@ -1,8 +1,5 @@
-// Package decodeways solves Decode Ways.
-package decodeways
-
-import "slices"
-
+// Package decodeways is LeetCode problem 91, Decode Ways.
+//
 // Return the number of ways a string of digits can be decoded into letters using a given mapping.
 //
 // https://leetcode.com/problems/decode-ways/
@@ -33,6 +30,10 @@ import "slices"
 //
 // - 1 <= s.length <= 100
 // - s contains only digits and may contain leading zero(s).
+package decodeways
+
+import "slices"
+
 func numDecodings(s string) int {
 	// Approach: Use dynamic programming to count the number of ways to decode the string.
 	n := len(s)

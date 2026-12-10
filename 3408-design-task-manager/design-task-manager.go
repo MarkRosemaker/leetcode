@@ -1,9 +1,6 @@
-// Package designtaskmanager solves Design Task Manager.
-package designtaskmanager
-
-import "container/heap"
-
-// TaskManager TODO: summarize the problem in one line.
+// Package designtaskmanager is LeetCode problem 3408, Design Task Manager.
+//
+// TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/design-task-manager/
 //
@@ -28,6 +25,11 @@ import "container/heap"
 // - 0 <= newPriority <= 10^9
 // - At most 2 * 10^5 calls will be made in total to add, edit, rmv, and execTop methods.
 // - The input is generated such that taskId will be valid.
+package designtaskmanager
+
+import "container/heap"
+
+// TaskManager is the design the problem asks for.
 type TaskManager struct {
 	// Approach:
 	byID  map[int]*Task

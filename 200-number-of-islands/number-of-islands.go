@@ -1,6 +1,5 @@
-// Package numberofislands solves Number of Islands.
-package numberofislands
-
+// Package numberofislands is LeetCode problem 200, Number of Islands.
+//
 // Return the number of islands in a 2D binary grid where '1' represents land and '0' represents water.
 //
 // https://leetcode.com/problems/number-of-islands/
@@ -15,6 +14,8 @@ package numberofislands
 // - n == grid[i].length
 // - 1 <= m, n <= 300
 // - grid[i][j] is '0' or '1'.
+package numberofislands
+
 func numIslands(grid [][]byte) int {
 	// Approach: Use depth-first search (DFS) to traverse and mark all connected lands as seen.
 	m := len(grid)

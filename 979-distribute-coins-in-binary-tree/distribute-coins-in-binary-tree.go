@@ -1,13 +1,5 @@
-// Package distributecoinsinbinarytree solves Distribute Coins in Binary Tree.
-package distributecoinsinbinarytree
-
-import (
-	"github.com/MarkRosemaker/leetcode-ds/binarytree"
-)
-
-// TreeNode is a node of a binary tree, as LeetCode defines it.
-type TreeNode = binarytree.Node[int]
-
+// Package distributecoinsinbinarytree is LeetCode problem 979, Distribute Coins in Binary Tree.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/distribute-coins-in-binary-tree/
@@ -24,6 +16,15 @@ type TreeNode = binarytree.Node[int]
 // - 1 <= n <= 100
 // - 0 <= Node.val <= n
 // - The sum of all Node.val is n.
+package distributecoinsinbinarytree
+
+import (
+	"github.com/MarkRosemaker/leetcode-ds/binarytree"
+)
+
+// TreeNode is a node of a binary tree, as LeetCode defines it.
+type TreeNode = binarytree.Node[int]
+
 func distributeCoins(root *TreeNode) int {
 	// Approach:
 	numMoves := 0

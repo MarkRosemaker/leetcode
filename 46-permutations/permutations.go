@@ -1,11 +1,5 @@
-// Package permutations solves Permutations.
-package permutations
-
-import (
-	"math"
-	"slices"
-)
-
+// Package permutations is LeetCode problem 46, Permutations.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/permutations/
@@ -17,6 +11,13 @@ import (
 // - 1 <= nums.length <= 6
 // - -10 <= nums[i] <= 10
 // - All the integers of nums are unique.
+package permutations
+
+import (
+	"math"
+	"slices"
+)
+
 func permute(nums []int) [][]int {
 	// Approach:
 	return permute2(nums, nil, nil)

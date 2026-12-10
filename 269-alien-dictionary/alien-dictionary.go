@@ -1,11 +1,5 @@
-// Package aliendictionary solves Alien Dictionary.
-package aliendictionary
-
-const (
-	minByte    byte = 'a'
-	numLetters      = 'z' - minByte + 1
-)
-
+// Package aliendictionary is LeetCode problem 269, Alien Dictionary.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/alien-dictionary/
@@ -23,6 +17,13 @@ const (
 // - 1 <= words.length <= 100
 // - 1 <= words[i].length <= 100
 // - words[i] consists of only lowercase English letters.
+package aliendictionary
+
+const (
+	minByte    byte = 'a'
+	numLetters      = 'z' - minByte + 1
+)
+
 func alienOrder(words []string) string {
 	// Approach:
 	// graph representing directed edges, implying a letter comes before another

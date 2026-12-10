@@ -1,8 +1,5 @@
-// Package uniquepaths solves Unique Paths.
-package uniquepaths
-
-import "math/big"
-
+// Package uniquepaths is LeetCode problem 62, Unique Paths.
+//
 // Return the number of unique paths for a robot to move from the top-left to the bottom-right corner of an m x n grid.
 //
 // https://leetcode.com/problems/unique-paths/
@@ -15,7 +12,11 @@ import "math/big"
 //
 // Constraints:
 //
-// - 1 <= m, n <= 100.
+// - 1 <= m, n <= 100
+package uniquepaths
+
+import "math/big"
+
 func uniquePaths(m, n int) int {
 	// Approach: Use combinatorial approach to calculate the number of unique paths.
 	return int((&big.Int{}).Binomial(int64(m+n-2), int64(m-1)).Uint64())

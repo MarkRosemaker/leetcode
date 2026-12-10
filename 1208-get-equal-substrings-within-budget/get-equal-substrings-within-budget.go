@@ -1,6 +1,5 @@
-// Package getequalsubstringswithinbudget solves Get Equal Substrings Within Budget.
-package getequalsubstringswithinbudget
-
+// Package getequalsubstringswithinbudget is LeetCode problem 1208, Get Equal Substrings Within Budget.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/get-equal-substrings-within-budget/
@@ -17,6 +16,8 @@ package getequalsubstringswithinbudget
 // - t.length == s.length
 // - 0 <= maxCost <= 10^6
 // - s and t consist of only lowercase English letters.
+package getequalsubstringswithinbudget
+
 func equalSubstring(s, t string, maxCost int) int {
 	// Approach:
 	n := len(s)

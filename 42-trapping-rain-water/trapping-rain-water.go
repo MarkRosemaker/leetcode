@@ -1,6 +1,5 @@
-// Package trappingrainwater solves Trapping Rain Water.
-package trappingrainwater
-
+// Package trappingrainwater is LeetCode problem 42, Trapping Rain Water.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/trapping-rain-water/
@@ -11,7 +10,9 @@ package trappingrainwater
 //
 // - n == height.length
 // - 1 <= n <= 2 * 10^4
-// - 0 <= height[i] <= 10^5.
+// - 0 <= height[i] <= 10^5
+package trappingrainwater
+
 func trap(height []int) int {
 	// Approach:
 	l, r := 0, len(height)-1

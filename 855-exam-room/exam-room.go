@@ -1,11 +1,6 @@
-// Package examroom solves Exam Room.
-package examroom
-
-import (
-	"slices"
-)
-
-// ExamRoom TODO: summarize the problem in one line.
+// Package examroom is LeetCode problem 855, Exam Room.
+//
+// TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/exam-room/
 //
@@ -26,6 +21,13 @@ import (
 // - 1 <= n <= 10^9
 // - It is guaranteed that there is a student sitting at seat p.
 // - At most 10^4 calls will be made to seat and leave.
+package examroom
+
+import (
+	"slices"
+)
+
+// ExamRoom is the design the problem asks for.
 type ExamRoom struct {
 	// Approach:
 	occupied []int

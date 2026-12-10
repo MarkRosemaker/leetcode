@@ -1,6 +1,5 @@
-// Package findfirstandlastpositionofelementinsortedarray solves Find First and Last Position of Element in Sorted Array.
-package findfirstandlastpositionofelementinsortedarray
-
+// Package findfirstandlastpositionofelementinsortedarray is LeetCode problem 34, Find First and Last Position of Element in Sorted Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
@@ -16,7 +15,9 @@ package findfirstandlastpositionofelementinsortedarray
 // - 0 <= nums.length <= 10^5
 // - -10^9 <= nums[i] <= 10^9
 // - nums is a non-decreasing array.
-// - -10^9 <= target <= 10^9.
+// - -10^9 <= target <= 10^9
+package findfirstandlastpositionofelementinsortedarray
+
 func searchRange(nums []int, target int) []int {
 	// Approach:
 	// Check if the array is empty

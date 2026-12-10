@@ -1,8 +1,5 @@
-// Package implementtrieprefixtree solves Implement Trie (Prefix Tree).
-package implementtrieprefixtree
-
-const numChars = 'z' - 'a' + 1
-
+// Package implementtrieprefixtree is LeetCode problem 208, Implement Trie (Prefix Tree).
+//
 // Trie is a prefix tree with insert, search, and startsWith methods.
 //
 // https://leetcode.com/problems/implement-trie-prefix-tree/
@@ -21,6 +18,11 @@ const numChars = 'z' - 'a' + 1
 // - 1 <= word.length, prefix.length <= 2000
 // - word and prefix consist only of lowercase English letters.
 // - At most 3 * 10^4 calls in total will be made to insert, search, and startsWith.
+package implementtrieprefixtree
+
+const numChars = 'z' - 'a' + 1
+
+// Trie is the design the problem asks for.
 type Trie struct {
 	// Approach: Use a tree data structure where each node represents a character, supporting efficient insertion and lookup.
 	isEnd bool

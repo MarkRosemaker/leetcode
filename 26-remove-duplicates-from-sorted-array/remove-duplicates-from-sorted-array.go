@@ -1,10 +1,5 @@
-// Package removeduplicatesfromsortedarray solves Remove Duplicates from Sorted Array.
-package removeduplicatesfromsortedarray
-
-import "slices"
-
-const maxAllowedDups = 2
-
+// Package removeduplicatesfromsortedarray is LeetCode problem 26, Remove Duplicates from Sorted Array.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/remove-duplicates-from-sorted-array/
@@ -36,6 +31,12 @@ const maxAllowedDups = 2
 // - 1 <= nums.length <= 3 * 10^4
 // - -100 <= nums[i] <= 100
 // - nums is sorted in non-decreasing order.
+package removeduplicatesfromsortedarray
+
+import "slices"
+
+const maxAllowedDups = 2
+
 func removeDuplicates(nums []int) int {
 	// Approach:
 	// NOTE: Because of the constraints, the input array will never be empty

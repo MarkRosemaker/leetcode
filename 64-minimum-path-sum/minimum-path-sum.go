@@ -1,6 +1,5 @@
-// Package minimumpathsum solves Minimum Path Sum.
-package minimumpathsum
-
+// Package minimumpathsum is LeetCode problem 64, Minimum Path Sum.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-path-sum/
@@ -14,7 +13,9 @@ package minimumpathsum
 // - m == grid.length
 // - n == grid[i].length
 // - 1 <= m, n <= 200
-// - 0 <= grid[i][j] <= 200.
+// - 0 <= grid[i][j] <= 200
+package minimumpathsum
+
 func minPathSum(grid [][]int) int {
 	// Approach:
 	m, n := len(grid), len(grid[0])

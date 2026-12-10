@@ -1,6 +1,5 @@
-// Package maximumproductsubarray solves Maximum Product Subarray.
-package maximumproductsubarray
-
+// Package maximumproductsubarray is LeetCode problem 152, Maximum Product Subarray.
+//
 // Find a subarray that has the largest product and return the product.
 //
 // https://leetcode.com/problems/maximum-product-subarray/
@@ -16,6 +15,8 @@ package maximumproductsubarray
 // - 1 <= nums.length <= 2 * 10^4
 // - -10 <= nums[i] <= 10
 // - The product of any subarray of nums is guaranteed to fit in a 32-bit integer.
+package maximumproductsubarray
+
 func maxProduct(nums []int) int {
 	// Approach: Track the minimum and maximum product up to each element to handle negative numbers.
 	minP, maxP, res := nums[0], nums[0], nums[0]

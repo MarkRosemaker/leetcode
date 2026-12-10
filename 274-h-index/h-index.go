@@ -1,10 +1,5 @@
-// Package hindex solves H-Index.
-package hindex
-
-import (
-	"slices"
-)
-
+// Package hindex is LeetCode problem 274, H-Index.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/h-index/
@@ -17,7 +12,13 @@ import (
 //
 // - n == citations.length
 // - 1 <= n <= 5000
-// - 0 <= citations[i] <= 1000.
+// - 0 <= citations[i] <= 1000
+package hindex
+
+import (
+	"slices"
+)
+
 func hIndex(citations []int) int {
 	// Approach:
 	n := len(citations)

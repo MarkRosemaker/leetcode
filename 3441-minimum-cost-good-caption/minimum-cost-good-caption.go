@@ -1,25 +1,5 @@
-// Package minimumcostgoodcaption solves Minimum Cost Good Caption.
-package minimumcostgoodcaption
-
-import (
-	"math"
-)
-
-const (
-	numChars    int = 'z' - 'a' + 1
-	minLenGroup     = 3
-)
-
-var chars = func() []byte {
-	chars := make([]byte, numChars)
-
-	for i := range numChars {
-		chars[i] = byte(i + 'a')
-	}
-
-	return chars
-}()
-
+// Package minimumcostgoodcaption is LeetCode problem 3441, Minimum Cost Good Caption.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/minimum-cost-good-caption/
@@ -44,6 +24,27 @@ var chars = func() []byte {
 //
 // - 1 <= caption.length <= 5 * 10^4
 // - caption consists only of lowercase English letters.
+package minimumcostgoodcaption
+
+import (
+	"math"
+)
+
+const (
+	numChars    int = 'z' - 'a' + 1
+	minLenGroup     = 3
+)
+
+var chars = func() []byte {
+	chars := make([]byte, numChars)
+
+	for i := range numChars {
+		chars[i] = byte(i + 'a')
+	}
+
+	return chars
+}()
+
 func minCostGoodCaption(caption string) string {
 	// Approach:
 	n := len(caption)

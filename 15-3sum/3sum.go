@@ -1,8 +1,5 @@
-// Package p3sum solves 3Sum.
-package p3sum
-
-import "slices"
-
+// Package p3sum is LeetCode problem 15, 3Sum.
+//
 // Find all unique triplets in nums that sum to zero.
 //
 // https://leetcode.com/problems/3sum/
@@ -14,7 +11,11 @@ import "slices"
 // Constraints:
 //
 // - 3 <= nums.length <= 3000
-// - -10^5 <= nums[i] <= 10^5.
+// - -10^5 <= nums[i] <= 10^5
+package p3sum
+
+import "slices"
+
 func threeSum(nums []int) [][]int {
 	// Approach: Sort array. Use two pointers to find triplets. Skip duplicates.
 	// sort the numbers in order to be able to use two pointers

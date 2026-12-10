@@ -1,8 +1,5 @@
-// Package firstuniquecharacterinastring solves First Unique Character in a String.
-package firstuniquecharacterinastring
-
-const numLetters = 'z' - 'a' + 1
-
+// Package firstuniquecharacterinastring is LeetCode problem 387, First Unique Character in a String.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/first-unique-character-in-a-string/
@@ -13,6 +10,10 @@ const numLetters = 'z' - 'a' + 1
 //
 // - 1 <= s.length <= 10^5
 // - s consists of only lowercase English letters.
+package firstuniquecharacterinastring
+
+const numLetters = 'z' - 'a' + 1
+
 func firstUniqChar(s string) int {
 	// Approach:
 	// Count the frequency of characters

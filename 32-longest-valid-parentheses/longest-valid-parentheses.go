@@ -1,6 +1,5 @@
-// Package longestvalidparentheses solves Longest Valid Parentheses.
-package longestvalidparentheses
-
+// Package longestvalidparentheses is LeetCode problem 32, Longest Valid Parentheses.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/longest-valid-parentheses/
@@ -11,6 +10,8 @@ package longestvalidparentheses
 //
 // - 0 <= s.length <= 3 * 10^4
 // - s[i] is '(', or ')'.
+package longestvalidparentheses
+
 func longestValidParentheses(s string) int {
 	// Approach:
 	// Record which parentheses are valid

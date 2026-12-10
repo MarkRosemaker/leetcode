@@ -1,6 +1,5 @@
-// Package validatebinarytreenodes solves Validate Binary Tree Nodes.
-package validatebinarytreenodes
-
+// Package validatebinarytreenodes is LeetCode problem 1361, Validate Binary Tree Nodes.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/validate-binary-tree-nodes/
@@ -15,7 +14,9 @@ package validatebinarytreenodes
 //
 // - n == leftChild.length == rightChild.length
 // - 1 <= n <= 10^4
-// - -1 <= leftChild[i], rightChild[i] <= n - 1.
+// - -1 <= leftChild[i], rightChild[i] <= n - 1
+package validatebinarytreenodes
+
 func validateBinaryTreeNodes(n int, leftChild, rightChild []int) bool {
 	// Approach:
 	// Count the in-degrees of each node

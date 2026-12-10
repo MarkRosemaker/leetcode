@@ -1,13 +1,5 @@
-// Package checkifnanditsdoubleexist solves Check If N and Its Double Exist.
-package checkifnanditsdoubleexist
-
-type set map[int]struct{}
-
-func (s set) has(num int) bool {
-	_, ok := s[num]
-	return ok
-}
-
+// Package checkifnanditsdoubleexist is LeetCode problem 1346, Check If N and Its Double Exist.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/check-if-n-and-its-double-exist/
@@ -21,7 +13,16 @@ func (s set) has(num int) bool {
 // Constraints:
 //
 // - 2 <= arr.length <= 500
-// - -10^3 <= arr[i] <= 10^3.
+// - -10^3 <= arr[i] <= 10^3
+package checkifnanditsdoubleexist
+
+type set map[int]struct{}
+
+func (s set) has(num int) bool {
+	_, ok := s[num]
+	return ok
+}
+
 func checkIfExist(arr []int) bool {
 	// Approach:
 	m := make(set, len(arr))

@@ -1,6 +1,5 @@
-// Package findtheduplicatenumber solves Find the Duplicate Number.
-package findtheduplicatenumber
-
+// Package findtheduplicatenumber is LeetCode problem 287, Find the Duplicate Number.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/find-the-duplicate-number/
@@ -22,6 +21,8 @@ package findtheduplicatenumber
 //
 // - How can we prove that at least one duplicate number must exist in nums?
 // - Can you solve the problem in linear runtime complexity?
+package findtheduplicatenumber
+
 func findDuplicate(nums []int) int {
 	// Approach:
 	// NOTE: You must solve the problem without modifying the array nums and using only constant extra space.

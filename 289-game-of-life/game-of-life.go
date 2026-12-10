@@ -1,20 +1,5 @@
-// Package gameoflife solves Game of Life.
-package gameoflife
-
-// Constants representing the states of cells.
-const (
-	dead = 0
-	live = 1
-)
-
-// Directions array for neighbor coordinates relative to a cell
-// Each pair represents [row offset, column offset].
-var directions = [8][2]int{
-	{-1, -1}, {-1, 0}, {-1, 1}, // Top-left, top, top-right
-	{0, -1}, {0, 1}, // Left, right
-	{1, -1}, {1, 0}, {1, 1}, // Bottom-left, bottom, bottom-right
-}
-
+// Package gameoflife is LeetCode problem 289, Game of Life.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/game-of-life/
@@ -45,6 +30,22 @@ var directions = [8][2]int{
 //
 // - Could you solve it in-place? Remember that the board needs to be updated simultaneously: You cannot update some cells first and then use their updated values to update other cells.
 // - In this question, we represent the board using a 2D array. In principle, the board is infinite, which would cause problems when the active area encroaches upon the border of the array (i.e., live cells reach the border). How would you address these problems?
+package gameoflife
+
+// Constants representing the states of cells.
+const (
+	dead = 0
+	live = 1
+)
+
+// Directions array for neighbor coordinates relative to a cell
+// Each pair represents [row offset, column offset].
+var directions = [8][2]int{
+	{-1, -1}, {-1, 0}, {-1, 1}, // Top-left, top, top-right
+	{0, -1}, {0, 1}, // Left, right
+	{1, -1}, {1, 0}, {1, 1}, // Bottom-left, bottom, bottom-right
+}
+
 func gameOfLife(board [][]int) {
 	// Approach:
 	m, n := len(board), len(board[0])

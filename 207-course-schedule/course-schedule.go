@@ -1,6 +1,5 @@
-// Package courseschedule solves Course Schedule.
-package courseschedule
-
+// Package courseschedule is LeetCode problem 207, Course Schedule.
+//
 // Return true if you can finish all courses given the prerequisites, otherwise return false.
 //
 // https://leetcode.com/problems/course-schedule/
@@ -18,6 +17,8 @@ package courseschedule
 // - prerequisites[i].length == 2
 // - 0 <= a_i, b_i < numCourses
 // - All the pairs prerequisites[i] are unique.
+package courseschedule
+
 func canFinish(numCourses int, prerequisites [][]int) bool {
 	// Approach: Use depth-first search (DFS) to detect cycles in the course dependency graph to determine if all courses can be finished.
 	// collect lists of all requirements

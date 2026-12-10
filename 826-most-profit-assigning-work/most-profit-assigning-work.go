@@ -1,10 +1,5 @@
-// Package mostprofitassigningwork solves Most Profit Assigning Work.
-package mostprofitassigningwork
-
-import (
-	"slices"
-)
-
+// Package mostprofitassigningwork is LeetCode problem 826, Most Profit Assigning Work.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/most-profit-assigning-work/
@@ -26,7 +21,13 @@ import (
 // - n == profit.length
 // - m == worker.length
 // - 1 <= n, m <= 10^4
-// - 1 <= difficulty[i], profit[i], worker[i] <= 10^5.
+// - 1 <= difficulty[i], profit[i], worker[i] <= 10^5
+package mostprofitassigningwork
+
+import (
+	"slices"
+)
+
 func maxProfitAssignment(difficulty, profit, worker []int) int {
 	// Approach:
 	n := len(difficulty) // == len(profit)

@@ -1,6 +1,5 @@
-// Package spiralmatrixii solves Spiral Matrix II.
-package spiralmatrixii
-
+// Package spiralmatrixii is LeetCode problem 59, Spiral Matrix II.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/spiral-matrix-ii/
@@ -9,7 +8,9 @@ package spiralmatrixii
 //
 // Constraints:
 //
-// - 1 <= n <= 20.
+// - 1 <= n <= 20
+package spiralmatrixii
+
 func generateMatrix(n int) [][]int {
 	// Approach:
 	// Initialize the matrix

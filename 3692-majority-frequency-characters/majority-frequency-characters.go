@@ -1,6 +1,5 @@
-// Package majorityfrequencycharacters solves Majority Frequency Characters.
-package majorityfrequencycharacters
-
+// Package majorityfrequencycharacters is LeetCode problem 3692, Majority Frequency Characters.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/majority-frequency-characters/
@@ -17,6 +16,8 @@ package majorityfrequencycharacters
 //
 // - 1 <= s.length <= 100
 // - s consists only of lowercase English letters.
+package majorityfrequencycharacters
+
 func majorityFrequencyGroup(s string) string {
 	// Approach:
 	// count frequency of each character

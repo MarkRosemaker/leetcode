@@ -1,6 +1,5 @@
-// Package singlenumber solves Single Number.
-package singlenumber
-
+// Package singlenumber is LeetCode problem 136, Single Number.
+//
 // TODO: summarize the problem in one line.
 //
 // https://leetcode.com/problems/single-number/
@@ -14,6 +13,8 @@ package singlenumber
 // - 1 <= nums.length <= 3 * 10^4
 // - -3 * 10^4 <= nums[i] <= 3 * 10^4
 // - Each element in the array appears twice except for one element which appears only once.
+package singlenumber
+
 func singleNumber(nums []int) int {
 	// Approach:
 	res := 0
