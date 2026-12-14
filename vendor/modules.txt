@@ -1,4 +1,4 @@
-# github.com/MarkRosemaker/leetcode-ds v0.0.0-20261210170349-30a2e11c6fac
+# github.com/MarkRosemaker/leetcode-ds v0.0.0-20261214170254-a5079dd77736
 ## explicit; go 1.27.4
 github.com/MarkRosemaker/leetcode-ds/binarytree
 github.com/MarkRosemaker/leetcode-ds/internal/literal
