@@ -9,7 +9,7 @@
 		"leetcode-solutions"
 	],
 	"coverage": 99.8,
-	"devtoolVersion": "v0.0.0-20261214050806-4d698ffe7c44",
+	"devtoolVersion": "v0.0.0-20261214163910-8903440cfc95",
 	"kind": "library",
 	"tools": {
 		"golangci-lint": "v2.16.0",
