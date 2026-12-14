@@ -8,8 +8,8 @@
 		"data-structures",
 		"leetcode-solutions"
 	],
-	"coverage": 99.7,
-	"devtoolVersion": "v0.0.0-20261213230738-609827b87d40",
+	"coverage": 99.8,
+	"devtoolVersion": "v0.0.0-20261214050806-4d698ffe7c44",
 	"kind": "library",
 	"tools": {
 		"golangci-lint": "v2.16.0",
