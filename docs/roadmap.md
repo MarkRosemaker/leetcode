@@ -9,7 +9,3 @@ shows no summary for them. Write one for each.
 ## Approaches
 
 175 of the solutions have an empty `// Approach:` comment. Fill them in.
-
-## Lists
-
-`lists/blind-75.txt` holds 72 of the Blind 75 problems. Add the other three.
