@@ -33,66 +33,16 @@
 // - nums is sorted in non-decreasing order.
 package removeduplicatesfromsortedarray
 
-import "slices"
-
-const maxAllowedDups = 2
-
 func removeDuplicates(nums []int) int {
-	// Approach: Overwrite the array in place with a write index, keeping each value at most twice and skipping further repeats.
-	// NOTE: Because of the constraints, the input array will never be empty
-	// if len(nums) == 0 {
-	// 	return 0
-	// }
-	curr := nums[0]
+	// Approach: Overwrite the array in place with a write index, keeping each value that differs from the last one kept.
+	k := 1 // nums is never empty, and its first value is always kept
 
-	writeIdx := 1
-	count := 1
 	for _, n := range nums[1:] {
-		if curr == n {
-			count++
-
-			if count > maxAllowedDups {
-				continue // don't write
-			}
-		} else {
-			curr = n
-			count = 1
+		if n != nums[k-1] {
+			nums[k] = n
+			k++
 		}
-
-		nums[writeIdx] = n
-		writeIdx++
 	}
 
-	return writeIdx
-}
-
-func removeDuplicatesRecursion(nums []int) int {
-	// NOTE: Because of the constraints, the input array will never be empty
-	// if len(nums) == 0 {
-	// 	return 0
-	// }
-
-	// check how many duplicates there are of the first number
-	first := nums[0]
-	idxDiff := slices.IndexFunc(nums[1:], func(v int) bool {
-		return v != first
-	})
-	if idxDiff == -1 {
-		// all numbers are the same
-		return min(len(nums), maxAllowedDups)
-	}
-
-	numDups := idxDiff + 1
-
-	// check if the number of duplicates is within the allowed limit
-	if dupExcess := numDups - maxAllowedDups; dupExcess > 0 {
-		// shift the rest of the numbers to the front
-		copy(nums[maxAllowedDups:], nums[numDups:])
-
-		// remove the duplicates from the rest of the numbers
-		return removeDuplicatesRecursion(nums[maxAllowedDups:len(nums)-dupExcess]) + maxAllowedDups
-	}
-
-	// remove the duplicates from the rest of the numbers
-	return removeDuplicatesRecursion(nums[numDups:]) + numDups
+	return k
 }
