@@ -17,7 +17,7 @@
 package searchinsertposition
 
 func searchInsert(nums []int, target int) int {
-	// Approach:
+	// Approach: Use binary search, returning the target's index or the left bound where it would be inserted.
 	l, r := 0, len(nums)-1
 	for l <= r {
 		if mid := l + (r-l)/2; nums[mid] < target {

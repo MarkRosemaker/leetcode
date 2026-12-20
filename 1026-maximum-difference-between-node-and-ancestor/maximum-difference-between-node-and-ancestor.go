@@ -22,7 +22,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func maxAncestorDiff(root *TreeNode) int {
-	// Approach:
+	// Approach: Recurse down the tree carrying the minimum and maximum ancestor values, and take the largest difference to the current node.
 	var dfs func(n *TreeNode, minA, maxA int) int
 
 	dfs = func(n *TreeNode, minA, maxA int) int {

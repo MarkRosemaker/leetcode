@@ -30,7 +30,7 @@ import (
 type ListNode = linkedlist.Node[int]
 
 func insertionSortList(head *ListNode) *ListNode {
-	// Approach:
+	// Approach: Use insertion sort with a dummy head, extending the sorted part when in order or inserting the node after scanning from the head.
 	// Create a dummy node to act as the new head of the sorted list.
 	// This simplifies edge cases when inserting at the head.
 	dummy := &ListNode{Next: head}

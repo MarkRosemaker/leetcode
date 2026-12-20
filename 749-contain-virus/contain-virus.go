@@ -132,7 +132,7 @@ func (w *World) getRegions() Regions {
 var directions = [][]int{{-1, 0}, {1, 0}, {0, -1}, {0, 1}}
 
 func containVirus(isInfected [][]int) int {
-	// Approach:
+	// Approach: Simulate each round: flood-fill infected regions, wall off the one threatening the most cells, and let the others spread.
 	// Initialize the world with the infected grid and an empty set of walls
 	w := &World{
 		m:          len(isInfected),

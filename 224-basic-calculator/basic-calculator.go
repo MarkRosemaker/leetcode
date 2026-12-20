@@ -20,7 +20,7 @@
 package basiccalculator
 
 func calculate(s string) int {
-	// Approach:
+	// Approach: Scan once with a running sum and sign, pushing the sum and the preceding sign onto stacks at each parenthesis.
 	// The result and the current number being parsed
 	var res, currNum int
 

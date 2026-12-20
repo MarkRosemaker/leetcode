@@ -37,7 +37,7 @@ type (
 )
 
 func solveSudoku(board [][]byte) {
-	// Approach:
+	// Approach: Backtrack over the empty cells, trying each digit not yet used in the cell's row, column and box, and undoing on failure.
 	// Track which digits are already present in each row, column, and 3x3 square
 	rows := Regions{}
 	columns := Regions{}

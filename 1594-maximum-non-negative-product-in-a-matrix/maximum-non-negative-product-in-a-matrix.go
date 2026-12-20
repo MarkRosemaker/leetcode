@@ -28,7 +28,7 @@ type pair [2]int
 const maxProduct, minProduct = 0, 1
 
 func maxProductPath(grid [][]int) int {
-	// Approach:
+	// Approach: Use dynamic programming that keeps both the maximum and minimum path product at each cell, since a negative can flip them.
 	m, n := len(grid), len(grid[0])
 
 	// dp[i][j] = (maxProduct, minProduct) at cell (i, j)

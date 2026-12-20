@@ -17,7 +17,7 @@
 package waterbottles
 
 func numWaterBottles(numBottles, numExchange int) int {
-	// Approach:
+	// Approach: Simulate exchanging empty bottles for full ones, drinking them, until too few empties remain.
 	// We first drink all water bottles
 	res := numBottles
 

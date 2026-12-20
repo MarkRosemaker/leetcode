@@ -18,7 +18,7 @@
 package numbercomplement
 
 func findComplement(num int) int {
-	// Approach:
+	// Approach: Walk the bits from the lowest, adding each zero bit's place value to the result.
 	// Special case: the complement of 0 is 1.
 	if num == 0 {
 		return 1

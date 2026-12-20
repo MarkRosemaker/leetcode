@@ -49,7 +49,7 @@ type solver struct {
 }
 
 func maximumAmount(coins [][]int) int {
-	// Approach:
+	// Approach: Recurse with memoization from the bottom-right cell, keeping the best profit for each number of neutralizations used.
 	m, n := len(coins), len(coins[0])
 
 	// Initialize the memoization table.

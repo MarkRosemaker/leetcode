@@ -57,7 +57,7 @@ func init() {
 }
 
 func minOperations(nums []int) int {
-	// Approach:
+	// Approach: Sieve primes once, then raise even-index values to the next prime by binary search and bump odd-index primes by one or two.
 	ops := 0
 	for i, num := range nums {
 		switch {

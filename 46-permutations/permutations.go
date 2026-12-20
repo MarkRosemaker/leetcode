@@ -19,7 +19,7 @@ import (
 )
 
 func permute(nums []int) [][]int {
-	// Approach:
+	// Approach: Backtrack by marking each used number with a sentinel in place, appending the last remaining number to finish a permutation.
 	return permute2(nums, nil, nil)
 }
 

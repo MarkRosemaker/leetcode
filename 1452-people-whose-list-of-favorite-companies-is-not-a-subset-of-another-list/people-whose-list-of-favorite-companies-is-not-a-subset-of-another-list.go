@@ -24,7 +24,7 @@ import (
 )
 
 func peopleIndexes(favoriteCompanies [][]string) []int {
-	// Approach:
+	// Approach: Turn each list into a set, sort by size, and check each set against the strictly larger ones for being a subset.
 	// Make it easy to compare sets by creating a map for each one
 	sets := make([]Set, len(favoriteCompanies))
 	for pos, set := range favoriteCompanies {

@@ -34,7 +34,7 @@ import (
 )
 
 func simplifyPath(path string) string {
-	// Approach:
+	// Approach: Split the path on slashes and use a stack of directory names, skipping empty and '.' parts and popping on '..'.
 	dirs := []string{}
 	for elem := range strings.SplitSeq(path, "/") {
 		switch elem {

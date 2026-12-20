@@ -25,7 +25,7 @@ const (
 )
 
 func alienOrder(words []string) string {
-	// Approach:
+	// Approach: Derive letter-order edges from the first differing letter of adjacent words, then sort topologically with Kahn's algorithm.
 	// graph representing directed edges, implying a letter comes before another
 	g := [numLetters][numLetters]bool{}
 	// all the letters in the language

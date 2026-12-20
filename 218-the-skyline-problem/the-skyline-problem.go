@@ -32,7 +32,7 @@ import (
 )
 
 func getSkyline(bs [][]int) [][]int {
-	// Approach:
+	// Approach: Sweep building edges sorted by x with an indexed max-heap of standing heights, recording the height wherever the tallest changes.
 	points := make([]*Point, len(bs)*2)
 	lefts := make([]*Point, len(bs))
 	for i, b := range bs {

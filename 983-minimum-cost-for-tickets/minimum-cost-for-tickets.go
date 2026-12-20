@@ -28,7 +28,7 @@
 package minimumcostfortickets
 
 func mincostTickets(days, costs []int) int {
-	// Approach:
+	// Approach: Fill a day-by-day DP of cumulative cost, taking the cheapest of a 1-, 7- or 30-day ticket ending on each travel day.
 	// calculate the cumulative cost on each day until the last travel day
 	costOnDay := make([]int, days[len(days)-1]+1)
 

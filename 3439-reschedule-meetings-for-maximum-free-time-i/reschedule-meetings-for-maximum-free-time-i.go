@@ -27,7 +27,7 @@
 package reschedulemeetingsformaximumfreetimei
 
 func maxFreeTime(eventTime, k int, startTime, endTime []int) int {
-	// Approach:
+	// Approach: Slide a window over k consecutive meetings and take the space between its neighbours minus the meetings' total duration.
 	n := len(startTime)
 
 	// pre-calculate all durations

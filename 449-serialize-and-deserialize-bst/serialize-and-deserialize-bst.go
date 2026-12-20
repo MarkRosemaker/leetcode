@@ -34,7 +34,7 @@ const (
 
 // Codec is the design the problem asks for.
 type Codec struct {
-	// Approach:
+	// Approach: Serialize preorder as value(left,right) with parentheses and commas, and parse it back recursively with a shared cursor.
 	data []byte
 	i    int
 }

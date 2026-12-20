@@ -16,7 +16,7 @@
 package singlenumber
 
 func singleNumber(nums []int) int {
-	// Approach:
+	// Approach: XOR all numbers so that pairs cancel out and only the single number remains.
 	res := 0
 	for _, num := range nums {
 		// When we XOR a number with itself, the result is 0. When we XOR a number with 0, the result is the number itself.

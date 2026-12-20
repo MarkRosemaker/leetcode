@@ -28,7 +28,7 @@ import (
 var directions = [][2]int{{0, -1}, {0, 1}, {-1, 0}, {1, 0}}
 
 func minimumTime(grid [][]int) int {
-	// Approach:
+	// Approach: Use Dijkstra with a min-heap over arrival times, waiting by stepping back and forth so each arrival keeps the right parity.
 	// Early exit: if both adjacent cells from (0,0) are blocked at time 1, impossible
 	if grid[0][1] > 1 && grid[1][0] > 1 {
 		return -1

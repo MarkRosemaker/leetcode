@@ -21,7 +21,7 @@
 package substringwithconcatenationofallwords
 
 func findSubstring(s string, words []string) []int {
-	// Approach:
+	// Approach: Slide a window of whole words for each offset within a word length, counting words and shrinking from the left on excess.
 	lenWord := len(words[0])
 	numWords := len(words)
 	end := len(s) - lenWord

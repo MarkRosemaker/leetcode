@@ -38,7 +38,7 @@
 package removeelement
 
 func removeElement(nums []int, val int) int {
-	// Approach:
+	// Approach: Overwrite the array in place with a write index, copying forward only the elements not equal to the value.
 	writeIdx := 0
 	for _, n := range nums {
 		if n == val {

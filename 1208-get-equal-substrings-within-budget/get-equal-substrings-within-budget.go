@@ -19,7 +19,7 @@
 package getequalsubstringswithinbudget
 
 func equalSubstring(s, t string, maxCost int) int {
-	// Approach:
+	// Approach: Use a sliding window over per-character change costs, shrinking from the left while the window's total cost exceeds the budget.
 	n := len(s)
 
 	// Calculate the costs for changing each character

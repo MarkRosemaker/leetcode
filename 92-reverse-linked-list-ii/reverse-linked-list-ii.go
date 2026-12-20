@@ -24,7 +24,7 @@ import (
 type ListNode = linkedlist.Node[int]
 
 func reverseBetween(head *ListNode, left, right int) *ListNode {
-	// Approach:
+	// Approach: Walk to the node before the left position, reverse the next sublist in place, and stitch it back between both ends.
 	// Exit early if we don't need to make changes
 	if left == right {
 		return head

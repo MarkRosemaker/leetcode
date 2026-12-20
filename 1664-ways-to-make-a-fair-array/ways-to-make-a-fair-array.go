@@ -23,7 +23,7 @@
 package waystomakeafairarray
 
 func waysToMakeFair(nums []int) int {
-	// Approach:
+	// Approach: Track the difference of even- and odd-indexed sums after removing each index, updating it in constant time as the index moves.
 	// Calculate the difference between odd and even sums, excluding the first element
 	diff := 0
 	for i, num := range nums[1:] {

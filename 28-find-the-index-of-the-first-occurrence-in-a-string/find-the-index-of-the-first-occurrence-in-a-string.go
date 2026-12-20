@@ -13,7 +13,7 @@
 package findtheindexofthefirstoccurrenceinastring
 
 func strStr(haystack, needle string) int {
-	// Approach:
+	// Approach: Brute force: compare the needle against every substring of the haystack of the same length, starting from the left.
 	for start := range haystack {
 		end := start + len(needle)
 		if len(haystack) < end {

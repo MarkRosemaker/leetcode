@@ -21,7 +21,7 @@ package rotatearray
 import "slices"
 
 func rotate(nums []int, k int) {
-	// Approach:
+	// Approach: Reverse the whole array, then reverse the first k and the remaining elements separately.
 	k %= len(nums) // simplify rotations
 	if k == 0 {
 		return // early exit if not rotated

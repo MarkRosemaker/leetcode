@@ -21,7 +21,7 @@ package allpathsfromsourcetotarget
 import "slices"
 
 func allPathsSourceTarget(graph [][]int) [][]int {
-	// Approach:
+	// Approach: Use DFS from node 0 along every edge, copying the path whenever it reaches the last node.
 	res := [][]int{}
 	lastNode := len(graph) - 1
 

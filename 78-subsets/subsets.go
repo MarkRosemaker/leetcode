@@ -18,7 +18,7 @@ package subsets
 import "slices"
 
 func subsets(nums []int) [][]int {
-	// Approach:
+	// Approach: Build subsets iteratively, appending each number to a copy of every subset found so far.
 	return subsets2([][]int{{}}, nums)
 }
 

@@ -24,7 +24,7 @@
 package loudandrich
 
 func loudAndRich(richer [][]int, quiet []int) []int {
-	// Approach:
+	// Approach: Sort topologically from richest to poorest with Kahn's algorithm, passing each person's quietest richer-or-equal person down.
 	n := len(quiet)
 
 	// Represent each person by a list of people that are poorer than them

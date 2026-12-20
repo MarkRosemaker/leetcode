@@ -13,7 +13,7 @@
 package longestvalidparentheses
 
 func longestValidParentheses(s string) int {
-	// Approach:
+	// Approach: Match each ')' with its nearest unmatched '(' and mark both valid, then return the longest run of valid positions.
 	// Record which parentheses are valid
 	valid := make([]bool, len(s))
 

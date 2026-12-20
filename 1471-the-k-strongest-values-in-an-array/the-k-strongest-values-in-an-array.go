@@ -28,7 +28,7 @@ import (
 )
 
 func getStrongest(arr []int, k int) []int {
-	// Approach:
+	// Approach: Sort to find the median, then use two pointers from both ends to pick the k values farthest from it.
 	// Sort the array to easily find the median and compare strengths
 	slices.Sort(arr)
 

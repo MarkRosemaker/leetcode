@@ -19,7 +19,7 @@
 package checkifwordisvalidaftersubstitutions
 
 func isValid(s string) bool {
-	// Approach:
+	// Approach: Use a stack where 'a' pushes, 'b' turns a top 'a' into 'b', and 'c' pops a top 'b', accepting only if the stack ends empty.
 	var parsed []byte
 
 	for _, b := range []byte(s) {

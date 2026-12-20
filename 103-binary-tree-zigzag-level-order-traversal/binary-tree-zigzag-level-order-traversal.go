@@ -22,7 +22,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func zigzagLevelOrder(root *TreeNode) [][]int {
-	// Approach:
+	// Approach: Collect values per level with a depth-first traversal, then reverse every odd level.
 	res := [][]int{}
 
 	// construct level order

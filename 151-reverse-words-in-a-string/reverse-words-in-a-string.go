@@ -28,7 +28,7 @@ import (
 )
 
 func reverseWords(s string) string {
-	// Approach:
+	// Approach: Trim leading spaces, reverse the whole string and then each word in place, and compact repeated spaces.
 	bs := []byte(s)
 
 	// trim left space

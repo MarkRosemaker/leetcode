@@ -28,7 +28,7 @@ package friendsofappropriateages
 const maxAge = 120
 
 func numFriendRequests(ages []int) int {
-	// Approach:
+	// Approach: Count people per age, and for each sender age add requests to every valid younger age plus pairs within the same age.
 	counts := [maxAge + 1]int{}
 	for _, age := range ages {
 		counts[age]++

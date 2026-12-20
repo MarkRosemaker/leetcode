@@ -14,7 +14,7 @@
 package palindromenumber
 
 func isPalindrome(x int) bool {
-	// Approach:
+	// Approach: Reverse the lower half of the digits and compare it with the remaining upper half, rejecting negatives and trailing zeros.
 	if x == 0 {
 		return true // 0 is a palindrome
 	}

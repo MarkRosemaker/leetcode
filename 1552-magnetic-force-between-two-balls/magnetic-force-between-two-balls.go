@@ -24,7 +24,7 @@ import (
 )
 
 func maxDistance(position []int, m int) int {
-	// Approach:
+	// Approach: Sort the positions and binary search the largest distance at which m balls can be placed greedily.
 	slices.Sort(position)
 
 	isValid := func(dist int) bool {

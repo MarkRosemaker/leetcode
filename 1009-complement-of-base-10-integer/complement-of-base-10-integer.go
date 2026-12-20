@@ -18,7 +18,7 @@
 package complementofbase10integer
 
 func bitwiseComplement(n int) int {
-	// Approach:
+	// Approach: Walk the bits from least significant, adding the place value to the result for every zero bit.
 	// Special case: the complement of 0 is 1.
 	if n == 0 {
 		return 1

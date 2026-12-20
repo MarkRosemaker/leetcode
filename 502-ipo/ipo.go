@@ -66,7 +66,7 @@ func (h *IntMaxHeap) Pop() any {
 }
 
 func findMaximizedCapital(k, w int, profits, capital []int) int {
-	// Approach:
+	// Approach: Sort projects by capital, push affordable profits into a max-heap, and take the largest profit k times.
 	n := len(profits)
 
 	projects := make([]Project, n)

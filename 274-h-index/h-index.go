@@ -20,7 +20,7 @@ import (
 )
 
 func hIndex(citations []int) int {
-	// Approach:
+	// Approach: Bucket papers by citation count capped at n, then scan from the top, accumulating papers until their count reaches h.
 	n := len(citations)
 
 	// put papers in buckets according to their citations

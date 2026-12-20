@@ -22,7 +22,7 @@
 package rotatefunction
 
 func maxRotateFunction(nums []int) int {
-	// Approach:
+	// Approach: Compute F(0) and the total sum, then derive each next rotation as the previous value plus the sum minus n times the wrapped element.
 	sum := 0
 	fk := 0
 	for i, num := range nums {

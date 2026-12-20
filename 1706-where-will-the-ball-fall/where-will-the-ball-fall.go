@@ -24,7 +24,7 @@
 package wherewilltheballfall
 
 func findBall(grid [][]int) []int {
-	// Approach:
+	// Approach: Simulate each ball row by row, moving it along the board's slope and stopping it at a wall or a V-shaped pair.
 	m, n := len(grid), len(grid[0])
 
 	// `answer[i]` is the column that the ball falls out of at the bottom after dropping the ball from the `i^(th)` column at the top, or `-1` if the ball gets stuck in the box.

@@ -24,7 +24,7 @@ import (
 )
 
 func threeSumClosest(nums []int, target int) int {
-	// Approach:
+	// Approach: Sort, then for each first element move two pointers inward from both ends, tracking the sum closest to the target.
 	// O(log(n)*n)
 	slices.Sort(nums)
 

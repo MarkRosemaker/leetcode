@@ -29,7 +29,7 @@ import (
 )
 
 func findRelativeRanks(score []int) []string {
-	// Approach:
+	// Approach: Sort indices by score in descending order, then give medals to the first three and placement numbers to the rest.
 	n := len(score)
 
 	// do not sort the scores, but sort a new slice

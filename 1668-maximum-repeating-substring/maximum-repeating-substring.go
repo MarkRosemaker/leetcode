@@ -16,7 +16,7 @@
 package maximumrepeatingsubstring
 
 func maxRepeating(sequence, word string) int {
-	// Approach:
+	// Approach: For each offset, step through the sequence in word-length chunks and count the longest run of chunks equal to the word.
 	// Initialize the result and the lengths
 	res := 0
 	lenSeq, lenWord := len(sequence), len(word)

@@ -23,7 +23,7 @@ import (
 )
 
 func hasMatch(s, p string) bool {
-	// Approach:
+	// Approach: Split the pattern at the star and, for each occurrence of the prefix, check whether the suffix appears after it.
 	split := strings.Split(p, "*")
 	pre, post := split[0], split[1]
 

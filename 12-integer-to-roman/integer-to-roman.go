@@ -30,7 +30,7 @@
 package integertoroman
 
 func intToRoman(num int) string {
-	// Approach:
+	// Approach: Greedily emit symbols from largest to smallest, prefixing the subtractive letter when the remainder falls just short of a value.
 	res := []byte{}
 
 	process := func(val int, letter byte, sub int, pre byte) {

@@ -31,7 +31,7 @@ import "container/heap"
 
 // TaskManager is the design the problem asks for.
 type TaskManager struct {
-	// Approach:
+	// Approach: Use a max-heap ordered by priority then task ID, with a map from task ID to its heap entry for editing and removal.
 	byID  map[int]*Task
 	queue Tasks
 }

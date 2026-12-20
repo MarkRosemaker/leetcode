@@ -12,7 +12,7 @@
 package generateparentheses
 
 func generateParenthesis(n int) []string {
-	// Approach:
+	// Approach: Backtrack position by position, adding an open bracket while any remain and a close bracket while one is unmatched.
 	var (
 		res       []string
 		len       = n * 2

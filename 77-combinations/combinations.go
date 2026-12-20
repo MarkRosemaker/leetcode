@@ -20,7 +20,7 @@ import (
 )
 
 func combine(n, k int) [][]int {
-	// Approach:
+	// Approach: Backtrack in increasing order, limiting each position's range so enough numbers remain to complete the combination.
 	// initialize array of combinations with length of binomial of n and k
 	combs := make([][]int, new(big.Int).Binomial(int64(n), int64(k)).Int64())
 

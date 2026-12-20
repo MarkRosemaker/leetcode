@@ -37,7 +37,7 @@ const divisor = 1e9 + 7
 const ones, zeros = 0, 1
 
 func maxValue(nums1, nums0 []int) int {
-	// Approach:
+	// Approach: Sort segments with zero-free ones first, then by more ones and fewer zeros, and build the binary value bit by bit modulo 1e9+7.
 	n := len(nums1)
 	segments := make([][2]int, n)
 	for i := range n {

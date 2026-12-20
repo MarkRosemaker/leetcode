@@ -21,7 +21,7 @@ import (
 )
 
 func minSubsequence(nums []int) []int {
-	// Approach:
+	// Approach: Sort in descending order and take the shortest prefix whose sum exceeds half the total.
 	// Reverse sorting ensures the subsequence has minimum size and maximum total sum
 	slices.SortFunc(nums, func(a, b int) int { return b - a })
 

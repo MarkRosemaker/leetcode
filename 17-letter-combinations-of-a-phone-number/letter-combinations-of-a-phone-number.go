@@ -29,7 +29,7 @@ var letters = map[byte][]byte{
 }
 
 func letterCombinations(digits string) []string {
-	// Approach:
+	// Approach: Backtrack over the digits, appending each mapped letter and recording the combination once every digit is used.
 	// special case
 	if digits == "" {
 		return nil

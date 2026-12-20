@@ -27,7 +27,7 @@ import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
 type ListNode = linkedlist.Node[int]
 
 func mergeInBetween(list1 *ListNode, a, b int, list2 *ListNode) *ListNode {
-	// Approach:
+	// Approach: Walk to the nodes before a and after b, link the first to list2's head and list2's tail to the second.
 	// Find the a node
 	aNode := list1
 	for range a - 1 {

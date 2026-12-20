@@ -19,7 +19,7 @@
 package majorityfrequencycharacters
 
 func majorityFrequencyGroup(s string) string {
-	// Approach:
+	// Approach: Count each character, group characters by frequency, and return the largest group, preferring the higher frequency on ties.
 	// count frequency of each character
 	freq := make(map[rune]int)
 	for _, ch := range s {

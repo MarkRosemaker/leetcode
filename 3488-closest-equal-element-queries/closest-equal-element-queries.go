@@ -22,7 +22,7 @@ package closestequalelementqueries
 const maxNum = 1e6
 
 func solveQueries(nums, queries []int) []int {
-	// Approach:
+	// Approach: Pass over the array twice, the second time wrapping around, recording each index's nearest equal element, then answer lookups.
 	n := len(nums)
 
 	// dist[i] will hold the minimal circular distance from index i

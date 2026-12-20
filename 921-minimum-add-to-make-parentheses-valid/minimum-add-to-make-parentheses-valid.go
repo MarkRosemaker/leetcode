@@ -23,7 +23,7 @@
 package minimumaddtomakeparenthesesvalid
 
 func minAddToMakeValid(s string) int {
-	// Approach:
+	// Approach: Count open parentheses still unmatched, adding one for each close parenthesis with nothing to match, and return the sum.
 	numOpened := 0
 	added := 0
 

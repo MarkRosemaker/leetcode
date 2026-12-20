@@ -31,7 +31,7 @@ const (
 )
 
 func maxSubarraySum(nums []int) int64 {
-	// Approach:
+	// Approach: Run a Kadane-style pass from each end, remembering per value the best sum with its occurrences removed, and combine both sides.
 	var (
 		// initialize maximum sum to the lowest possible sum
 		// (but not math.MinInt as to not get a buffer underflow)

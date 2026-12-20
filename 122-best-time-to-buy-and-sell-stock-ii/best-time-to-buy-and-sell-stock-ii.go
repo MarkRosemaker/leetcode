@@ -17,7 +17,7 @@
 package besttimetobuyandsellstockii
 
 func maxProfit(prices []int) int {
-	// Approach:
+	// Approach: Sum every positive difference between consecutive days' prices.
 	res := 0
 
 	// just sum up all positive differences from one day to the next

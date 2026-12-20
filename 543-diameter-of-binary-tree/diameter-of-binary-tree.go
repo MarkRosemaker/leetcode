@@ -22,7 +22,7 @@ import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 type TreeNode = binarytree.Node[int]
 
 func diameterOfBinaryTree(root *TreeNode) int {
-	// Approach:
+	// Approach: Recurse returning each subtree's diameter and height, taking the best of the children's diameters and the path through the node.
 	d, _ := getDiameterAndHeight(root)
 	return d
 }

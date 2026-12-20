@@ -20,7 +20,7 @@
 package trafficsignalcolor
 
 func trafficSignal(timer int) string {
-	// Approach:
+	// Approach: Use a switch on the timer value to map it to its signal color.
 	switch timer {
 	case 0:
 		return "Green"

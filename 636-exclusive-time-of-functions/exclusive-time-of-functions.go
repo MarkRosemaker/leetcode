@@ -31,7 +31,7 @@ import (
 )
 
 func exclusiveTime(n int, logs []string) []int {
-	// Approach:
+	// Approach: Keep a stack of running functions, adding end times and subtracting start times to accumulate each one's exclusive time.
 	execTime := make([]int, n)
 	stack := []int{}
 

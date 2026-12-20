@@ -24,7 +24,7 @@
 package findtheduplicatenumber
 
 func findDuplicate(nums []int) int {
-	// Approach:
+	// Approach: Treat values as next pointers and use Floyd's fast and slow pointers to find the cycle's entrance, which is the duplicate.
 	// NOTE: You must solve the problem without modifying the array nums and using only constant extra space.
 
 	// Solution 1:

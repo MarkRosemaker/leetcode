@@ -18,7 +18,7 @@ package minimumsizesubarraysum
 import "math"
 
 func minSubArrayLen(target int, nums []int) int {
-	// Approach:
+	// Approach: Use a sliding window, growing it to the right and shrinking it from the left while the sum reaches the target.
 	minLen := math.MaxInt
 
 	l := -1

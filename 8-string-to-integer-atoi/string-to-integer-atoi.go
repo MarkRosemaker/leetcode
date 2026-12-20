@@ -29,7 +29,7 @@ import (
 )
 
 func myAtoi(s string) int {
-	// Approach:
+	// Approach: Skip leading spaces, read an optional sign, then accumulate digits and clamp as soon as the value leaves the 32-bit range.
 	// Whitespace: Ignore any leading whitespace (" ").
 	i := strings.IndexFunc(s, func(r rune) bool { return r != ' ' })
 	if i == -1 {

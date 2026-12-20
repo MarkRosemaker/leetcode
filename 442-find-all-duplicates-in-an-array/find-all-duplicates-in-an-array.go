@@ -17,7 +17,7 @@
 package findallduplicatesinanarray
 
 func findDuplicates(nums []int) []int {
-	// Approach:
+	// Approach: Mark each value as seen by negating the element at its index, reporting a value whose slot is already negative.
 	res := []int{}
 
 	for _, num := range nums {

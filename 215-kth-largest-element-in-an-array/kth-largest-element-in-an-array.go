@@ -19,7 +19,7 @@ package kthlargestelementinanarray
 import "math"
 
 func findKthLargest(nums []int, k int) int {
-	// Approach:
+	// Approach: Count each value in a map, then step down from the maximum, subtracting counts until k is used up.
 	//  O(n) with n == nums.length; 16ms, 12.86MB
 
 	// count how many numbers of the same value exist

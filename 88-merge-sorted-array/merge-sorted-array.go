@@ -22,7 +22,7 @@
 package mergesortedarray
 
 func merge(nums1 []int, m int, nums2 []int, n int) {
-	// Approach:
+	// Approach: Recurse along nums1, keeping its front when smaller or shifting it right to insert the front of nums2.
 	switch {
 	case n == 0: // nothing to merge
 	case m == 0: // nums1 is empty

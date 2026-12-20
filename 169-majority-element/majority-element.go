@@ -19,7 +19,7 @@
 package majorityelement
 
 func majorityElement(nums []int) int {
-	// Approach:
+	// Approach: Use Boyer-Moore voting, keeping a candidate and a count that each different number decrements.
 	// initialize with the first element
 	candidate := nums[0]
 	count := 1

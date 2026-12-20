@@ -40,7 +40,7 @@ const (
 type Position [numDirections]int
 
 func uniquePaths(grid [][]int) int {
-	// Approach:
+	// Approach: Use DP over the grid, pushing each cell's path count right and down and switching direction at mirrors until a free cell.
 	m, n := len(grid), len(grid[0])
 
 	// dp[i][j] = number of ways to reach (i, j)

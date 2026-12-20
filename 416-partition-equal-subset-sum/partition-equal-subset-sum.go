@@ -13,7 +13,7 @@
 package partitionequalsubsetsum
 
 func canPartition(nums []int) bool {
-	// Approach:
+	// Approach: Halve the total and mark reachable subset sums in a boolean array, updated backwards per number, stopping once the half is reached.
 	// calculate the sum of all numbers
 	sum := 0
 	for _, n := range nums {

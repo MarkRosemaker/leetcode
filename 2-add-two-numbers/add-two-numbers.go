@@ -23,7 +23,7 @@ import (
 type ListNode = linkedlist.Node[int]
 
 func addTwoNumbers(l1, l2 *ListNode) *ListNode {
-	// Approach:
+	// Approach: Walk both lists digit by digit, adding the digits and carry and appending each sum mod 10 as a new node.
 	root := &ListNode{}
 	cur := root
 

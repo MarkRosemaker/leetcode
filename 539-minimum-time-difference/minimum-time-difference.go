@@ -23,7 +23,7 @@ const (
 )
 
 func findMinDifference(timePoints []string) int {
-	// Approach:
+	// Approach: Mark each time on a minute-of-day array, return 0 on a duplicate, and find the smallest gap between neighbors or around midnight.
 	// Construct a timeline with points
 	points := [minInDay]int{}
 	for _, timePoint := range timePoints {

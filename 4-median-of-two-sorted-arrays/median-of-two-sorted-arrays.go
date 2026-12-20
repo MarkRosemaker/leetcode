@@ -19,7 +19,7 @@
 package medianoftwosortedarrays
 
 func findMedianSortedArrays(nums1, nums2 []int) float64 {
-	// Approach:
+	// Approach: Use two pointers per array to discard the overall smallest and largest element in pairs until the middle one or two remain.
 	l1, l2, r1, r2 := 0, 0, len(nums1)-1, len(nums2)-1
 
 	for {

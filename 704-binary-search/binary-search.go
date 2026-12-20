@@ -17,7 +17,7 @@
 package binarysearch
 
 func search(nums []int, target int) int {
-	// Approach:
+	// Approach: Use binary search, halving the range by comparing the middle element with the target.
 	l, r := 0, len(nums)-1
 	for l <= r {
 		switch mid := (l + r) / 2; {

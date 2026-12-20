@@ -22,7 +22,7 @@ var visitedMark = struct{}{}
 const xIdx, yIdx = 0, 1
 
 func isPathCrossing(path string) bool {
-	// Approach:
+	// Approach: Walk the path, recording visited points in a hash set, and report a crossing when a point repeats.
 	origin := Point{0, 0}
 	visited := map[Point]struct{}{origin: visitedMark}
 

@@ -21,7 +21,7 @@
 package jumpgameii
 
 func jump(nums []int) int {
-	// Approach:
+	// Approach: Greedily track the farthest reachable index and count a jump each time the end of the current jump's range is reached.
 	jumps := 0
 	currentEnd := 0
 	farthest := 0

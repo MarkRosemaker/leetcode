@@ -26,7 +26,7 @@ package numberofnodesinthesubtreewiththesamelabel
 const numLetters = 'z' - 'a' + 1
 
 func countSubTrees(n int, edges [][]int, labels string) []int {
-	// Approach:
+	// Approach: Use DFS with a global label count, taking the count's increase for a node's label across its subtree as the answer.
 	// Construct the graph,
 	// with node[i] being a list of other nodes nodes[i] is connected to
 	nodes := make([][]int, n)

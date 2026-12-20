@@ -26,7 +26,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func isCompleteTree(root *TreeNode) bool {
-	// Approach:
+	// Approach: Walk the tree level by level, failing if a node follows the first missing child, and checking that the last level has no children.
 	level := 1
 	curLevel := []*TreeNode{root}
 	for {

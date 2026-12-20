@@ -38,7 +38,7 @@ import "slices"
 const maxAllowedDups = 2
 
 func removeDuplicates(nums []int) int {
-	// Approach:
+	// Approach: Overwrite the array in place with a write index, keeping each value at most twice and skipping further repeats.
 	// NOTE: Because of the constraints, the input array will never be empty
 	// if len(nums) == 0 {
 	// 	return 0

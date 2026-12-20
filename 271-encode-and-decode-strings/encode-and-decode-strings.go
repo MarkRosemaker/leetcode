@@ -58,7 +58,7 @@ const (
 )
 
 func encode(strs []string) string {
-	// Approach:
+	// Approach: Prefix the concatenated strings with a comma-separated list of their lengths and a separator, and slice them back out by length.
 	if strs == nil {
 		return ""
 	}

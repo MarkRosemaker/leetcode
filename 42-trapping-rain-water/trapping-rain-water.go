@@ -14,7 +14,7 @@
 package trappingrainwater
 
 func trap(height []int) int {
-	// Approach:
+	// Approach: Use two pointers from both ends, advancing the side with the lower maximum and adding water below that maximum.
 	l, r := 0, len(height)-1
 	water := 0
 	leftMax, rightMax := height[l], height[r]

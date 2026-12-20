@@ -21,7 +21,7 @@
 package brickwall
 
 func leastBricks(wall [][]int) int {
-	// Approach:
+	// Approach: Count the edge positions of every row in a map and cross the wall at the most common edge.
 	// Count the gaps for each row
 	gaps := map[int]uint16{}
 	for _, row := range wall {

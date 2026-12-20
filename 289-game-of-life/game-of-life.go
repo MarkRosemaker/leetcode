@@ -47,7 +47,7 @@ var directions = [8][2]int{
 }
 
 func gameOfLife(board [][]int) {
-	// Approach:
+	// Approach: Store each cell's next state in its second bit in a first pass, then shift every cell right in a second pass.
 	m, n := len(board), len(board[0])
 
 	// Helper function to determine the next state of a cell
