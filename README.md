@@ -26,7 +26,7 @@ the license covers the code.
 
 ## Problems
 
-246 solved: 54 easy, 162 medium, 30 hard.
+247 solved: 54 easy, 163 medium, 30 hard.
 
 | # | Problem | Difficulty | Summary |
 | ---: | --- | --- | --- |
@@ -90,6 +90,7 @@ the license covers the code.
 | [77](https://leetcode.com/problems/combinations/) | [Combinations](77-combinations) | Medium | Return all combinations of k numbers chosen from 1 to n. |
 | [78](https://leetcode.com/problems/subsets/) | [Subsets](78-subsets) | Medium | Return all subsets of an array of unique elements. |
 | [79](https://leetcode.com/problems/word-search/) | [Word Search](79-word-search) | Medium | Return true if the word exists in the grid by constructing it from sequentially adjacent cells. |
+| [80](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii) | Medium | Remove duplicates from a sorted array in place so that each value appears at most twice, and return the new length. |
 | [88](https://leetcode.com/problems/merge-sorted-array/) | [Merge Sorted Array](88-merge-sorted-array) | Easy | Merge two sorted arrays into the first one, in sorted order. |
 | [91](https://leetcode.com/problems/decode-ways/) | [Decode Ways](91-decode-ways) | Medium | Return the number of ways a string of digits can be decoded into letters using a given mapping. |
 | [92](https://leetcode.com/problems/reverse-linked-list-ii/) | [Reverse Linked List II](92-reverse-linked-list-ii) | Medium | Reverse the nodes of a linked list from position left to position right. |
