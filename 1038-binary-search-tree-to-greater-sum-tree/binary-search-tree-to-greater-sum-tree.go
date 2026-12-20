@@ -29,7 +29,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func bstToGst(root *TreeNode) *TreeNode {
-	// Approach:
+	// Approach: Use a reverse in-order traversal (right, node, left) with a running sum that replaces each node's value.
 	sum := 0
 
 	var dfs func(n *TreeNode)

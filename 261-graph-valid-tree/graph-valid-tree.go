@@ -19,7 +19,7 @@
 package graphvalidtree
 
 func validTree(n int, edges [][]int) bool {
-	// Approach:
+	// Approach: Check that there are n-1 edges, then DFS from node 0 to detect a cycle and confirm that every node is reached.
 	// tree:
 	// - connected
 	// - no cycle

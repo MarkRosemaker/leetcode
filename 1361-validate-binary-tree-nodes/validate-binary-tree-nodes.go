@@ -18,7 +18,7 @@
 package validatebinarytreenodes
 
 func validateBinaryTreeNodes(n int, leftChild, rightChild []int) bool {
-	// Approach:
+	// Approach: Count in-degrees to find exactly one root with no node having two parents, then BFS from it to check all n nodes are reached.
 	// Count the in-degrees of each node
 	// A valid tree must have exactly one root (in-degree 0)
 	inDegrees := make([]int, n)

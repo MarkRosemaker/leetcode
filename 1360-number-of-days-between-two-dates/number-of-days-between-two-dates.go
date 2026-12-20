@@ -47,7 +47,7 @@ var daysInMonth = [...]int{
 }
 
 func daysBetweenDates(date1, date2 string) int {
-	// Approach:
+	// Approach: Count each date's days since the start of the earlier year, adding leap days, and return the absolute difference.
 	y1, m1, d1 := parseDate(date1)
 	y2, m2, d2 := parseDate(date2)
 

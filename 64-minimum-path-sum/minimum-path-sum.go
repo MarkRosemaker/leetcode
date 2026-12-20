@@ -17,7 +17,7 @@
 package minimumpathsum
 
 func minPathSum(grid [][]int) int {
-	// Approach:
+	// Approach: Use bottom-up DP in the grid itself, adding the smaller of the path sums from the cell below and the cell to the right.
 	m, n := len(grid), len(grid[0])
 
 	// Implement a bottom up dynamic programming solution (greedy),

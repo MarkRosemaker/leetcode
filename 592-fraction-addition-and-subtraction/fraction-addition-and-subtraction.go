@@ -27,7 +27,7 @@ const (
 )
 
 func fractionAddition(expression string) string {
-	// Approach:
+	// Approach: Parse fractions left to right, adding each to the running result over a common denominator and reducing with the gcd.
 	// Initialize result
 	res := fraction{0, 1}
 

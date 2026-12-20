@@ -24,7 +24,7 @@
 package twosumiiinputarrayissorted
 
 func twoSum(numbers []int, target int) []int {
-	// Approach:
+	// Approach: Use two pointers from both ends, moving the left one up when the sum is too small and the right one down when too large.
 	l, r := 0, len(numbers)-1
 	for { // l < r: due to constraints, should always be true
 		if sum := numbers[l] + numbers[r]; sum == target {

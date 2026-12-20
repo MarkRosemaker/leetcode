@@ -18,7 +18,7 @@ import "github.com/MarkRosemaker/leetcode-ds/linkedlist"
 type ListNode = linkedlist.Node[int]
 
 func swapPairs(head *ListNode) *ListNode {
-	// Approach:
+	// Approach: Walk the list with a dummy head, swapping each pair of nodes by reassigning their pointers in one step.
 	dummy := &ListNode{Next: head}
 	for prev, cur := dummy, head; cur != nil && cur.Next != nil; cur = cur.Next {
 		// Swap the nodes and update pointers

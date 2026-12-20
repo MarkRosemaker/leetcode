@@ -16,7 +16,7 @@
 package longestcommonprefix
 
 func longestCommonPrefix(strs []string) string {
-	// Approach:
+	// Approach: Shrink the first string's prefix against each other string, cutting it at the first mismatch or shorter length.
 	prefix := []byte(strs[0])
 	maxLen := len(prefix)
 

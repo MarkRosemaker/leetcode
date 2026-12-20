@@ -16,7 +16,7 @@
 package singlenumberii
 
 func singleNumber(nums []int) int {
-	// Approach:
+	// Approach: Use two bitmasks to track each bit's count modulo 3, so the bits of the single number remain in the first.
 	// Each binary bit of an integer can only represent 2 states, 0 or 1. However, we need to represent the sum of the `i`-th bit of all integers traversed so far modulo 3. Therefore, we can use two integers `ones` and `twos` to represent it. There are three possible cases:
 	// - The `i`-th bit of integer `ones` is 0 and the `i`-th bit of integer `twos` is 0, which means the modulo 3 result is 0;
 	// - The `i`-th bit of integer `ones` is 1 and the `i`-th bit of integer `twos` is 0, which means the modulo 3 result is 1;

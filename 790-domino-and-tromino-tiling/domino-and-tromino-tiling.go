@@ -22,7 +22,7 @@ const divisor = 1e9 + 7
 var cache = []int{1, 1, 2}
 
 func numTilings(n int) int {
-	// Approach:
+	// Approach: Recurse with a memo across calls on the recurrence f(n) = 2f(n-1) + f(n-3).
 	if n < len(cache) {
 		return cache[n]
 	}

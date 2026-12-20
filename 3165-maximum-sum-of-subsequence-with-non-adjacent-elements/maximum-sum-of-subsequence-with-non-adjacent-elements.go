@@ -103,7 +103,7 @@ func (st *SegmentTree) modify(node, pos, x int) {
 }
 
 func maximumSumSubsequence(nums []int, queries [][]int) int {
-	// Approach:
+	// Approach: Use a segment tree whose nodes keep the best non-adjacent sum for each choice of including their endpoints, updated per query.
 	tree := NewSegmentTree(len(nums))
 	for pos, x := range nums {
 		tree.modify(1, pos+1, x)

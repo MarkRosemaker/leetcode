@@ -13,7 +13,7 @@
 package countsubmatriceswithallones
 
 func numSubmat(mat [][]int) int {
-	// Approach:
+	// Approach: Build column heights of ones row by row and use a monotonic stack to count rectangles ending at each column.
 	m, n := len(mat), len(mat[0])
 	count := 0
 

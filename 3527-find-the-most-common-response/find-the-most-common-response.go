@@ -17,7 +17,7 @@
 package findthemostcommonresponse
 
 func findCommonResponse(responses [][]string) string {
-	// Approach:
+	// Approach: Count each response once per day using a set, then pick the most frequent one, breaking ties by the smallest string.
 	freq := make(map[string]int)
 	for _, resp := range responses {
 		seen := make(map[string]bool)

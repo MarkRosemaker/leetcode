@@ -24,7 +24,7 @@ const (
 )
 
 func wiggleSort(nums []int) {
-	// Approach:
+	// Approach: Count values, split the counts into a lower and an upper half, then fill even and odd indices from each half in descending order.
 	n := len(nums)
 
 	// Count all numbers.

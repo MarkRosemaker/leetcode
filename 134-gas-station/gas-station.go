@@ -19,7 +19,7 @@
 package gasstation
 
 func canCompleteCircuit(gas, cost []int) int {
-	// Approach:
+	// Approach: Start from the end and move the start backward whenever the running tank goes negative, giving up if it meets the current index.
 	n := len(gas)
 
 	start := n

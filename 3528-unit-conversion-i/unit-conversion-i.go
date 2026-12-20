@@ -23,7 +23,7 @@ const (
 )
 
 func baseUnitConversions(conversions [][]int) []int {
-	// Approach:
+	// Approach: Process conversions in order, deferring those whose source unit is not yet known until that unit's factor is computed.
 	n := len(conversions) + 1
 
 	// baseUnitConv[i] is the number of units of type i equivalent to a single unit of type 0. Since the answer may be large, return each baseUnitConv[i] modulo 10^9 + 7.

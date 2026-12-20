@@ -77,7 +77,7 @@ func unpack(e uint64) (k, res, st, v uint64) {
 }
 
 func xorAfterQueries(nums []int, queries [][]int) int {
-	// Approach:
+	// Approach: Apply cheap queries directly and batch the rest by step and residue as multiplicative difference events using modular inverses.
 	n := uint64(len(nums))
 	ev := 0 // number of packed events
 

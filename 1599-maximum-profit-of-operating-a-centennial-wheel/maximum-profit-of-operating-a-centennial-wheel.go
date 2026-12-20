@@ -23,7 +23,7 @@ package maximumprofitofoperatingacentennialwheel
 const customersPerGondola = 4
 
 func minOperationsMaxProfit(customers []int, boardingCost, runningCost int) int {
-	// Approach:
+	// Approach: Simulate each rotation, boarding up to four waiting customers, and record the earliest rotation with the highest profit.
 	// Keep track of the maximum profit and the minimum number of rotations needed to achieve that profit.
 	// If the profit is never positive, return -1.
 	maxProfit, minRotations := 0, -1

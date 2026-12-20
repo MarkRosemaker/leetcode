@@ -22,7 +22,7 @@ func computeArea(
 	ax1, ay1, ax2, ay2,
 	bx1, by1, bx2, by2 int,
 ) int {
-	// Approach:
+	// Approach: Add both rectangle areas and subtract the overlap, clamping its width and height at zero.
 	return (ax2-ax1)*(ay2-ay1) + // area of first rectangle
 		(bx2-bx1)*(by2-by1) - // area of second rectangle
 		// overlap

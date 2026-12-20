@@ -28,7 +28,7 @@ import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 type TreeNode = binarytree.Node[int]
 
 func convertBST(root *TreeNode) *TreeNode {
-	// Approach:
+	// Approach: Traverse in reverse in-order, right then node then left, replacing each value with the running sum.
 	sum := 0
 
 	var dfs func(n *TreeNode)

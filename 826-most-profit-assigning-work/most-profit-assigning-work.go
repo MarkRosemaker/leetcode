@@ -29,7 +29,7 @@ import (
 )
 
 func maxProfitAssignment(difficulty, profit, worker []int) int {
-	// Approach:
+	// Approach: Sort jobs by profit and workers by ability, both descending, and advance one pointer past jobs too hard for each worker.
 	n := len(difficulty) // == len(profit)
 
 	// Sort the jobs by profit in descending order and workers by ability in descending order

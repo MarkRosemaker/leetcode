@@ -26,7 +26,7 @@ import (
 
 // RandomizedSet is the design the problem asks for.
 type RandomizedSet struct {
-	// Approach:
+	// Approach: Keep values in a slice and their indices in a map, removing a value by moving the last one into its slot.
 	set  map[int]int
 	vals []int
 }

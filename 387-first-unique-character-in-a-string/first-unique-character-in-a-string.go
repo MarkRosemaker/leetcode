@@ -15,7 +15,7 @@ package firstuniquecharacterinastring
 const numLetters = 'z' - 'a' + 1
 
 func firstUniqChar(s string) int {
-	// Approach:
+	// Approach: Count each letter's frequency, then return the index of the first letter that occurs once.
 	// Count the frequency of characters
 	charFreq := [numLetters]int{}
 	for _, r := range s {

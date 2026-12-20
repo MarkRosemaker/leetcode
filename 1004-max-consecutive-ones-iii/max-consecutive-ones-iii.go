@@ -14,7 +14,7 @@
 package maxconsecutiveonesiii
 
 func longestOnes(nums []int, k int) int {
-	// Approach:
+	// Approach: Use a sliding window that counts zeros and shrinks from the left while it holds more than k of them.
 	var (
 		l     int // sliding window from l to r
 		zeros int // count of zeros in the window

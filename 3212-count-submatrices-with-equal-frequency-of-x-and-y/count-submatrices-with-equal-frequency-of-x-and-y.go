@@ -17,7 +17,7 @@
 package countsubmatriceswithequalfrequencyofxandy
 
 func numberOfSubmatrices(grid [][]byte) int {
-	// Approach:
+	// Approach: Count submatrices anchored at the top-left by adding each row's running X and Y counts to per-column prefix totals.
 	rows, cols := len(grid), len(grid[0])
 
 	// colCount[j] = count of 'X' and 'Y' in rectangle from (0,0) to (i,j)

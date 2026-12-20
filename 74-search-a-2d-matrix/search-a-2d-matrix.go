@@ -22,7 +22,7 @@
 package searcha2dmatrix
 
 func searchMatrix(matrix [][]int, target int) bool {
-	// Approach:
+	// Approach: Binary search over the matrix as one flattened sorted array, mapping each index to a row and column.
 	m, n := len(matrix), len(matrix[0])
 
 	for l, r := 0, m*n; l < r; {

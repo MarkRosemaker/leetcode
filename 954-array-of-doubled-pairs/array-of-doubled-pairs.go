@@ -18,7 +18,7 @@ import (
 )
 
 func canReorderDoubled(arr []int) bool {
-	// Approach:
+	// Approach: Count values, sort the distinct values by absolute value, and pair each value's count off against its double's.
 	// Count the frequency of each number in the array.
 	freq := map[int]int{}
 	for _, num := range arr {

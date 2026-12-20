@@ -26,7 +26,7 @@
 package reschedulemeetingsformaximumfreetimeii
 
 func maxFreeTime(eventTime int, startTime, endTime []int) int {
-	// Approach:
+	// Approach: Use prefix and suffix maxima of the gaps to tell whether each meeting fits elsewhere, freeing its whole slot, or only shifts in it.
 	n := len(startTime)
 
 	gaps := make([]int, n+1)

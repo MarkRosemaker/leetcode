@@ -19,7 +19,7 @@
 package subarrayswithkdifferentintegers
 
 func subarraysWithKDistinct(nums []int, k int) int {
-	// Approach:
+	// Approach: Count subarrays with at most k distinct values minus those with at most k-1, each with a sliding window over value counts.
 	return countAtMostKDistinct(nums, k) - countAtMostKDistinct(nums, k-1)
 }
 

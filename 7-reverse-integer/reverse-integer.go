@@ -16,7 +16,7 @@ package reverseinteger
 import "math"
 
 func reverse(x int) int {
-	// Approach:
+	// Approach: Pop digits off with modulo and push them onto the result, returning 0 if the result leaves the 32-bit range.
 	res := 0
 	for x != 0 {
 		res = res*10 + x%10

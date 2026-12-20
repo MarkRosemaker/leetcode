@@ -22,7 +22,7 @@ import (
 )
 
 func findMinArrowShots(points [][]int) int {
-	// Approach:
+	// Approach: Sort balloons by end and shoot at the current end, adding an arrow whenever a balloon starts after it.
 	// sort the balloons by end point
 	slices.SortFunc(points, func(a, b []int) int { return a[1] - b[1] })
 

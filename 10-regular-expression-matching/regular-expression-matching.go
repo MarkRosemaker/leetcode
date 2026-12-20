@@ -21,7 +21,7 @@
 package regularexpressionmatching
 
 func isMatch(s, p string) bool {
-	// Approach:
+	// Approach: Use a 2D DP table of whether each prefix of the string matches each prefix of the pattern, treating '*' as zero or more repeats.
 	m := len(s)
 	n := len(p)
 

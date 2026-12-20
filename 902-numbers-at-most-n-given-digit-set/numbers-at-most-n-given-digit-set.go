@@ -21,7 +21,7 @@ package numbersatmostngivendigitset
 import "strconv"
 
 func atMostNGivenDigitSet(digits []string, n int) int {
-	// Approach:
+	// Approach: Count all shorter numbers with powers of the digit count, then walk n's digits, adding combinations for each smaller digit.
 	// Precompute the length of n and convert n to a digit slice
 	nStr := strconv.Itoa(n)
 	numDigitsMax := len(nStr)

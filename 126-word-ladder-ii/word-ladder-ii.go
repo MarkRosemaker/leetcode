@@ -25,7 +25,7 @@
 package wordladderii
 
 func findLadders(beginWord, endWord string, wordList []string) [][]string {
-	// Approach:
+	// Approach: Use BFS from the begin word, recording all parents at the shortest distance, then backtrack from the end word to build paths.
 	n := len(wordList)
 
 	// Distance (level) from beginWord for each word in wordList

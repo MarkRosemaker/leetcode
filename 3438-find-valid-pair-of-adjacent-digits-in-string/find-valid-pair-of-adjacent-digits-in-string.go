@@ -18,7 +18,7 @@
 package findvalidpairofadjacentdigitsinstring
 
 func findValidPair(s string) string {
-	// Approach:
+	// Approach: Count each digit, then scan adjacent distinct digits whose counts equal their values and return the first such pair.
 	count := map[byte]int{}
 	for _, b := range []byte(s) {
 		count[b]++

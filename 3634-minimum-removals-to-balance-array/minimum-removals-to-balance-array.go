@@ -26,7 +26,7 @@ import (
 )
 
 func minRemoval(nums []int, k int) int {
-	// Approach:
+	// Approach: Sort the array and slide a window whose maximum is at most k times its minimum, removing everything outside the longest one.
 	slices.Sort(nums) // Sort the array to make windowing easier
 
 	n := len(nums)

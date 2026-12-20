@@ -19,7 +19,7 @@
 package maximumvalueofkcoinsfrompiles
 
 func maxValueOfCoins(piles [][]int, k int) int {
-	// Approach:
+	// Approach: Recurse over the piles with memoization, trying every number of coins taken from the top of the current pile.
 	// record the sums of taking a certain number of coins from each pile
 	allSums := make([][]int, len(piles))
 	for i := range allSums {

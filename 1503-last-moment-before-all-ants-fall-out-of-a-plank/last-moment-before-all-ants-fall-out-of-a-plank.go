@@ -28,6 +28,6 @@ import (
 )
 
 func getLastMoment(n int, left, right []int) int {
-	// Approach:
+	// Approach: Treat colliding ants as passing through each other and return the longest distance any ant has to walk to its end.
 	return max(slices.Max(append(left, 0)), n-slices.Min(append(right, n)))
 }

@@ -46,7 +46,7 @@ var chars = func() []byte {
 }()
 
 func minCostGoodCaption(caption string) string {
-	// Approach:
+	// Approach: Use memoized DP over position, previous character and group length, then rebuild the lexicographically smallest cheapest caption.
 	n := len(caption)
 	if n < 3 {
 		return ""

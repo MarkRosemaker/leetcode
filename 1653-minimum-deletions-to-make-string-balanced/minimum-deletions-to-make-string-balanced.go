@@ -17,7 +17,7 @@
 package minimumdeletionstomakestringbalanced
 
 func minimumDeletions(s string) int {
-	// Approach:
+	// Approach: Count b's seen so far and, for each 'a', keep the cheaper of deleting it or deleting all earlier b's.
 	// Keep track of the best result and how many b's we encounter
 	var res, countB int
 	for _, r := range s {

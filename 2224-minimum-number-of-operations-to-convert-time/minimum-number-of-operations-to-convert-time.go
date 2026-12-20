@@ -24,7 +24,7 @@ import (
 )
 
 func convertTime(current, correct string) int {
-	// Approach:
+	// Approach: Convert both times to minutes and greedily take as many steps of 60, 15, 5 and then 1 as fit.
 	diff := parseTime(correct) - parseTime(current)
 
 	ops := 0

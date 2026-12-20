@@ -19,7 +19,7 @@
 package findfirstandlastpositionofelementinsortedarray
 
 func searchRange(nums []int, target int) []int {
-	// Approach:
+	// Approach: Use two binary searches, one for the leftmost and one for the rightmost index of the target.
 	// Check if the array is empty
 	// If it is, return [-1, -1]
 	if len(nums) == 0 {

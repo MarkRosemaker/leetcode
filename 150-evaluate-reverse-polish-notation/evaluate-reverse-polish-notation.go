@@ -28,7 +28,7 @@ import (
 )
 
 func evalRPN(tokens []string) int {
-	// Approach:
+	// Approach: Use a stack, pushing numbers and replacing the top two with their result on each operator.
 	args := []int{}
 
 	for _, t := range tokens {

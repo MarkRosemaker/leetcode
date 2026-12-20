@@ -16,7 +16,7 @@
 package countdigitappearances
 
 func countDigitOccurrences(nums []int, digit int) int {
-	// Approach:
+	// Approach: Walk each number's digits by repeated division by ten, counting those equal to the target digit.
 	count := 0
 
 	for _, num := range nums {

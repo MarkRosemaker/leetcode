@@ -23,7 +23,7 @@ package minimumnumbersoffunctioncallstomaketargetarray
 import "math/bits"
 
 func minOperations(nums []int) int {
-	// Approach:
+	// Approach: Count set bits across all numbers as increments and add the largest bit length minus one as shared doublings.
 	numOpsIncrement, numOpsDoubling := 0, 0
 	for _, num := range nums {
 		if num == 0 {

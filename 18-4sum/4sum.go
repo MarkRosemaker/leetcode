@@ -25,7 +25,7 @@ import (
 )
 
 func fourSum(nums []int, target int) [][]int {
-	// Approach:
+	// Approach: Sort, fix the first two numbers skipping duplicates, then close in with two pointers from both ends, skipping repeated values.
 	n := len(nums)
 	if n < 4 {
 		return nil

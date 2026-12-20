@@ -19,7 +19,7 @@
 package numberofstudentsdoinghomeworkatagiventime
 
 func busyStudent(startTime, endTime []int, queryTime int) int {
-	// Approach:
+	// Approach: Count the intervals whose start and end enclose the query time.
 	res := 0
 	for i, start := range startTime {
 		if start <= queryTime && queryTime <= endTime[i] {

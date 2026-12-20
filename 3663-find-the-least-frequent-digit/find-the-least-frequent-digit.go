@@ -18,7 +18,7 @@ package findtheleastfrequentdigit
 const base = 10
 
 func getLeastFrequentDigit(n int) int {
-	// Approach:
+	// Approach: Count each digit's occurrences and return the smallest digit with the lowest nonzero count.
 	freq := make([]int, base)
 
 	// Count the frequency of each digit

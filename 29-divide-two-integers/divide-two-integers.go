@@ -21,7 +21,7 @@ package dividetwointegers
 import "math"
 
 func divide(dividend, divisor int) int {
-	// Approach:
+	// Approach: Work with absolute values, subtracting ever larger multiples of the divisor, then single divisors, and reapply the sign.
 	// Handle the specific overflow edge case for the result.
 	if dividend == math.MinInt32 && divisor == -1 {
 		return math.MaxInt32

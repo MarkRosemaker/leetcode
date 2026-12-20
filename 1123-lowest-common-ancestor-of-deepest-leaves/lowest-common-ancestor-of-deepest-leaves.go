@@ -29,7 +29,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func lcaDeepestLeaves(n *TreeNode) *TreeNode {
-	// Approach:
+	// Approach: Recurse returning each subtree's depth and LCA, keeping the node itself when both sides are equally deep.
 	res, _ := findLCAWithDepth(n)
 	return res
 }

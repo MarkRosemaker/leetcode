@@ -23,7 +23,7 @@
 package validsudoku
 
 func isValidSudoku(board [][]byte) bool {
-	// Approach:
+	// Approach: Check every row, column and 3x3 box for repeated digits using a set of digits seen.
 	//  1. Each row must contain the digits `1-9` without repetition.
 	for _, row := range board {
 		if !isValidSequence(row) {

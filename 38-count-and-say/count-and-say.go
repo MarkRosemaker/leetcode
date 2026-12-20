@@ -25,7 +25,7 @@ import (
 )
 
 func countAndSay(n int) string {
-	// Approach:
+	// Approach: Build each term from run-length groups of the previous one, merging adjacent groups that repeat a digit, then expand to a string.
 	return toString(countAndSayEncoded(n))
 }
 

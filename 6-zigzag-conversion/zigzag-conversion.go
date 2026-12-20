@@ -24,7 +24,7 @@
 package zigzagconversion
 
 func convert(s string, numRows int) string {
-	// Approach:
+	// Approach: Jump directly to each row's characters using the cycle length, alternating vertical and diagonal steps for middle rows.
 	if numRows == 1 {
 		return s
 	}

@@ -38,7 +38,7 @@ func earliestFinishTime(
 	landStartTime, landDuration []int,
 	waterStartTime, waterDuration []int,
 ) int {
-	// Approach:
+	// Approach: Try both ride orders, taking the earliest finish in the first category and then the best finish over the second category.
 	// Return the minimum finish time from both orders
 	return min(
 		// Try land ride first, then water ride

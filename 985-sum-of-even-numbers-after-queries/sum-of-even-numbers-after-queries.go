@@ -25,7 +25,7 @@ const (
 )
 
 func sumEvenAfterQueries(nums []int, queries [][]int) []int {
-	// Approach:
+	// Approach: Keep a running sum of even values, removing the old value and adding the new one when they are even on each query.
 	answer := make([]int, len(queries))
 
 	sum := 0

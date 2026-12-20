@@ -16,7 +16,7 @@
 package powxn
 
 func myPow(x float64, n int) float64 {
-	// Approach:
+	// Approach: Use binary exponentiation, squaring the base when the exponent is even and multiplying it into the result when odd.
 	if n == 0 {
 		return 1
 	}

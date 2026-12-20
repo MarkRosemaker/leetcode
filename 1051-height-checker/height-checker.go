@@ -19,7 +19,7 @@ package heightchecker
 const maxHeight = 100
 
 func heightChecker(heights []int) int {
-	// Approach:
+	// Approach: Use counting sort on the heights and count positions where the sorted order differs from the given one.
 	// Count the heights of all the students
 	heightCount := [maxHeight + 1]int{}
 	for _, height := range heights {

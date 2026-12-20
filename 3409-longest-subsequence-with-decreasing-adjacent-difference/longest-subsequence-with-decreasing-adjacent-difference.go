@@ -19,7 +19,7 @@ package longestsubsequencewithdecreasingadjacentdifference
 const maxNum = 300 // equal to maximum possible difference +1
 
 func longestSubsequence(nums []int) int {
-	// Approach:
+	// Approach: Use DP over the last value and last difference, scanning differences from largest to smallest to carry the best length.
 	// 2D DP array dp[num][diff]:
 	// dp[num][diff] represents the longest subsequence ending at num with an adjacent difference of diff.
 	dp := [maxNum + 1][maxNum]int{}

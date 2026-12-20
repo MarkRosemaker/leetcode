@@ -17,7 +17,7 @@ package ransomnote
 const numLetters = 'z' - 'a' + 1
 
 func canConstruct(ransomNote, magazine string) bool {
-	// Approach:
+	// Approach: Count the magazine's letters, then spend one count per letter of the note, failing when one runs out.
 	letters := [numLetters]int{}
 	for _, r := range magazine {
 		letters[r-'a']++

@@ -21,7 +21,7 @@ package triangle
 import "slices"
 
 func minimumTotal(triangle [][]int) int {
-	// Approach:
+	// Approach: Use bottom-up DP in place, adding to each cell the smaller of its two children in the row below.
 	// Greedy approach: start at the bottom and store on the next row up
 
 	// The last row is done, start at the second to last row and work our way up

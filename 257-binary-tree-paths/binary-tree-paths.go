@@ -26,7 +26,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func binaryTreePaths(root *TreeNode) []string {
-	// Approach:
+	// Approach: Backtrack from the root, appending each child's value to the path and recording the path at every leaf.
 	paths := []string{}
 
 	var backtrack func(n *TreeNode, path []byte)

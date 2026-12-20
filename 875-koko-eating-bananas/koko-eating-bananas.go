@@ -25,7 +25,7 @@ import (
 )
 
 func minEatingSpeed(piles []int, h int) int {
-	// Approach:
+	// Approach: Binary search the eating speed, checking whether each candidate speed finishes all piles within h hours.
 	l, r := 1, slices.Max(piles)
 	for l < r {
 		if mid := (l + r) / 2; canFinish(piles, mid, h) {

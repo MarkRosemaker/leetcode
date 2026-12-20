@@ -19,7 +19,7 @@ import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 type TreeNode = binarytree.Node[int]
 
 func sortedArrayToBST(nums []int) *TreeNode {
-	// Approach:
+	// Approach: Recurse on the middle element as the root, building the left and right subtrees from the two halves.
 	if len(nums) == 0 {
 		return nil
 	}

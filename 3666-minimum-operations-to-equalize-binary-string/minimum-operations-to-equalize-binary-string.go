@@ -27,7 +27,7 @@ const zeros, steps = 0, 1
 type State [2]int
 
 func minOperations(s string, k int) int {
-	// Approach:
+	// Approach: Use BFS over the number of zeros left, stepping by twos through the reachable counts, with a shortcut when half the zeros can flip.
 	n := len(s)
 
 	// Count the number of zeros in the string

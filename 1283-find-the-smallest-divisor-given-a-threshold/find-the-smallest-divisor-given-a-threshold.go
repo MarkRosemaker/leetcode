@@ -23,7 +23,7 @@ import (
 )
 
 func smallestDivisor(nums []int, threshold int) int {
-	// Approach:
+	// Approach: Binary search the divisor between 1 and the maximum, checking that the sum of rounded-up quotients is within the threshold.
 	isBelowThreshold := func(divisor int) bool {
 		sum := 0
 		for _, num := range nums {

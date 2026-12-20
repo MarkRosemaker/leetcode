@@ -26,7 +26,7 @@ import (
 type TreeNode = binarytree.Node[int]
 
 func distributeCoins(root *TreeNode) int {
-	// Approach:
+	// Approach: Recurse returning each subtree's coin surplus or deficit, adding its absolute value as the moves across that edge.
 	numMoves := 0
 
 	var dfs func(n *TreeNode) int

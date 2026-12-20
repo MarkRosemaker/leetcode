@@ -19,7 +19,7 @@ package nthtribonaccinumber
 var cache = []int{0, 1, 1}
 
 func tribonacci(n int) int {
-	// Approach:
+	// Approach: Recurse with a package-level memo slice that is appended to as each new tribonacci number is computed.
 	if n < len(cache) {
 		return cache[n]
 	}

@@ -22,7 +22,7 @@ import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 type TreeNode = binarytree.Node[int]
 
 func rob(root *TreeNode) int {
-	// Approach:
+	// Approach: Recurse returning the best loot with and without robbing each node, combining the children's pairs.
 	return max(dfs(root))
 }
 

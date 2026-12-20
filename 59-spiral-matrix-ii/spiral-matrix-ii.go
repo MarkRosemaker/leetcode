@@ -12,7 +12,7 @@
 package spiralmatrixii
 
 func generateMatrix(n int) [][]int {
-	// Approach:
+	// Approach: Fill the matrix layer by layer in a spiral, shrinking the top, right, bottom and left bounds after each side.
 	// Initialize the matrix
 	m := make([][]int, n)
 	for r := range n {

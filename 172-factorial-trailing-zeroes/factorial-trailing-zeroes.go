@@ -16,7 +16,7 @@
 package factorialtrailingzeroes
 
 func trailingZeroes(n int) int {
-	// Approach:
+	// Approach: Count the factors of 5 in n! by repeatedly dividing n by 5 and summing the quotients.
 	count := 0
 
 	// Count the number of factors of 5 in n!.

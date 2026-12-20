@@ -25,7 +25,7 @@ package grumpybookstoreowner
 const isGrumpy, isNotGrumpy = 1, 0
 
 func maxSatisfied(customers, grumpy []int, minutes int) int {
-	// Approach:
+	// Approach: Sum the customers already satisfied, then slide a window of the given length to find the most grumpy-minute customers recovered.
 	n := len(customers)
 
 	// Sum up the number of satisfied customers when the bookstore owner is not grumpy.

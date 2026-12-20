@@ -22,7 +22,7 @@ const (
 )
 
 func sequentialDigits(low, high int) []int {
-	// Approach:
+	// Approach: Adjust the digits of low up to the first sequential number, then step to each next sequential number until it exceeds high.
 	if high > maxHigh {
 		high = maxHigh
 	}

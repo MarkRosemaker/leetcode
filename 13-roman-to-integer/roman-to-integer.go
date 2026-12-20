@@ -35,7 +35,7 @@ package romantointeger
 var vals = map[rune]int{'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
 
 func romanToInt(s string) int {
-	// Approach:
+	// Approach: Add each symbol's value and, when it exceeds the previous one, subtract twice the previous value to undo its addition.
 	num := 0
 	lastVal := 0
 	for _, r := range s {

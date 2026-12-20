@@ -15,7 +15,7 @@
 package goalparserinterpretation
 
 func interpret(command string) string {
-	// Approach:
+	// Approach: Scan the command, emitting 'G' for G, 'o' for "()" and "al" for "(al)".
 	n := len(command)
 	res := make([]byte, 0, n)
 

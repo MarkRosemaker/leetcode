@@ -18,7 +18,7 @@ import (
 )
 
 func maximumSwap(num int) int {
-	// Approach:
+	// Approach: Split into digits, track the index of the largest digit to the right of each, and swap the first digit smaller than it.
 	// Create an array to store the digits of the number
 	numDigits := int(math.Log10(float64(num))) + 1
 	digits := make([]int, numDigits)

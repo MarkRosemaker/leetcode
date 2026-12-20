@@ -26,7 +26,7 @@
 package gridillumination
 
 func gridIllumination(n int, lamps, queries [][]int) []int {
-	// Approach:
+	// Approach: Use hash maps counting lamps per row, column and both diagonals, and on each lit query turn off lamps in the 3x3 neighbourhood.
 	// construct lamp grid recording the position of the lamps
 	lampGrid := map[[2]int]struct{}{}
 

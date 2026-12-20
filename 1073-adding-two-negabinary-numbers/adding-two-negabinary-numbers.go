@@ -22,7 +22,7 @@ import (
 )
 
 func addNegabinary(arr1, arr2 []int) []int {
-	// Approach:
+	// Approach: Add digit-wise, then carry right to left, turning a 2 into -1 on the next digit or +1 on each of the next two.
 	if len(arr1) < len(arr2) {
 		arr1, arr2 = arr2, arr1
 	}

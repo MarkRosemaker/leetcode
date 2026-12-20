@@ -29,7 +29,7 @@ import (
 
 // ExamRoom is the design the problem asks for.
 type ExamRoom struct {
-	// Approach:
+	// Approach: Keep occupied seats in a sorted slice, scanning its gaps for the best seat and binary-searching the seat to vacate.
 	occupied []int
 	numSeats int
 }

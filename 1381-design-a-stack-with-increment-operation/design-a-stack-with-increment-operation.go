@@ -22,7 +22,7 @@ package designastackwithincrementoperation
 
 // CustomStack is the design the problem asks for.
 type CustomStack struct {
-	// Approach:
+	// Approach: Use a capped slice as the stack and increment the bottom k elements directly with a loop.
 	stack   []int
 	maxSize int
 }

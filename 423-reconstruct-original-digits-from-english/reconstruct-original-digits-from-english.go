@@ -33,7 +33,7 @@ var digits = []struct {
 const numChars = 'z' - 'a' + 1
 
 func originalDigits(s string) string {
-	// Approach:
+	// Approach: Count letters, then peel off digits in an order where each has a letter unique among those left, and emit the digits ascending.
 	// Count bytes
 	charFreq := [numChars]int{}
 	for _, ch := range s {

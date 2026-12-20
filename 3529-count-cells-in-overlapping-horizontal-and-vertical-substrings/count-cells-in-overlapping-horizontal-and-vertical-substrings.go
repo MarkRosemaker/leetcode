@@ -27,7 +27,7 @@
 package countcellsinoverlappinghorizontalandverticalsubstrings
 
 func countCells(grid [][]byte, pattern string) int {
-	// Approach:
+	// Approach: Use KMP on the row-major and column-major flattenings, mark matched cells with difference arrays, and count cells hit by both.
 	m, n := len(grid), len(grid[0])
 	numLetters := m * n
 	patternLen := len(pattern)

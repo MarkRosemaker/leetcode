@@ -32,7 +32,7 @@ import (
 )
 
 func nextPermutation(nums []int) {
-	// Approach:
+	// Approach: Find the rightmost ascent, reverse the suffix after it, and swap the pivot with the smallest larger value in that suffix.
 	// Traverse from the end to find the first pair where nums[i-1] < nums[i]
 	i := len(nums) - 1
 	for i > 0 && nums[i-1] >= nums[i] {

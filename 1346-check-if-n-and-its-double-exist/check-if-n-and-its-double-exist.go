@@ -24,7 +24,7 @@ func (s set) has(num int) bool {
 }
 
 func checkIfExist(arr []int) bool {
-	// Approach:
+	// Approach: Use a hash set of seen numbers and check each number's double and, when even, its half.
 	m := make(set, len(arr))
 	for _, num := range arr {
 		if m.has(num*2) || (num%2 == 0 && m.has(num/2)) {

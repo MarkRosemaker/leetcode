@@ -23,7 +23,7 @@ import "github.com/MarkRosemaker/leetcode-ds/binarytree"
 type TreeNode = binarytree.Node[int]
 
 func flatten(root *TreeNode) {
-	// Approach:
+	// Approach: Recursively flatten the left subtree, move it to the right, and attach the original right subtree to its tail.
 	if root == nil {
 		return
 	}

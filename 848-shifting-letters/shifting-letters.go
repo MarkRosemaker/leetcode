@@ -27,7 +27,7 @@ import "slices"
 const numLetters = 'z' - 'a' + 1
 
 func shiftingLetters(s string, shifts []int) string {
-	// Approach:
+	// Approach: Walk the shifts backwards, accumulating a suffix sum that shifts each letter modulo 26.
 	res := []byte(s)
 	offset := 0
 

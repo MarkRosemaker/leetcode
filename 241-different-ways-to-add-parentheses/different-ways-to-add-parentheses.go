@@ -17,7 +17,7 @@
 package differentwaystoaddparentheses
 
 func diffWaysToCompute(expression string) []int {
-	// Approach:
+	// Approach: Parse numbers and operators, then recursively split at every operator and combine every result of the left and right sides.
 	// Parse the expression into numbers and operators.
 	// For example, "2*3-4*5" becomes nums = [2, 3, 4, 5] and ops = ['*', '-', '*'].
 	var (
