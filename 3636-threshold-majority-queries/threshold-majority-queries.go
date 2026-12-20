@@ -1,6 +1,6 @@
 // Package thresholdmajorityqueries is LeetCode problem 3636, Threshold Majority Queries.
 //
-// TODO: summarize the problem in one line.
+// Return, for each query, the most frequent element of a subarray that appears at least threshold times, or -1.
 //
 // https://leetcode.com/problems/threshold-majority-queries/
 //

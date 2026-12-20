@@ -1,6 +1,6 @@
 // Package minimumnumberofarrowstoburstballoons is LeetCode problem 452, Minimum Number of Arrows to Burst Balloons.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of vertical arrows needed to burst all balloons given as horizontal intervals.
 //
 // https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
 //

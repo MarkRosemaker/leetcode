@@ -1,6 +1,6 @@
 // Package rotatearray is LeetCode problem 189, Rotate Array.
 //
-// TODO: summarize the problem in one line.
+// Rotate an array to the right by k steps.
 //
 // https://leetcode.com/problems/rotate-array/
 //

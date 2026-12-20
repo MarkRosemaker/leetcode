@@ -1,6 +1,6 @@
 // Package combinations is LeetCode problem 77, Combinations.
 //
-// TODO: summarize the problem in one line.
+// Return all combinations of k numbers chosen from 1 to n.
 //
 // https://leetcode.com/problems/combinations/
 //

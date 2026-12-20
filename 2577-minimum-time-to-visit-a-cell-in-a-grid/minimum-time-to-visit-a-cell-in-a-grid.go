@@ -1,6 +1,6 @@
 // Package minimumtimetovisitacellinagrid is LeetCode problem 2577, Minimum Time to Visit a Cell In a Grid.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum time to reach the bottom-right cell of a grid whose cells open at given times, or -1.
 //
 // https://leetcode.com/problems/minimum-time-to-visit-a-cell-in-a-grid/
 //

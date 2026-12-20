@@ -1,6 +1,6 @@
 // Package removeduplicatesfromsortedarray is LeetCode problem 26, Remove Duplicates from Sorted Array.
 //
-// TODO: summarize the problem in one line.
+// Remove duplicates from a sorted array in place and return the number of unique elements.
 //
 // https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 //

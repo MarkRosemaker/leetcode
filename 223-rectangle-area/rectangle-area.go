@@ -1,6 +1,6 @@
 // Package rectanglearea is LeetCode problem 223, Rectangle Area.
 //
-// TODO: summarize the problem in one line.
+// Return the total area covered by two rectilinear rectangles.
 //
 // https://leetcode.com/problems/rectangle-area/
 //

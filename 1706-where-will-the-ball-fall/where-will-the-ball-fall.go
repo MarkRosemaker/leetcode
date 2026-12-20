@@ -1,6 +1,6 @@
 // Package wherewilltheballfall is LeetCode problem 1706, Where Will the Ball Fall.
 //
-// TODO: summarize the problem in one line.
+// Return the column each ball falls out of when dropped into a box of diagonal boards, or -1 if it gets stuck.
 //
 // https://leetcode.com/problems/where-will-the-ball-fall/
 //

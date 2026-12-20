@@ -1,6 +1,6 @@
 // Package binarysearch is LeetCode problem 704, Binary Search.
 //
-// TODO: summarize the problem in one line.
+// Return the index of target in a sorted array, or -1, in O(log n) time.
 //
 // https://leetcode.com/problems/binary-search/
 //

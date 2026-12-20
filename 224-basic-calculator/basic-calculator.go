@@ -1,6 +1,6 @@
 // Package basiccalculator is LeetCode problem 224, Basic Calculator.
 //
-// TODO: summarize the problem in one line.
+// Evaluate an expression with +, -, parentheses and spaces without eval.
 //
 // https://leetcode.com/problems/basic-calculator/
 //

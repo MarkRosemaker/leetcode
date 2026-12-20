@@ -1,6 +1,6 @@
 // Package magneticforcebetweentwoballs is LeetCode problem 1552, Magnetic Force Between Two Balls.
 //
-// TODO: summarize the problem in one line.
+// Place m balls in baskets so that the minimum distance between any two is as large as possible.
 //
 // https://leetcode.com/problems/magnetic-force-between-two-balls/
 //

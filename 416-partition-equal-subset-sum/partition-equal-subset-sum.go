@@ -1,6 +1,6 @@
 // Package partitionequalsubsetsum is LeetCode problem 416, Partition Equal Subset Sum.
 //
-// TODO: summarize the problem in one line.
+// Determine if an array can be partitioned into two subsets with equal sums.
 //
 // https://leetcode.com/problems/partition-equal-subset-sum/
 //

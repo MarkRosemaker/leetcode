@@ -1,6 +1,6 @@
 // Package generateparentheses is LeetCode problem 22, Generate Parentheses.
 //
-// TODO: summarize the problem in one line.
+// Generate all combinations of n pairs of well-formed parentheses.
 //
 // https://leetcode.com/problems/generate-parentheses/
 //

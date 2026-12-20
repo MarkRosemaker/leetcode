@@ -1,6 +1,6 @@
 // Package longestsubsequencewithdecreasingadjacentdifference is LeetCode problem 3409, Longest Subsequence With Decreasing Adjacent Difference.
 //
-// TODO: summarize the problem in one line.
+// Return the length of the longest subsequence whose absolute adjacent differences are non-increasing.
 //
 // https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference/
 //

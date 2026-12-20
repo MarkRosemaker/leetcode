@@ -1,6 +1,6 @@
 // Package binarytreepaths is LeetCode problem 257, Binary Tree Paths.
 //
-// TODO: summarize the problem in one line.
+// Return all root-to-leaf paths of a binary tree.
 //
 // https://leetcode.com/problems/binary-tree-paths/
 //

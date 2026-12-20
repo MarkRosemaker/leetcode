@@ -1,6 +1,6 @@
 // Package minimumdeletionstomakestringbalanced is LeetCode problem 1653, Minimum Deletions to Make String Balanced.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of deletions to make a string of 'a's and 'b's have no 'b' before an 'a'.
 //
 // https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/
 //

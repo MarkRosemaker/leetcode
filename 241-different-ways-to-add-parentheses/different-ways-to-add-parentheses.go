@@ -1,6 +1,6 @@
 // Package differentwaystoaddparentheses is LeetCode problem 241, Different Ways to Add Parentheses.
 //
-// TODO: summarize the problem in one line.
+// Return all results of computing an expression with every possible grouping of parentheses.
 //
 // https://leetcode.com/problems/different-ways-to-add-parentheses/
 //

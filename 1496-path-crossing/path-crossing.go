@@ -1,6 +1,6 @@
 // Package pathcrossing is LeetCode problem 1496, Path Crossing.
 //
-// TODO: summarize the problem in one line.
+// Determine if a path of unit moves north, south, east and west visits any point twice.
 //
 // https://leetcode.com/problems/path-crossing/
 //

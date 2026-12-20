@@ -1,6 +1,6 @@
 // Package jumpgameii is LeetCode problem 45, Jump Game II.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of jumps to reach the last index of the array.
 //
 // https://leetcode.com/problems/jump-game-ii/
 //

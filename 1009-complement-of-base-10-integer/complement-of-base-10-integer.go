@@ -1,6 +1,6 @@
 // Package complementofbase10integer is LeetCode problem 1009, Complement of Base 10 Integer.
 //
-// TODO: summarize the problem in one line.
+// Return the complement of an integer, flipping every bit of its binary representation.
 //
 // https://leetcode.com/problems/complement-of-base-10-integer/
 //

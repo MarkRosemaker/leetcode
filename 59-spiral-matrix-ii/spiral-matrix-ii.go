@@ -1,6 +1,6 @@
 // Package spiralmatrixii is LeetCode problem 59, Spiral Matrix II.
 //
-// TODO: summarize the problem in one line.
+// Generate an n x n matrix filled with 1 to n^2 in spiral order.
 //
 // https://leetcode.com/problems/spiral-matrix-ii/
 //

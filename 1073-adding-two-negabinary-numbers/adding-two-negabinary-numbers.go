@@ -1,6 +1,6 @@
 // Package addingtwonegabinarynumbers is LeetCode problem 1073, Adding Two Negabinary Numbers.
 //
-// TODO: summarize the problem in one line.
+// Add two numbers given as arrays of base -2 digits.
 //
 // https://leetcode.com/problems/adding-two-negabinary-numbers/
 //

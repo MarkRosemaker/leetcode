@@ -1,6 +1,6 @@
 // Package longestvalidparentheses is LeetCode problem 32, Longest Valid Parentheses.
 //
-// TODO: summarize the problem in one line.
+// Return the length of the longest valid parentheses substring.
 //
 // https://leetcode.com/problems/longest-valid-parentheses/
 //

@@ -1,6 +1,6 @@
 // Package dividetwointegers is LeetCode problem 29, Divide Two Integers.
 //
-// TODO: summarize the problem in one line.
+// Divide two integers without multiplication, division or mod, truncating toward zero.
 //
 // https://leetcode.com/problems/divide-two-integers/
 //

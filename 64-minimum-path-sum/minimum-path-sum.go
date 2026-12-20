@@ -1,6 +1,6 @@
 // Package minimumpathsum is LeetCode problem 64, Minimum Path Sum.
 //
-// TODO: summarize the problem in one line.
+// Find the minimum path sum from the top left to the bottom right of a grid, moving only down or right.
 //
 // https://leetcode.com/problems/minimum-path-sum/
 //

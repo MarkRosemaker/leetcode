@@ -1,6 +1,6 @@
 // Package fractionadditionandsubtraction is LeetCode problem 592, Fraction Addition and Subtraction.
 //
-// TODO: summarize the problem in one line.
+// Evaluate an expression of fraction additions and subtractions as an irreducible fraction.
 //
 // https://leetcode.com/problems/fraction-addition-and-subtraction/
 //

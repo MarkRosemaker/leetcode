@@ -1,6 +1,6 @@
 // Package thekstrongestvaluesinanarray is LeetCode problem 1471, The k Strongest Values in an Array.
 //
-// TODO: summarize the problem in one line.
+// Return the k strongest values of an array, measured by their distance from its median.
 //
 // https://leetcode.com/problems/the-k-strongest-values-in-an-array/
 //

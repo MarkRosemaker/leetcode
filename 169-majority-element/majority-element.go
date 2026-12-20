@@ -1,6 +1,6 @@
 // Package majorityelement is LeetCode problem 169, Majority Element.
 //
-// TODO: summarize the problem in one line.
+// Return the element that appears more than n/2 times in an array.
 //
 // https://leetcode.com/problems/majority-element/
 //

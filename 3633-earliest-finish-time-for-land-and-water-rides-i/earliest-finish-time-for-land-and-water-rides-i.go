@@ -1,6 +1,6 @@
 // Package earliestfinishtimeforlandandwaterridesi is LeetCode problem 3633, Earliest Finish Time for Land and Water Rides I.
 //
-// TODO: summarize the problem in one line.
+// Return the earliest time a tourist can finish one land ride and one water ride.
 //
 // https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/
 //

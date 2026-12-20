@@ -1,6 +1,6 @@
 // Package heightchecker is LeetCode problem 1051, Height Checker.
 //
-// TODO: summarize the problem in one line.
+// Return the number of students who are not standing where they would be if sorted by height.
 //
 // https://leetcode.com/problems/height-checker/
 //

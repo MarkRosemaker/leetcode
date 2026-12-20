@@ -1,6 +1,6 @@
 // Package majorityfrequencycharacters is LeetCode problem 3692, Majority Frequency Characters.
 //
-// TODO: summarize the problem in one line.
+// Return the characters of the largest group of characters that share a frequency.
 //
 // https://leetcode.com/problems/majority-frequency-characters/
 //

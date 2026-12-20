@@ -1,6 +1,6 @@
 // Package checkcompletenessofabinarytree is LeetCode problem 958, Check Completeness of a Binary Tree.
 //
-// TODO: summarize the problem in one line.
+// Determine if a binary tree is complete.
 //
 // https://leetcode.com/problems/check-completeness-of-a-binary-tree/
 //

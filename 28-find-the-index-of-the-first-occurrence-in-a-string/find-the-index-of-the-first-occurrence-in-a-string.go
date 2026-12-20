@@ -1,6 +1,6 @@
 // Package findtheindexofthefirstoccurrenceinastring is LeetCode problem 28, Find the Index of the First Occurrence in a String.
 //
-// TODO: summarize the problem in one line.
+// Return the index of the first occurrence of needle in haystack, or -1.
 //
 // https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
 //

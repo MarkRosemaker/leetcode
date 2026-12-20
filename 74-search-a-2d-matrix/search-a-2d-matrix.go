@@ -1,6 +1,6 @@
 // Package searcha2dmatrix is LeetCode problem 74, Search a 2D Matrix.
 //
-// TODO: summarize the problem in one line.
+// Determine if target is in a matrix that is sorted row by row.
 //
 // https://leetcode.com/problems/search-a-2d-matrix/
 //

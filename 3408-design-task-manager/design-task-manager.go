@@ -1,6 +1,6 @@
 // Package designtaskmanager is LeetCode problem 3408, Design Task Manager.
 //
-// TODO: summarize the problem in one line.
+// Design a task manager that adds, edits, removes and executes tasks by priority.
 //
 // https://leetcode.com/problems/design-task-manager/
 //

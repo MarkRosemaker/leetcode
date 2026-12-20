@@ -1,6 +1,6 @@
 // Package findvalidpairofadjacentdigitsinstring is LeetCode problem 3438, Find Valid Pair of Adjacent Digits in String.
 //
-// TODO: summarize the problem in one line.
+// Return the first pair of adjacent distinct digits that each appear as many times as their value, or "".
 //
 // https://leetcode.com/problems/find-valid-pair-of-adjacent-digits-in-string/
 //

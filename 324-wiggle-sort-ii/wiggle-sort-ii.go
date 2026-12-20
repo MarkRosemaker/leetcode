@@ -1,6 +1,6 @@
 // Package wigglesortii is LeetCode problem 324, Wiggle Sort II.
 //
-// TODO: summarize the problem in one line.
+// Reorder an array so that nums[0] < nums[1] > nums[2] < nums[3] and so on.
 //
 // https://leetcode.com/problems/wiggle-sort-ii/
 //

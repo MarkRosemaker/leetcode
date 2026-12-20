@@ -1,6 +1,6 @@
 // Package palindromenumber is LeetCode problem 9, Palindrome Number.
 //
-// TODO: summarize the problem in one line.
+// Determine if an integer reads the same backward as forward.
 //
 // https://leetcode.com/problems/palindrome-number/
 //

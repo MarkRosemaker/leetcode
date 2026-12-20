@@ -1,6 +1,6 @@
 // Package findallduplicatesinanarray is LeetCode problem 442, Find All Duplicates in an Array.
 //
-// TODO: summarize the problem in one line.
+// Return all integers that appear twice in an array of integers in [1, n], in O(n) time and constant space.
 //
 // https://leetcode.com/problems/find-all-duplicates-in-an-array/
 //

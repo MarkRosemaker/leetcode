@@ -1,6 +1,6 @@
 // Package encodeanddecodestrings is LeetCode problem 271, Encode and Decode Strings.
 //
-// TODO: summarize the problem in one line.
+// Design an algorithm to encode a list of strings to a string and decode it back.
 //
 // https://leetcode.com/problems/encode-and-decode-strings/
 //

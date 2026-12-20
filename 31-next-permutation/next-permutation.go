@@ -1,6 +1,6 @@
 // Package nextpermutation is LeetCode problem 31, Next Permutation.
 //
-// TODO: summarize the problem in one line.
+// Rearrange an array into its next lexicographically greater permutation in place.
 //
 // https://leetcode.com/problems/next-permutation/
 //

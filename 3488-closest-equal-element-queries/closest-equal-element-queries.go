@@ -1,6 +1,6 @@
 // Package closestequalelementqueries is LeetCode problem 3488, Closest Equal Element Queries.
 //
-// TODO: summarize the problem in one line.
+// Return, for each queried index of a circular array, the distance to the closest other index with the same value, or -1.
 //
 // https://leetcode.com/problems/closest-equal-element-queries/
 //

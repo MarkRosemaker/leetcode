@@ -1,6 +1,6 @@
 // Package binarytreezigzaglevelordertraversal is LeetCode problem 103, Binary Tree Zigzag Level Order Traversal.
 //
-// TODO: summarize the problem in one line.
+// Return the zigzag level order traversal of a binary tree's node values.
 //
 // https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
 //

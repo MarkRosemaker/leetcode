@@ -1,6 +1,6 @@
 // Package aliendictionary is LeetCode problem 269, Alien Dictionary.
 //
-// TODO: summarize the problem in one line.
+// Return the order of the letters of an alien language from its sorted dictionary, or "" if there is none.
 //
 // https://leetcode.com/problems/alien-dictionary/
 //

@@ -1,6 +1,6 @@
 // Package convertbsttogreatertree is LeetCode problem 538, Convert BST to Greater Tree.
 //
-// TODO: summarize the problem in one line.
+// Convert a binary search tree so that every key becomes itself plus the sum of all greater keys.
 //
 // https://leetcode.com/problems/convert-bst-to-greater-tree/
 //

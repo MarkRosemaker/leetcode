@@ -1,6 +1,6 @@
 // Package mergeinbetweenlinkedlists is LeetCode problem 1669, Merge In Between Linked Lists.
 //
-// TODO: summarize the problem in one line.
+// Replace the nodes of list1 from position a to b with list2.
 //
 // https://leetcode.com/problems/merge-in-between-linked-lists/
 //

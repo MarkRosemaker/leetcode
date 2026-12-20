@@ -1,6 +1,6 @@
 // Package checkifwordisvalidaftersubstitutions is LeetCode problem 1003, Check If Word Is Valid After Substitutions.
 //
-// TODO: summarize the problem in one line.
+// Determine if a string can be built by repeatedly inserting "abc" into an empty string.
 //
 // https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/
 //

@@ -1,6 +1,6 @@
 // Package medianoftwosortedarrays is LeetCode problem 4, Median of Two Sorted Arrays.
 //
-// TODO: summarize the problem in one line.
+// Return the median of two sorted arrays in O(log (m+n)) time.
 //
 // https://leetcode.com/problems/median-of-two-sorted-arrays/
 //

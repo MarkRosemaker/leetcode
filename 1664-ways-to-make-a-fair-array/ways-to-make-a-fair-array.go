@@ -1,6 +1,6 @@
 // Package waystomakeafairarray is LeetCode problem 1664, Ways to Make a Fair Array.
 //
-// TODO: summarize the problem in one line.
+// Return the number of indices whose removal leaves the odd- and even-indexed sums equal.
 //
 // https://leetcode.com/problems/ways-to-make-a-fair-array/
 //

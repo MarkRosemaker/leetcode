@@ -1,6 +1,6 @@
 // Package xorafterrangemultiplicationqueriesii is LeetCode problem 3655, XOR After Range Multiplication Queries II.
 //
-// TODO: summarize the problem in one line.
+// Return the XOR of an array after multiplying every kth element of each query's range by a value.
 //
 // https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/
 //

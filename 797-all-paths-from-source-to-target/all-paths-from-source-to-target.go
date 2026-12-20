@@ -1,6 +1,6 @@
 // Package allpathsfromsourcetotarget is LeetCode problem 797, All Paths From Source to Target.
 //
-// TODO: summarize the problem in one line.
+// Return all paths from node 0 to node n - 1 in a directed acyclic graph.
 //
 // https://leetcode.com/problems/all-paths-from-source-to-target/
 //

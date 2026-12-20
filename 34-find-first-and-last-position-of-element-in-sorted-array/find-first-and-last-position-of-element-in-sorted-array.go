@@ -1,6 +1,6 @@
 // Package findfirstandlastpositionofelementinsortedarray is LeetCode problem 34, Find First and Last Position of Element in Sorted Array.
 //
-// TODO: summarize the problem in one line.
+// Find the first and last position of target in a sorted array in O(log n) time.
 //
 // https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
 //

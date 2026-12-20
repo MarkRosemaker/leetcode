@@ -1,6 +1,6 @@
 // Package firstuniquecharacterinastring is LeetCode problem 387, First Unique Character in a String.
 //
-// TODO: summarize the problem in one line.
+// Return the index of the first non-repeating character in a string, or -1.
 //
 // https://leetcode.com/problems/first-unique-character-in-a-string/
 //

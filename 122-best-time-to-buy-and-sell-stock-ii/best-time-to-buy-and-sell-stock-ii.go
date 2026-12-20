@@ -1,6 +1,6 @@
 // Package besttimetobuyandsellstockii is LeetCode problem 122, Best Time to Buy and Sell Stock II.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum profit from buying and selling a stock any number of times, holding at most one share.
 //
 // https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
 //

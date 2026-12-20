@@ -1,6 +1,6 @@
 // Package goalparserinterpretation is LeetCode problem 1678, Goal Parser Interpretation.
 //
-// TODO: summarize the problem in one line.
+// Interpret a command of "G", "()" and "(al)" as the Goal Parser does.
 //
 // https://leetcode.com/problems/goal-parser-interpretation/
 //

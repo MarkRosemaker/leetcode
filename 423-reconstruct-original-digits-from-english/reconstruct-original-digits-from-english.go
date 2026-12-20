@@ -1,6 +1,6 @@
 // Package reconstructoriginaldigitsfromenglish is LeetCode problem 423, Reconstruct Original Digits from English.
 //
-// TODO: summarize the problem in one line.
+// Return the digits, in ascending order, whose English names are scrambled together in a string.
 //
 // https://leetcode.com/problems/reconstruct-original-digits-from-english/
 //

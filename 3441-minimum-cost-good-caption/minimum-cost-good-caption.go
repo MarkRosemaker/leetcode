@@ -1,6 +1,6 @@
 // Package minimumcostgoodcaption is LeetCode problem 3441, Minimum Cost Good Caption.
 //
-// TODO: summarize the problem in one line.
+// Convert a caption into the lexicographically smallest good caption, with every character in runs of at least three, in the fewest operations.
 //
 // https://leetcode.com/problems/minimum-cost-good-caption/
 //

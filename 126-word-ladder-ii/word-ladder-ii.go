@@ -1,6 +1,6 @@
 // Package wordladderii is LeetCode problem 126, Word Ladder II.
 //
-// TODO: summarize the problem in one line.
+// Return all shortest transformation sequences from beginWord to endWord, changing one letter at a time.
 //
 // https://leetcode.com/problems/word-ladder-ii/
 //

@@ -1,6 +1,6 @@
 // Package p3sumclosest is LeetCode problem 16, 3Sum Closest.
 //
-// TODO: summarize the problem in one line.
+// Find the sum of three integers in nums that is closest to target.
 //
 // https://leetcode.com/problems/3sum-closest/
 //

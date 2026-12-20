@@ -1,6 +1,6 @@
 // Package trafficsignalcolor is LeetCode problem 3894, Traffic Signal Color.
 //
-// TODO: summarize the problem in one line.
+// Return the color of a traffic signal from its remaining time.
 //
 // https://leetcode.com/problems/traffic-signal-color/
 //

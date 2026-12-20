@@ -1,6 +1,6 @@
 // Package graphvalidtree is LeetCode problem 261, Graph Valid Tree.
 //
-// TODO: summarize the problem in one line.
+// Determine if the edges of an undirected graph make up a valid tree.
 //
 // https://leetcode.com/problems/graph-valid-tree/
 //

@@ -1,6 +1,6 @@
 // Package nthtribonaccinumber is LeetCode problem 1137, N-th Tribonacci Number.
 //
-// TODO: summarize the problem in one line.
+// Return the nth Tribonacci number.
 //
 // https://leetcode.com/problems/n-th-tribonacci-number/
 //

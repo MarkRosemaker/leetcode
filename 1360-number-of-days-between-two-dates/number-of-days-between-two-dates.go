@@ -1,6 +1,6 @@
 // Package numberofdaysbetweentwodates is LeetCode problem 1360, Number of Days Between Two Dates.
 //
-// TODO: summarize the problem in one line.
+// Count the number of days between two dates.
 //
 // https://leetcode.com/problems/number-of-days-between-two-dates/
 //

@@ -1,6 +1,6 @@
 // Package brickwall is LeetCode problem 554, Brick Wall.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of bricks a vertical line through a brick wall has to cross.
 //
 // https://leetcode.com/problems/brick-wall/
 //

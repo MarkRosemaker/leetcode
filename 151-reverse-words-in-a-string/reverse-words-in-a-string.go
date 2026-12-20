@@ -1,6 +1,6 @@
 // Package reversewordsinastring is LeetCode problem 151, Reverse Words in a String.
 //
-// TODO: summarize the problem in one line.
+// Reverse the order of the words in a string, separated by single spaces.
 //
 // https://leetcode.com/problems/reverse-words-in-a-string/
 //

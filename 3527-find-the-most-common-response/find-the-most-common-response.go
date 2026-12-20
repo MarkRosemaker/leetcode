@@ -1,6 +1,6 @@
 // Package findthemostcommonresponse is LeetCode problem 3527, Find the Most Common Response.
 //
-// TODO: summarize the problem in one line.
+// Return the most common survey response across all days, counting each response once per day.
 //
 // https://leetcode.com/problems/find-the-most-common-response/
 //

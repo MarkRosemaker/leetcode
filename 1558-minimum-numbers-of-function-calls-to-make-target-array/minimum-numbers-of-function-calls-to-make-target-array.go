@@ -1,6 +1,6 @@
 // Package minimumnumbersoffunctioncallstomaketargetarray is LeetCode problem 1558, Minimum Numbers of Function Calls to Make Target Array.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of increments and doublings to turn an array of zeros into nums.
 //
 // https://leetcode.com/problems/minimum-numbers-of-function-calls-to-make-target-array/
 //

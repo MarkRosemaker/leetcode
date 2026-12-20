@@ -1,6 +1,6 @@
 // Package powxn is LeetCode problem 50, Pow(x, n).
 //
-// TODO: summarize the problem in one line.
+// Calculate x raised to the power n.
 //
 // https://leetcode.com/problems/powx-n/
 //

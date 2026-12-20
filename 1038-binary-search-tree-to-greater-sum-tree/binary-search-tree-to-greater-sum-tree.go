@@ -1,6 +1,6 @@
 // Package binarysearchtreetogreatersumtree is LeetCode problem 1038, Binary Search Tree to Greater Sum Tree.
 //
-// TODO: summarize the problem in one line.
+// Convert a binary search tree so that every key becomes itself plus the sum of all greater keys.
 //
 // https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/
 //

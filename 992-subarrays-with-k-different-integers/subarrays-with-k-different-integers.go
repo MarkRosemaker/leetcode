@@ -1,6 +1,6 @@
 // Package subarrayswithkdifferentintegers is LeetCode problem 992, Subarrays with K Different Integers.
 //
-// TODO: summarize the problem in one line.
+// Return the number of subarrays with exactly k different integers.
 //
 // https://leetcode.com/problems/subarrays-with-k-different-integers/
 //

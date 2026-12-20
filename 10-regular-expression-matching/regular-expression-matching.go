@@ -1,6 +1,6 @@
 // Package regularexpressionmatching is LeetCode problem 10, Regular Expression Matching.
 //
-// TODO: summarize the problem in one line.
+// Match a string against a pattern with support for '.' and '*'.
 //
 // https://leetcode.com/problems/regular-expression-matching/
 //

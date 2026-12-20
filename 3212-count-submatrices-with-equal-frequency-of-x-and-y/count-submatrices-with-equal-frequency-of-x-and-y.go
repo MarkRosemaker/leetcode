@@ -1,6 +1,6 @@
 // Package countsubmatriceswithequalfrequencyofxandy is LeetCode problem 3212, Count Submatrices With Equal Frequency of X and Y.
 //
-// TODO: summarize the problem in one line.
+// Return the number of submatrices containing the top-left cell with equal numbers of 'X' and 'Y' and at least one 'X'.
 //
 // https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/
 //

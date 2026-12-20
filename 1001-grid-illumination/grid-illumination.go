@@ -1,6 +1,6 @@
 // Package gridillumination is LeetCode problem 1001, Grid Illumination.
 //
-// TODO: summarize the problem in one line.
+// Return whether each queried cell of a grid is lit, turning off the lamps around it after each query.
 //
 // https://leetcode.com/problems/grid-illumination/
 //

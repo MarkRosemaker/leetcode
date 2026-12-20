@@ -1,6 +1,6 @@
 // Package findtheleastfrequentdigit is LeetCode problem 3663, Find The Least Frequent Digit.
 //
-// TODO: summarize the problem in one line.
+// Return the digit that occurs least often in an integer, choosing the smallest on a tie.
 //
 // https://leetcode.com/problems/find-the-least-frequent-digit/
 //

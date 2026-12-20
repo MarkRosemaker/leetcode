@@ -1,6 +1,6 @@
 // Package p4sum is LeetCode problem 18, 4Sum.
 //
-// TODO: summarize the problem in one line.
+// Find all unique quadruplets in nums that sum to target.
 //
 // https://leetcode.com/problems/4sum/
 //

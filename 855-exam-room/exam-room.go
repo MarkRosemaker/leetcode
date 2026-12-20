@@ -1,6 +1,6 @@
 // Package examroom is LeetCode problem 855, Exam Room.
 //
-// TODO: summarize the problem in one line.
+// Design an exam room in which each student sits as far as possible from the closest other student.
 //
 // https://leetcode.com/problems/exam-room/
 //

@@ -1,6 +1,6 @@
 // Package maximumvalueofconcatenatedbinarysegments is LeetCode problem 3897, Maximum Value of Concatenated Binary Segments.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum value of the binary string formed by concatenating segments of 1's and 0's in any order.
 //
 // https://leetcode.com/problems/maximum-value-of-concatenated-binary-segments/
 //

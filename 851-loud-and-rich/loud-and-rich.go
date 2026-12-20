@@ -1,6 +1,6 @@
 // Package loudandrich is LeetCode problem 851, Loud and Rich.
 //
-// TODO: summarize the problem in one line.
+// Return, for each person, the quietest person among those with at least as much money.
 //
 // https://leetcode.com/problems/loud-and-rich/
 //

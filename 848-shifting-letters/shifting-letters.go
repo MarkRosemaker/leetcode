@@ -1,6 +1,6 @@
 // Package shiftingletters is LeetCode problem 848, Shifting Letters.
 //
-// TODO: summarize the problem in one line.
+// Shift the first i + 1 letters of a string shifts[i] times for every i and return the result.
 //
 // https://leetcode.com/problems/shifting-letters/
 //

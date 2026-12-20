@@ -1,6 +1,6 @@
 // Package kokoeatingbananas is LeetCode problem 875, Koko Eating Bananas.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum eating speed at which Koko finishes all banana piles within h hours.
 //
 // https://leetcode.com/problems/koko-eating-bananas/
 //

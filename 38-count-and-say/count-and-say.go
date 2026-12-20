@@ -1,6 +1,6 @@
 // Package countandsay is LeetCode problem 38, Count and Say.
 //
-// TODO: summarize the problem in one line.
+// Return the nth term of the count-and-say sequence.
 //
 // https://leetcode.com/problems/count-and-say/
 //

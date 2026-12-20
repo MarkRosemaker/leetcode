@@ -1,6 +1,6 @@
 // Package findthesmallestdivisorgivenathreshold is LeetCode problem 1283, Find the Smallest Divisor Given a Threshold.
 //
-// TODO: summarize the problem in one line.
+// Find the smallest divisor for which the sum of the rounded-up quotients of an array is at most threshold.
 //
 // https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/
 //

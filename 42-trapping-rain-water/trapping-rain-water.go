@@ -1,6 +1,6 @@
 // Package trappingrainwater is LeetCode problem 42, Trapping Rain Water.
 //
-// TODO: summarize the problem in one line.
+// Compute how much rain water an elevation map can trap.
 //
 // https://leetcode.com/problems/trapping-rain-water/
 //

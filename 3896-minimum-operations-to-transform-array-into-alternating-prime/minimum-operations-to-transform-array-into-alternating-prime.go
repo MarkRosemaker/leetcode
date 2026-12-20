@@ -1,6 +1,6 @@
 // Package minimumoperationstotransformarrayintoalternatingprime is LeetCode problem 3896, Minimum Operations to Transform Array into Alternating Prime.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of increments to make even indices prime and odd indices non-prime.
 //
 // https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/
 //

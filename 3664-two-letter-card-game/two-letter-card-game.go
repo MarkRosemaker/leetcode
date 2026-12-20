@@ -1,6 +1,6 @@
 // Package twolettercardgame is LeetCode problem 3664, Two-Letter Card Game.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum number of pairs of cards containing x that differ in exactly one position.
 //
 // https://leetcode.com/problems/two-letter-card-game/
 //
