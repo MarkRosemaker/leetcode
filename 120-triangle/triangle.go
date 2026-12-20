@@ -1,6 +1,6 @@
 // Package triangle is LeetCode problem 120, Triangle.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum path sum from the top to the bottom of a triangle.
 //
 // https://leetcode.com/problems/triangle/
 //

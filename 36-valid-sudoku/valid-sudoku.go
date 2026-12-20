@@ -1,6 +1,6 @@
 // Package validsudoku is LeetCode problem 36, Valid Sudoku.
 //
-// TODO: summarize the problem in one line.
+// Determine if a partially filled 9 x 9 Sudoku board is valid.
 //
 // https://leetcode.com/problems/valid-sudoku/
 //

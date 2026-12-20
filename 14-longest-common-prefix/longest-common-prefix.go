@@ -1,6 +1,6 @@
 // Package longestcommonprefix is LeetCode problem 14, Longest Common Prefix.
 //
-// TODO: summarize the problem in one line.
+// Find the longest common prefix of an array of strings.
 //
 // https://leetcode.com/problems/longest-common-prefix/
 //

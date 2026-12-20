@@ -1,6 +1,6 @@
 // Package mergesortedarray is LeetCode problem 88, Merge Sorted Array.
 //
-// TODO: summarize the problem in one line.
+// Merge two sorted arrays into the first one, in sorted order.
 //
 // https://leetcode.com/problems/merge-sorted-array/
 //

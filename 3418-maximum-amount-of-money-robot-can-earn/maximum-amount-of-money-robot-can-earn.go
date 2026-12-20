@@ -1,6 +1,6 @@
 // Package maximumamountofmoneyrobotcanearn is LeetCode problem 3418, Maximum Amount of Money Robot Can Earn.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum coins a robot can collect on its way across a grid, neutralizing robbers in at most two cells.
 //
 // https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/
 //

@@ -1,6 +1,6 @@
 // Package checkifnanditsdoubleexist is LeetCode problem 1346, Check If N and Its Double Exist.
 //
-// TODO: summarize the problem in one line.
+// Determine if an array holds a number and its double at different indices.
 //
 // https://leetcode.com/problems/check-if-n-and-its-double-exist/
 //

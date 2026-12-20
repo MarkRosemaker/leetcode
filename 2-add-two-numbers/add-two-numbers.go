@@ -1,6 +1,6 @@
 // Package addtwonumbers is LeetCode problem 2, Add Two Numbers.
 //
-// TODO: summarize the problem in one line.
+// Add two numbers stored as reversed digit linked lists and return the sum as a linked list.
 //
 // https://leetcode.com/problems/add-two-numbers/
 //

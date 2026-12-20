@@ -1,6 +1,6 @@
 // Package kthlargestelementinanarray is LeetCode problem 215, Kth Largest Element in an Array.
 //
-// TODO: summarize the problem in one line.
+// Return the kth largest element in an array.
 //
 // https://leetcode.com/problems/kth-largest-element-in-an-array/
 //

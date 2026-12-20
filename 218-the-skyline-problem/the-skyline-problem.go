@@ -1,6 +1,6 @@
 // Package theskylineproblem is LeetCode problem 218, The Skyline Problem.
 //
-// TODO: summarize the problem in one line.
+// Return the skyline formed by a set of buildings as a list of key points.
 //
 // https://leetcode.com/problems/the-skyline-problem/
 //

@@ -1,6 +1,6 @@
 // Package findtheduplicatenumber is LeetCode problem 287, Find the Duplicate Number.
 //
-// TODO: summarize the problem in one line.
+// Find the one repeated number in an array of n + 1 integers in [1, n], without modifying it and in constant space.
 //
 // https://leetcode.com/problems/find-the-duplicate-number/
 //

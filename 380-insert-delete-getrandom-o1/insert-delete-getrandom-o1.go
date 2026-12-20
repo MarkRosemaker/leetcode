@@ -1,6 +1,6 @@
 // Package insertdeletegetrandomo1 is LeetCode problem 380, Insert Delete GetRandom O(1).
 //
-// TODO: summarize the problem in one line.
+// Design a set that inserts, removes and returns a random element in average O(1) time.
 //
 // https://leetcode.com/problems/insert-delete-getrandom-o1/
 //

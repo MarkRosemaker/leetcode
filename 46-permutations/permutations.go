@@ -1,6 +1,6 @@
 // Package permutations is LeetCode problem 46, Permutations.
 //
-// TODO: summarize the problem in one line.
+// Return all permutations of an array of distinct integers.
 //
 // https://leetcode.com/problems/permutations/
 //

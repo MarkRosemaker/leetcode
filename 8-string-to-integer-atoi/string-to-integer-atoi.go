@@ -1,6 +1,6 @@
 // Package stringtointegeratoi is LeetCode problem 8, String to Integer (atoi).
 //
-// TODO: summarize the problem in one line.
+// Convert a string to a 32-bit signed integer the way C's atoi does.
 //
 // https://leetcode.com/problems/string-to-integer-atoi/
 //

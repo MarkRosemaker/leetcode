@@ -1,6 +1,6 @@
 // Package maximumvalueofkcoinsfrompiles is LeetCode problem 2218, Maximum Value of K Coins From Piles.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum total value of k coins taken from the tops of piles.
 //
 // https://leetcode.com/problems/maximum-value-of-k-coins-from-piles/
 //

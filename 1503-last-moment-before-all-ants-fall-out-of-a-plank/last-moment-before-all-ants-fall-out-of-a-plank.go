@@ -1,6 +1,6 @@
 // Package lastmomentbeforeallantsfalloutofaplank is LeetCode problem 1503, Last Moment Before All Ants Fall Out of a Plank.
 //
-// TODO: summarize the problem in one line.
+// Return the moment the last ant falls off a plank, with ants turning around when they meet.
 //
 // https://leetcode.com/problems/last-moment-before-all-ants-fall-out-of-a-plank/
 //

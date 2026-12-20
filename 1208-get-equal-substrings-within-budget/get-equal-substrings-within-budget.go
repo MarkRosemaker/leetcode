@@ -1,6 +1,6 @@
 // Package getequalsubstringswithinbudget is LeetCode problem 1208, Get Equal Substrings Within Budget.
 //
-// TODO: summarize the problem in one line.
+// Return the length of the longest substring of s that can be changed to match t within a budget.
 //
 // https://leetcode.com/problems/get-equal-substrings-within-budget/
 //

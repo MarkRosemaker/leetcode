@@ -1,6 +1,6 @@
 // Package subsets is LeetCode problem 78, Subsets.
 //
-// TODO: summarize the problem in one line.
+// Return all subsets of an array of unique elements.
 //
 // https://leetcode.com/problems/subsets/
 //

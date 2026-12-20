@@ -1,6 +1,6 @@
 // Package relativeranks is LeetCode problem 506, Relative Ranks.
 //
-// TODO: summarize the problem in one line.
+// Return each athlete's rank, with medals for the top three scores.
 //
 // https://leetcode.com/problems/relative-ranks/
 //

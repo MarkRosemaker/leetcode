@@ -1,6 +1,6 @@
 // Package removeelement is LeetCode problem 27, Remove Element.
 //
-// TODO: summarize the problem in one line.
+// Remove all occurrences of val from an array in place and return the number of remaining elements.
 //
 // https://leetcode.com/problems/remove-element/
 //

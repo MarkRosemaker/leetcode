@@ -1,6 +1,6 @@
 // Package countdigitappearances is LeetCode problem 3895, Count Digit Appearances.
 //
-// TODO: summarize the problem in one line.
+// Return the number of times a digit appears in the elements of an array.
 //
 // https://leetcode.com/problems/count-digit-appearances/
 //

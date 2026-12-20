@@ -1,6 +1,6 @@
 // Package searchinsertposition is LeetCode problem 35, Search Insert Position.
 //
-// TODO: summarize the problem in one line.
+// Return the index of target in a sorted array, or where it would be inserted.
 //
 // https://leetcode.com/problems/search-insert-position/
 //

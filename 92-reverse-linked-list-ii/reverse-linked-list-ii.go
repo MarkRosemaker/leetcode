@@ -1,6 +1,6 @@
 // Package reverselinkedlistii is LeetCode problem 92, Reverse Linked List II.
 //
-// TODO: summarize the problem in one line.
+// Reverse the nodes of a linked list from position left to position right.
 //
 // https://leetcode.com/problems/reverse-linked-list-ii/
 //

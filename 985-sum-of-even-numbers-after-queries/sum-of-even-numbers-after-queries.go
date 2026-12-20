@@ -1,6 +1,6 @@
 // Package sumofevennumbersafterqueries is LeetCode problem 985, Sum of Even Numbers After Queries.
 //
-// TODO: summarize the problem in one line.
+// Return the sum of the even values of an array after each query adds a value to one element.
 //
 // https://leetcode.com/problems/sum-of-even-numbers-after-queries/
 //

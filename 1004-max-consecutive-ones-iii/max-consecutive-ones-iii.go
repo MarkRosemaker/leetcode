@@ -1,6 +1,6 @@
 // Package maxconsecutiveonesiii is LeetCode problem 1004, Max Consecutive Ones III.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum number of consecutive 1's in a binary array after flipping at most k 0's.
 //
 // https://leetcode.com/problems/max-consecutive-ones-iii/
 //

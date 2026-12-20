@@ -1,6 +1,6 @@
 // Package maximumdifferencebetweennodeandancestor is LeetCode problem 1026, Maximum Difference Between Node and Ancestor.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum difference between the values of a node and one of its ancestors in a binary tree.
 //
 // https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/
 //

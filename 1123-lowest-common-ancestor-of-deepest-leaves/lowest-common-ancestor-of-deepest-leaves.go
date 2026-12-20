@@ -1,6 +1,6 @@
 // Package lowestcommonancestorofdeepestleaves is LeetCode problem 1123, Lowest Common Ancestor of Deepest Leaves.
 //
-// TODO: summarize the problem in one line.
+// Return the lowest common ancestor of the deepest leaves of a binary tree.
 //
 // https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/
 //

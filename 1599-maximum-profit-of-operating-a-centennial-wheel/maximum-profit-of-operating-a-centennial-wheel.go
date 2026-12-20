@@ -1,6 +1,6 @@
 // Package maximumprofitofoperatingacentennialwheel is LeetCode problem 1599, Maximum Profit of Operating a Centennial Wheel.
 //
-// TODO: summarize the problem in one line.
+// Return the number of rotations of a Ferris wheel that maximizes its profit, or -1.
 //
 // https://leetcode.com/problems/maximum-profit-of-operating-a-centennial-wheel/
 //

@@ -1,6 +1,6 @@
 // Package diameterofbinarytree is LeetCode problem 543, Diameter of Binary Tree.
 //
-// TODO: summarize the problem in one line.
+// Return the length of the longest path between any two nodes of a binary tree.
 //
 // https://leetcode.com/problems/diameter-of-binary-tree/
 //

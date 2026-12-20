@@ -1,6 +1,6 @@
 // Package swapnodesinpairs is LeetCode problem 24, Swap Nodes in Pairs.
 //
-// TODO: summarize the problem in one line.
+// Swap every two adjacent nodes of a linked list without changing their values.
 //
 // https://leetcode.com/problems/swap-nodes-in-pairs/
 //

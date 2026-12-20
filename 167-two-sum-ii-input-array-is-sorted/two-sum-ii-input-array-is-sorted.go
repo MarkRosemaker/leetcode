@@ -1,6 +1,6 @@
 // Package twosumiiinputarrayissorted is LeetCode problem 167, Two Sum II - Input Array Is Sorted.
 //
-// TODO: summarize the problem in one line.
+// Find two numbers in a sorted array that add up to target and return their 1-indexed positions.
 //
 // https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
 //

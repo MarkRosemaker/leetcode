@@ -1,6 +1,6 @@
 // Package minimumaddtomakeparenthesesvalid is LeetCode problem 921, Minimum Add to Make Parentheses Valid.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of parentheses to add to make a parentheses string valid.
 //
 // https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
 //

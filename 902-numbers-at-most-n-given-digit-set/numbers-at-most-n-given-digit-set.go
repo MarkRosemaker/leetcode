@@ -1,6 +1,6 @@
 // Package numbersatmostngivendigitset is LeetCode problem 902, Numbers At Most N Given Digit Set.
 //
-// TODO: summarize the problem in one line.
+// Return the number of positive integers at most n that can be written using the given digits.
 //
 // https://leetcode.com/problems/numbers-at-most-n-given-digit-set/
 //

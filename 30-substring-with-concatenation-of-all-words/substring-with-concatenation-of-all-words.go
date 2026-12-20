@@ -1,6 +1,6 @@
 // Package substringwithconcatenationofallwords is LeetCode problem 30, Substring with Concatenation of All Words.
 //
-// TODO: summarize the problem in one line.
+// Find the starting indices of substrings of s that concatenate all the words in any order.
 //
 // https://leetcode.com/problems/substring-with-concatenation-of-all-words/
 //

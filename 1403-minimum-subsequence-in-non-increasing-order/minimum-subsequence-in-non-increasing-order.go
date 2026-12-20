@@ -1,6 +1,6 @@
 // Package minimumsubsequenceinnonincreasingorder is LeetCode problem 1403, Minimum Subsequence in Non-Increasing Order.
 //
-// TODO: summarize the problem in one line.
+// Return the smallest subsequence, in non-increasing order, whose sum exceeds the sum of the rest.
 //
 // https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/
 //

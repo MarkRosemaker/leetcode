@@ -1,6 +1,6 @@
 // Package minimumsizesubarraysum is LeetCode problem 209, Minimum Size Subarray Sum.
 //
-// TODO: summarize the problem in one line.
+// Return the minimal length of a subarray whose sum is at least target, or 0.
 //
 // https://leetcode.com/problems/minimum-size-subarray-sum/
 //

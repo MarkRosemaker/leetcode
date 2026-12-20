@@ -1,6 +1,6 @@
 // Package romantointeger is LeetCode problem 13, Roman to Integer.
 //
-// TODO: summarize the problem in one line.
+// Convert a Roman numeral to an integer.
 //
 // https://leetcode.com/problems/roman-to-integer/
 //

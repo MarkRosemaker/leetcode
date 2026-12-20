@@ -1,6 +1,6 @@
 // Package houserobberiii is LeetCode problem 337, House Robber III.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum amount a thief can rob from a binary tree of houses without robbing two directly linked houses.
 //
 // https://leetcode.com/problems/house-robber-iii/
 //

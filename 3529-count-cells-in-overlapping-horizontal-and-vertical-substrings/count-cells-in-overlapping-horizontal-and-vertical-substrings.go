@@ -1,6 +1,6 @@
 // Package countcellsinoverlappinghorizontalandverticalsubstrings is LeetCode problem 3529, Count Cells in Overlapping Horizontal and Vertical Substrings.
 //
-// TODO: summarize the problem in one line.
+// Count the cells of a grid that lie in both a horizontal and a vertical wrapping occurrence of a pattern.
 //
 // https://leetcode.com/problems/count-cells-in-overlapping-horizontal-and-vertical-substrings/
 //

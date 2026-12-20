@@ -1,6 +1,6 @@
 // Package exclusivetimeoffunctions is LeetCode problem 636, Exclusive Time of Functions.
 //
-// TODO: summarize the problem in one line.
+// Return the exclusive time of each function from the start and end logs of a single-threaded CPU.
 //
 // https://leetcode.com/problems/exclusive-time-of-functions/
 //

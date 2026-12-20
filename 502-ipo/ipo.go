@@ -1,6 +1,6 @@
 // Package ipo is LeetCode problem 502, IPO.
 //
-// TODO: summarize the problem in one line.
+// Maximize the final capital by finishing at most k projects, each needing a minimum capital to start.
 //
 // https://leetcode.com/problems/ipo/
 //

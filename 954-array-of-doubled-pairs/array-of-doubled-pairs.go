@@ -1,6 +1,6 @@
 // Package arrayofdoubledpairs is LeetCode problem 954, Array of Doubled Pairs.
 //
-// TODO: summarize the problem in one line.
+// Determine if an array can be reordered into pairs whose second element is twice the first.
 //
 // https://leetcode.com/problems/array-of-doubled-pairs/
 //

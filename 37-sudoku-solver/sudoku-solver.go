@@ -1,6 +1,6 @@
 // Package sudokusolver is LeetCode problem 37, Sudoku Solver.
 //
-// TODO: summarize the problem in one line.
+// Solve a Sudoku puzzle by filling the empty cells.
 //
 // https://leetcode.com/problems/sudoku-solver/
 //

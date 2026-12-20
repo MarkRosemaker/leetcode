@@ -1,6 +1,6 @@
 // Package mostprofitassigningwork is LeetCode problem 826, Most Profit Assigning Work.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum total profit from assigning each worker at most one job they are able to do.
 //
 // https://leetcode.com/problems/most-profit-assigning-work/
 //

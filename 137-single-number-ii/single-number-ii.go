@@ -1,6 +1,6 @@
 // Package singlenumberii is LeetCode problem 137, Single Number II.
 //
-// TODO: summarize the problem in one line.
+// Find the element that appears once when every other appears three times, in linear time and constant space.
 //
 // https://leetcode.com/problems/single-number-ii/
 //

@@ -1,6 +1,6 @@
 // Package designastackwithincrementoperation is LeetCode problem 1381, Design a Stack With Increment Operation.
 //
-// TODO: summarize the problem in one line.
+// Design a stack with a maximum size that can increment its bottom k elements.
 //
 // https://leetcode.com/problems/design-a-stack-with-increment-operation/
 //

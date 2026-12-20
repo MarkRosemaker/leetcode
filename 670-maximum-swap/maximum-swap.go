@@ -1,6 +1,6 @@
 // Package maximumswap is LeetCode problem 670, Maximum Swap.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum number obtained by swapping two digits of num at most once.
 //
 // https://leetcode.com/problems/maximum-swap/
 //

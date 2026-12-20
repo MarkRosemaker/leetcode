@@ -1,6 +1,6 @@
 // Package lettercombinationsofaphonenumber is LeetCode problem 17, Letter Combinations of a Phone Number.
 //
-// TODO: summarize the problem in one line.
+// Return all letter combinations a string of phone keypad digits could represent.
 //
 // https://leetcode.com/problems/letter-combinations-of-a-phone-number/
 //

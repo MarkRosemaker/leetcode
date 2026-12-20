@@ -1,6 +1,6 @@
 // Package friendsofappropriateages is LeetCode problem 825, Friends Of Appropriate Ages.
 //
-// TODO: summarize the problem in one line.
+// Return the total number of friend requests people send, given the age rules for sending one.
 //
 // https://leetcode.com/problems/friends-of-appropriate-ages/
 //

@@ -1,6 +1,6 @@
 // Package countsubmatriceswithallones is LeetCode problem 1504, Count Submatrices With All Ones.
 //
-// TODO: summarize the problem in one line.
+// Return the number of submatrices of a binary matrix that have all ones.
 //
 // https://leetcode.com/problems/count-submatrices-with-all-ones/
 //

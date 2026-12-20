@@ -1,6 +1,6 @@
 // Package peoplewhoselistoffavoritecompaniesisnotasubsetofanotherlist is LeetCode problem 1452, People Whose List of Favorite Companies Is Not a Subset of Another List.
 //
-// TODO: summarize the problem in one line.
+// Return the people whose list of favorite companies is not a subset of anyone else's.
 //
 // https://leetcode.com/problems/people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/
 //

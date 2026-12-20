@@ -1,6 +1,6 @@
 // Package numberofnodesinthesubtreewiththesamelabel is LeetCode problem 1519, Number of Nodes in the Sub-Tree With the Same Label.
 //
-// TODO: summarize the problem in one line.
+// Return, for each node of a tree, how many nodes in its subtree share its label.
 //
 // https://leetcode.com/problems/number-of-nodes-in-the-sub-tree-with-the-same-label/
 //

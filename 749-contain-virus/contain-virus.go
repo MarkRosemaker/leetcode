@@ -1,6 +1,6 @@
 // Package containvirus is LeetCode problem 749, Contain Virus.
 //
-// TODO: summarize the problem in one line.
+// Return the number of walls used to quarantine a spreading virus, walling off the most threatening region each day.
 //
 // https://leetcode.com/problems/contain-virus/
 //

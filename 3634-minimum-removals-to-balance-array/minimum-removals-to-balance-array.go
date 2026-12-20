@@ -1,6 +1,6 @@
 // Package minimumremovalstobalancearray is LeetCode problem 3634, Minimum Removals to Balance Array.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of removals to make an array's maximum at most k times its minimum.
 //
 // https://leetcode.com/problems/minimum-removals-to-balance-array/
 //

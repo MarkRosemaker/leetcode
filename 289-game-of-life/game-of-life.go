@@ -1,6 +1,6 @@
 // Package gameoflife is LeetCode problem 289, Game of Life.
 //
-// TODO: summarize the problem in one line.
+// Compute the next state of Conway's Game of Life on a board, in place.
 //
 // https://leetcode.com/problems/game-of-life/
 //

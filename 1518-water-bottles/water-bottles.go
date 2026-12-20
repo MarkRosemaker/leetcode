@@ -1,6 +1,6 @@
 // Package waterbottles is LeetCode problem 1518, Water Bottles.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum number of water bottles you can drink when empty ones can be exchanged for full ones.
 //
 // https://leetcode.com/problems/water-bottles/
 //

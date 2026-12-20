@@ -1,6 +1,6 @@
 // Package reverseinteger is LeetCode problem 7, Reverse Integer.
 //
-// TODO: summarize the problem in one line.
+// Reverse the digits of a signed 32-bit integer, returning 0 if the result overflows.
 //
 // https://leetcode.com/problems/reverse-integer/
 //

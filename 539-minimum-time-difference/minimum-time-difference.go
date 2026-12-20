@@ -1,6 +1,6 @@
 // Package minimumtimedifference is LeetCode problem 539, Minimum Time Difference.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum difference in minutes between any two 24-hour clock times.
 //
 // https://leetcode.com/problems/minimum-time-difference/
 //

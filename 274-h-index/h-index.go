@@ -1,6 +1,6 @@
 // Package hindex is LeetCode problem 274, H-Index.
 //
-// TODO: summarize the problem in one line.
+// Return a researcher's h-index from the citations of their papers.
 //
 // https://leetcode.com/problems/h-index/
 //

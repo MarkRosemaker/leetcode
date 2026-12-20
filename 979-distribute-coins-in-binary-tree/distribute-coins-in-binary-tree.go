@@ -1,6 +1,6 @@
 // Package distributecoinsinbinarytree is LeetCode problem 979, Distribute Coins in Binary Tree.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of moves to give every node of a binary tree exactly one coin.
 //
 // https://leetcode.com/problems/distribute-coins-in-binary-tree/
 //

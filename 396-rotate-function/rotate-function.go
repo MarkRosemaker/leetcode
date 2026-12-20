@@ -1,6 +1,6 @@
 // Package rotatefunction is LeetCode problem 396, Rotate Function.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum value of the rotation function F over all rotations of an array.
 //
 // https://leetcode.com/problems/rotate-function/
 //

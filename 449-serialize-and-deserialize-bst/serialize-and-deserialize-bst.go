@@ -1,6 +1,6 @@
 // Package serializeanddeserializebst is LeetCode problem 449, Serialize and Deserialize BST.
 //
-// TODO: summarize the problem in one line.
+// Design an algorithm to serialize a binary search tree to a compact string and deserialize it back.
 //
 // https://leetcode.com/problems/serialize-and-deserialize-bst/
 //

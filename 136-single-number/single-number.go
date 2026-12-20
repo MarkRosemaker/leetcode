@@ -1,6 +1,6 @@
 // Package singlenumber is LeetCode problem 136, Single Number.
 //
-// TODO: summarize the problem in one line.
+// Find the element that appears once when every other appears twice, in linear time and constant space.
 //
 // https://leetcode.com/problems/single-number/
 //

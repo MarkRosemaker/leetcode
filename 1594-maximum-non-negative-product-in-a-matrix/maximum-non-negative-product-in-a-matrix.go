@@ -1,6 +1,6 @@
 // Package maximumnonnegativeproductinamatrix is LeetCode problem 1594, Maximum Non Negative Product in a Matrix.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum non-negative product of a path from the top left to the bottom right of a grid, or -1.
 //
 // https://leetcode.com/problems/maximum-non-negative-product-in-a-matrix/
 //

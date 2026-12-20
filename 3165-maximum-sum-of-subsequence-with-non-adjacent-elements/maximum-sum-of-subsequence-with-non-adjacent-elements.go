@@ -1,6 +1,6 @@
 // Package maximumsumofsubsequencewithnonadjacentelements is LeetCode problem 3165, Maximum Sum of Subsequence With Non-adjacent Elements.
 //
-// TODO: summarize the problem in one line.
+// Return the sum over all queries of the maximum sum of a subsequence without adjacent elements, after each update.
 //
 // https://leetcode.com/problems/maximum-sum-of-subsequence-with-non-adjacent-elements/
 //

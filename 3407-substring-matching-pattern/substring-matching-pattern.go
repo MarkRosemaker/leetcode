@@ -1,6 +1,6 @@
 // Package substringmatchingpattern is LeetCode problem 3407, Substring Matching Pattern.
 //
-// TODO: summarize the problem in one line.
+// Determine if a pattern with one '*' wildcard can be made a substring of s.
 //
 // https://leetcode.com/problems/substring-matching-pattern/
 //

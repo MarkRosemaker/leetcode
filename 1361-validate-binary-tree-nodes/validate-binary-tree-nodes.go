@@ -1,6 +1,6 @@
 // Package validatebinarytreenodes is LeetCode problem 1361, Validate Binary Tree Nodes.
 //
-// TODO: summarize the problem in one line.
+// Determine if numbered nodes with given left and right children form exactly one binary tree.
 //
 // https://leetcode.com/problems/validate-binary-tree-nodes/
 //

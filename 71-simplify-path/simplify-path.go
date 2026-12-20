@@ -1,6 +1,6 @@
 // Package simplifypath is LeetCode problem 71, Simplify Path.
 //
-// TODO: summarize the problem in one line.
+// Simplify an absolute Unix-style path to its canonical form.
 //
 // https://leetcode.com/problems/simplify-path/
 //

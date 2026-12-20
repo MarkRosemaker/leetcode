@@ -1,6 +1,6 @@
 // Package gasstation is LeetCode problem 134, Gas Station.
 //
-// TODO: summarize the problem in one line.
+// Return the gas station from which a car can travel around the circuit once, or -1.
 //
 // https://leetcode.com/problems/gas-station/
 //

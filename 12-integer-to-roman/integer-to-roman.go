@@ -1,6 +1,6 @@
 // Package integertoroman is LeetCode problem 12, Integer to Roman.
 //
-// TODO: summarize the problem in one line.
+// Convert an integer to a Roman numeral.
 //
 // https://leetcode.com/problems/integer-to-roman/
 //

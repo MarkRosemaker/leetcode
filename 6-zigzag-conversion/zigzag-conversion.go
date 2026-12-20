@@ -1,6 +1,6 @@
 // Package zigzagconversion is LeetCode problem 6, Zigzag Conversion.
 //
-// TODO: summarize the problem in one line.
+// Write a string in a zigzag pattern on a number of rows and read it line by line.
 //
 // https://leetcode.com/problems/zigzag-conversion/
 //

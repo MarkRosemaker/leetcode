@@ -1,6 +1,6 @@
 // Package twistedmirrorpathcount is LeetCode problem 3665, Twisted Mirror Path Count.
 //
-// TODO: summarize the problem in one line.
+// Return the number of paths across a grid moving right or down, where mirrors turn the robot.
 //
 // https://leetcode.com/problems/twisted-mirror-path-count/
 //

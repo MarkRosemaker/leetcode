@@ -1,6 +1,6 @@
 // Package grumpybookstoreowner is LeetCode problem 1052, Grumpy Bookstore Owner.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum number of satisfied customers when the grumpy owner can stay calm for some consecutive minutes.
 //
 // https://leetcode.com/problems/grumpy-bookstore-owner/
 //

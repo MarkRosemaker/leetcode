@@ -1,6 +1,6 @@
 // Package numbercomplement is LeetCode problem 476, Number Complement.
 //
-// TODO: summarize the problem in one line.
+// Return the complement of an integer, flipping every bit of its binary representation.
 //
 // https://leetcode.com/problems/number-complement/
 //

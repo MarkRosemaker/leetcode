@@ -1,6 +1,6 @@
 // Package factorialtrailingzeroes is LeetCode problem 172, Factorial Trailing Zeroes.
 //
-// TODO: summarize the problem in one line.
+// Return the number of trailing zeroes in n!.
 //
 // https://leetcode.com/problems/factorial-trailing-zeroes/
 //

@@ -1,6 +1,6 @@
 // Package convertsortedarraytobinarysearchtree is LeetCode problem 108, Convert Sorted Array to Binary Search Tree.
 //
-// TODO: summarize the problem in one line.
+// Convert a sorted array into a height-balanced binary search tree.
 //
 // https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
 //

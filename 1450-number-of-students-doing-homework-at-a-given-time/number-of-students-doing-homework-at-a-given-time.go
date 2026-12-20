@@ -1,6 +1,6 @@
 // Package numberofstudentsdoinghomeworkatagiventime is LeetCode problem 1450, Number of Students Doing Homework at a Given Time.
 //
-// TODO: summarize the problem in one line.
+// Return the number of students doing their homework at a given time.
 //
 // https://leetcode.com/problems/number-of-students-doing-homework-at-a-given-time/
 //

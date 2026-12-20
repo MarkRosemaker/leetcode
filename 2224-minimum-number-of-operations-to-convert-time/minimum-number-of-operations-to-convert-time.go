@@ -1,6 +1,6 @@
 // Package minimumnumberofoperationstoconverttime is LeetCode problem 2224, Minimum Number of Operations to Convert Time.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of 1, 5, 15 and 60 minute steps to convert one time into another.
 //
 // https://leetcode.com/problems/minimum-number-of-operations-to-convert-time/
 //

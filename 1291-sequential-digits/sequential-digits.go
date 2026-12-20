@@ -1,6 +1,6 @@
 // Package sequentialdigits is LeetCode problem 1291, Sequential Digits.
 //
-// TODO: summarize the problem in one line.
+// Return all integers in [low, high] whose digits each are one more than the previous.
 //
 // https://leetcode.com/problems/sequential-digits/
 //

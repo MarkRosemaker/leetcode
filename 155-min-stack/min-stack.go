@@ -1,6 +1,6 @@
 // Package minstack is LeetCode problem 155, Min Stack.
 //
-// TODO: summarize the problem in one line.
+// Design a stack that retrieves its minimum element in constant time.
 //
 // https://leetcode.com/problems/min-stack/
 //

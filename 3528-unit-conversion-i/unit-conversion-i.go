@@ -1,6 +1,6 @@
 // Package unitconversioni is LeetCode problem 3528, Unit Conversion I.
 //
-// TODO: summarize the problem in one line.
+// Return how many units of each type equal one unit of type 0, modulo 10^9 + 7.
 //
 // https://leetcode.com/problems/unit-conversion-i/
 //

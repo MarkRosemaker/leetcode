@@ -1,6 +1,6 @@
 // Package ransomnote is LeetCode problem 383, Ransom Note.
 //
-// TODO: summarize the problem in one line.
+// Determine if ransomNote can be constructed from the letters of magazine, using each letter once.
 //
 // https://leetcode.com/problems/ransom-note/
 //

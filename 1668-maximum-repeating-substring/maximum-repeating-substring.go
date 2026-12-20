@@ -1,6 +1,6 @@
 // Package maximumrepeatingsubstring is LeetCode problem 1668, Maximum Repeating Substring.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum number of times word repeats consecutively in sequence.
 //
 // https://leetcode.com/problems/maximum-repeating-substring/
 //

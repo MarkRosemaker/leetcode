@@ -1,6 +1,6 @@
 // Package minimumcostfortickets is LeetCode problem 983, Minimum Cost For Tickets.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum cost of 1-day, 7-day and 30-day passes covering every travel day.
 //
 // https://leetcode.com/problems/minimum-cost-for-tickets/
 //

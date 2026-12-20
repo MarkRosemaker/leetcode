@@ -1,6 +1,6 @@
 // Package evaluatereversepolishnotation is LeetCode problem 150, Evaluate Reverse Polish Notation.
 //
-// TODO: summarize the problem in one line.
+// Evaluate an arithmetic expression in Reverse Polish Notation.
 //
 // https://leetcode.com/problems/evaluate-reverse-polish-notation/
 //

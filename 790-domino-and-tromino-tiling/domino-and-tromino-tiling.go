@@ -1,6 +1,6 @@
 // Package dominoandtrominotiling is LeetCode problem 790, Domino and Tromino Tiling.
 //
-// TODO: summarize the problem in one line.
+// Return the number of ways to tile a 2 x n board with dominoes and trominoes, modulo 10^9 + 7.
 //
 // https://leetcode.com/problems/domino-and-tromino-tiling/
 //

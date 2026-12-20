@@ -1,6 +1,6 @@
 // Package maximizesubarraysumafterremovingalloccurrencesofoneelement is LeetCode problem 3410, Maximize Subarray Sum After Removing All Occurrences of One Element.
 //
-// TODO: summarize the problem in one line.
+// Return the maximum subarray sum after removing all occurrences of at most one value.
 //
 // https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element/
 //

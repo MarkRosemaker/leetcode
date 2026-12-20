@@ -1,6 +1,6 @@
 // Package minimumoperationstoequalizebinarystring is LeetCode problem 3666, Minimum Operations to Equalize Binary String.
 //
-// TODO: summarize the problem in one line.
+// Return the minimum number of operations flipping exactly k bits to make a binary string all '1's, or -1.
 //
 // https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/
 //

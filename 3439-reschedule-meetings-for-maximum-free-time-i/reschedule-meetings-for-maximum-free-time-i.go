@@ -1,6 +1,6 @@
 // Package reschedulemeetingsformaximumfreetimei is LeetCode problem 3439, Reschedule Meetings for Maximum Free Time I.
 //
-// TODO: summarize the problem in one line.
+// Return the longest free time during an event after moving at most k meetings, keeping their order.
 //
 // https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/
 //

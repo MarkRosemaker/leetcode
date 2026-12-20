@@ -1,6 +1,6 @@
 // Package flattenbinarytreetolinkedlist is LeetCode problem 114, Flatten Binary Tree to Linked List.
 //
-// TODO: summarize the problem in one line.
+// Flatten a binary tree into a linked list in pre-order, using the right pointers.
 //
 // https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
 //

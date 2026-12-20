@@ -1,6 +1,6 @@
 // Package insertionsortlist is LeetCode problem 147, Insertion Sort List.
 //
-// TODO: summarize the problem in one line.
+// Sort a linked list using insertion sort.
 //
 // https://leetcode.com/problems/insertion-sort-list/
 //
