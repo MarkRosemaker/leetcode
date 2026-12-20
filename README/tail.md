@@ -2,7 +2,7 @@
 
 ## Problems
 
-247 solved: 54 easy, 163 medium, 30 hard.
+246 solved: 53 easy, 163 medium, 30 hard.
 
 | # | Problem | Difficulty | Summary |
 | ---: | --- | --- | --- |
@@ -30,7 +30,6 @@
 | [22](https://leetcode.com/problems/generate-parentheses/) | [Generate Parentheses](22-generate-parentheses) | Medium | Generate all combinations of n pairs of well-formed parentheses. |
 | [23](https://leetcode.com/problems/merge-k-sorted-lists/) | [Merge k Sorted Lists](23-merge-k-sorted-lists) | Hard | Merge k sorted linked lists into one sorted linked list. |
 | [24](https://leetcode.com/problems/swap-nodes-in-pairs/) | [Swap Nodes in Pairs](24-swap-nodes-in-pairs) | Medium | Swap every two adjacent nodes of a linked list without changing their values. |
-| [26](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array) | Easy | Remove duplicates from a sorted array in place and return the number of unique elements. |
 | [27](https://leetcode.com/problems/remove-element/) | [Remove Element](27-remove-element) | Easy | Remove all occurrences of val from an array in place and return the number of remaining elements. |
 | [28](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string) | Easy | Return the index of the first occurrence of needle in haystack, or -1. |
 | [29](https://leetcode.com/problems/divide-two-integers/) | [Divide Two Integers](29-divide-two-integers) | Medium | Divide two integers without multiplication, division or mod, truncating toward zero. |
