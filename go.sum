@@ -1,5 +1,5 @@
-github.com/MarkRosemaker/leetcode-ds v0.0.0-20261224125747-cca4f240f892 h1:xaoP+OSmPLqmFRluvyBPs3Otz7iFCsYlxhGvHkNE/zY=
-github.com/MarkRosemaker/leetcode-ds v0.0.0-20261224125747-cca4f240f892/go.mod h1:r+R644qO/E4NuKzWBJ3iUAEjdwItTTyD3GLbiQqqmXQ=
+github.com/MarkRosemaker/leetcode-ds v0.0.0-20261224224855-9c10704b489c h1:/aCaXFd2gZhx5BRYI5cE9Gvyh3EJLH4lwSQ/YGgMnT0=
+github.com/MarkRosemaker/leetcode-ds v0.0.0-20261224224855-9c10704b489c/go.mod h1:r+R644qO/E4NuKzWBJ3iUAEjdwItTTyD3GLbiQqqmXQ=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
