@@ -12,9 +12,10 @@ drawing again. leet is to keep the line, or write it itself.
 `make ready` does not get past `golangci-lint` within ten minutes, with every core
 busy. The linter `wastedassign` copies a block of code once for each instruction in it,
 and six tests hold inputs of up to 1.2 MB as Go literals, each one block: those of
-problems 11, 15, 128, 215, 287 and 1452. Without that linter on those six, all of lint
-takes 20 seconds. The inputs could move into files under `testdata/`, or `wastedassign`
-leave tests out.
+problems 11, 15, 128, 215, 287 and 1452. Without that linter, all of lint takes six
+seconds. The inputs could move into files under `testdata/`, or devtool's lint
+configuration do without `wastedassign`. Excluding test files from it saves no time:
+golangci-lint runs it on them all the same, and only hides what it finds.
 
 ## Images nobody names
 
