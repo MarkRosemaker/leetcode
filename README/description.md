@@ -1,3 +1,7 @@
+---
+tagline: LeetCode in Go, each solution beside its problem's text and tests.
+---
+
 My solutions to LeetCode problems, in Go. Each problem has a folder,
 `<number>-<slug>`, with the solution and a table test of its examples. The
 package comment holds my one-line summary, the problem's link and LeetCode's

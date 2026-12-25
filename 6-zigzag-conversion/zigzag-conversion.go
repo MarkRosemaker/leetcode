@@ -7,7 +7,7 @@
 // The string "PAYPALISHIRING" is written in a zigzag pattern on a given number of rows like this: (you may want to display this pattern in a fixed font for better legibility)
 //
 //	P   A   H   N
-//	A P L S I
+//	A P L S I I G
 //	Y   I   R
 //
 // And then read line by line: "PAHNAPLSIIGYIR"
@@ -21,6 +21,8 @@
 // - 1 <= s.length <= 1000
 // - s consists of English letters (lower-case and upper-case), ',' and '.'.
 // - 1 <= numRows <= 1000
+//
+//nolint:dupword // the zigzag has I twice in a row
 package zigzagconversion
 
 func convert(s string, numRows int) string {
