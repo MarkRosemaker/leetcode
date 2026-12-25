@@ -3,6 +3,8 @@
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/MarkRosemaker/leetcode.svg)](https://pkg.go.dev/github.com/MarkRosemaker/leetcode) ![Code Coverage](https://img.shields.io/badge/coverage-99%25-brightgreen) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
+<h3 align="center">LeetCode in Go, each solution beside its problem's text and tests.</h3>
+
 My solutions to LeetCode problems, in Go. Each problem has a folder,
 `<number>-<slug>`, with the solution and a table test of its examples. The
 package comment holds my one-line summary, the problem's link and LeetCode's

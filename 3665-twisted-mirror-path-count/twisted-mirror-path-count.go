@@ -4,7 +4,7 @@
 //
 // https://leetcode.com/problems/twisted-mirror-path-count/
 //
-// Given an m x n binary grid where:
+// Given an m x n binary grid `grid` where:
 //
 // - grid[i][j] == 0 represents an empty cell, and
 // - grid[i][j] == 1 represents a mirror.
